@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Alan Kay.md",
+                "file": "BASH.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Alan Kay.md",
+                "file": "BASH.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Alan Kay.md",
+                "file": "BASH.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Alan Kay.md"
+                "file": "BASH.md"
               }
             }
           }
@@ -137,5 +137,9 @@
     "collapsed": true
   },
   "active": "877730b939d349cf",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "Shell.md",
+    "BASH.md",
+    "Alan Kay.md"
+  ]
 }
