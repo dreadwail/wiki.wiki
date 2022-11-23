@@ -3,3 +3,5 @@
 - [Alan Kay - Wikipedia](https://en.wikipedia.org/wiki/Alan_Kay)
 - [Alan Kay - A.M. Turing Award Laureate](https://amturing.acm.org/award_winners/kay_3972189.cfm)
 - [A Conversation with Alan Kay](https://queue.acm.org/detail.cfm?id=1039523) (on languages)
+
+
