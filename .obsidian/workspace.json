@@ -4,20 +4,15 @@
     "type": "split",
     "children": [
       {
-        "id": "cdb81416b5465584",
+        "id": "39531e70d8eadc2f",
         "type": "tabs",
         "children": [
           {
-            "id": "72ab65a115b541cc",
+            "id": "4b171c22318da099",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Source Control.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -86,7 +81,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Source Control.md",
+                "file": "Comments.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +98,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Source Control.md",
+                "file": "Comments.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +121,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Source Control.md"
+                "file": "Comments.md"
               }
             }
           },
@@ -155,6 +150,7 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Source Control.md",
     "TypeScript.md",
     "Clean Code.md",
     "BASH.md",
