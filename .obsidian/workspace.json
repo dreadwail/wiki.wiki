@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CSS.md",
+                "file": "screenX, screenY, clientX, clientY, pageX, pageY.md",
                 "mode": "preview",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "CSS.md",
+                "file": "screenX, screenY, clientX, clientY, pageX, pageY.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "CSS.md",
+                "file": "screenX, screenY, clientX, clientY, pageX, pageY.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CSS.md"
+                "file": "screenX, screenY, clientX, clientY, pageX, pageY.md"
               }
             }
           },
@@ -153,8 +153,11 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "17f859f6bc9b85ab",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Docker.md",
+    "Docker Architecture.md",
+    "CSS.md",
     "Comments.md",
     "Source Control.md",
     "TypeScript.md",
