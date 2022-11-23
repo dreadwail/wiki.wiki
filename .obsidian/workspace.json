@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clean Code.md",
+                "file": "Conditionals.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Clean Code.md",
+                "file": "Conditionals.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Clean Code.md",
+                "file": "Conditionals.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Clean Code.md"
+                "file": "Conditionals.md"
               }
             }
           },
@@ -155,6 +155,7 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Clean Code.md",
     "Algorithms.md",
     "AJV.md",
     "Domain Driven Design.md",
@@ -163,7 +164,6 @@
     "screenX, screenY, clientX, clientY, pageX, pageY.md",
     "Docker.md",
     "Docker Architecture.md",
-    "CSS.md",
-    "Comments.md"
+    "CSS.md"
   ]
 }
