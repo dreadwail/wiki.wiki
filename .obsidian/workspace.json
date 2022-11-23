@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "2390c2bfdaa4392e",
+        "id": "cdb81416b5465584",
         "type": "tabs",
         "children": [
           {
-            "id": "300b839fb0417bd5",
+            "id": "72ab65a115b541cc",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -153,7 +153,7 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "00cf38cef36de330",
+  "active": "72ab65a115b541cc",
   "lastOpenFiles": [
     "BASH.md",
     "Shell.md",
