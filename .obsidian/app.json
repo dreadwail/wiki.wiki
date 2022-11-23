@@ -10,7 +10,7 @@
   "newLinkFormat": "absolute",
   "useMarkdownLinks": true,
   "showUnsupportedFiles": true,
-  "attachmentFolderPath": "",
+  "attachmentFolderPath": "assets",
   "promptDelete": true,
   "livePreview": false,
   "defaultViewMode": "preview"
