@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "JSON Schema.md",
+                "file": "Deleting Code.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "JSON Schema.md",
+                "file": "Deleting Code.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "JSON Schema.md",
+                "file": "Deleting Code.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "JSON Schema.md"
+                "file": "Deleting Code.md"
               }
             }
           },
@@ -155,15 +155,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Docker.md",
+    "Deleting Code.md",
+    "JSON Schema.md",
     "Jest.md",
     "Java.md",
     "Immutable JS.md",
     "Glob.md",
     "Database.md",
     "Conditionals.md",
-    "Clean Code.md",
-    "Algorithms.md",
-    "AJV.md",
-    "Domain Driven Design.md"
+    "Clean Code.md"
   ]
 }
