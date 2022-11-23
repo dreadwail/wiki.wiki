@@ -15,6 +15,7 @@
               "state": {
                 "file": "BASH.md",
                 "mode": "source",
+                "backlinks": true,
                 "source": true
               }
             }
@@ -128,15 +129,31 @@
                 "file": "BASH.md"
               }
             }
+          },
+          {
+            "id": "00cf38cef36de330",
+            "type": "leaf",
+            "state": {
+              "type": "online.larslockefeer.obsidian-plugin-todo",
+              "state": {}
+            }
+          },
+          {
+            "id": "81c987a4f6f6abc5",
+            "type": "leaf",
+            "state": {
+              "type": "dangling-links",
+              "state": {}
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 360.5
   },
-  "active": "300b839fb0417bd5",
+  "active": "00cf38cef36de330",
   "lastOpenFiles": [
     "BASH.md",
     "Shell.md",
