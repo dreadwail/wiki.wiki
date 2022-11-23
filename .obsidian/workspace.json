@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Java.md",
+                "file": "Jest.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Java.md",
+                "file": "Jest.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Java.md",
+                "file": "Jest.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Java.md"
+                "file": "Jest.md"
               }
             }
           },
@@ -155,6 +155,7 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Java.md",
     "Immutable JS.md",
     "Glob.md",
     "Database.md",
@@ -163,7 +164,6 @@
     "Algorithms.md",
     "AJV.md",
     "Domain Driven Design.md",
-    "Bounded Context.md",
-    "12 Factor Service.md"
+    "Bounded Context.md"
   ]
 }
