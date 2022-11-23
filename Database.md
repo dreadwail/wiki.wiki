@@ -1,6 +1,6 @@
 #database #databases #db #druid #mysql #postgres #postgresql #acid #cap #transaction #transactions #connection-string #connectionstring #connection-strings #connectionstrings #dbms
 
-- [[http://seppo0010.github.io/pcitrw/#03-00-databases]]
+- [Programming Concepts in the Real World - Databases](http://seppo0010.github.io/pcitrw/#03-00-databases) 
 - [Connection Strings](https://www.connectionstrings.com/)
 - [[Druid]]
 - [[MySQL]]

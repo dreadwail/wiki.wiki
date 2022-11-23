@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Conditionals.md",
+                "file": "Database.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Conditionals.md",
+                "file": "Database.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Conditionals.md",
+                "file": "Database.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Conditionals.md"
+                "file": "Database.md"
               }
             }
           },
@@ -153,8 +153,9 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "91061e776215888c",
+  "active": "bd7158da9860a5b2",
   "lastOpenFiles": [
+    "Conditionals.md",
     "Clean Code.md",
     "Algorithms.md",
     "AJV.md",
@@ -163,7 +164,6 @@
     "12 Factor Service.md",
     "screenX, screenY, clientX, clientY, pageX, pageY.md",
     "Docker.md",
-    "Docker Architecture.md",
-    "CSS.md"
+    "Docker Architecture.md"
   ]
 }

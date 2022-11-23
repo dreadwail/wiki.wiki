@@ -3,8 +3,7 @@
 ## What are conditionals?
 
 - [https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/conditionals](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/conditionals)
-
-- https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming
+- [Conditional (computer programming) - Wikipedia](https://en.wikipedia.org/wiki/Conditional_(computer_programming))
 - `if` / `switch` / `a ? b : c` / `x && y` / `x || y` / `possibilities[thisOne]`
 
 ## Resources
