@@ -1,4 +1,9 @@
 {
-  "accentColor": "",
-  "theme": "moonstone"
+  "accentColor": "#1e90ff",
+  "theme": "moonstone",
+  "interfaceFontFamily": "Helvetica",
+  "textFontFamily": "Helvetica",
+  "monospaceFontFamily": "Menlo",
+  "baseFontSize": 18,
+  "baseFontSizeAction": false
 }

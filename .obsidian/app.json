@@ -1,4 +1,17 @@
 {
+  "foldHeading": false,
+  "foldIndent": false,
+  "autoPairBrackets": false,
+  "useTab": false,
+  "tabSize": 2,
+  "vimMode": true,
+  "trashOption": "system",
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "absolute",
+  "useMarkdownLinks": true,
+  "showUnsupportedFiles": true,
+  "attachmentFolderPath": "./assets",
+  "promptDelete": true,
   "livePreview": false,
   "defaultViewMode": "preview"
 }
