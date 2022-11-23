@@ -4,20 +4,15 @@
     "type": "split",
     "children": [
       {
-        "id": "551f627ec7d81d43",
+        "id": "f46a0a2ba3629523",
         "type": "tabs",
         "children": [
           {
-            "id": "e00191fc3aaf3a42",
+            "id": "1983dad291bdbb72",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Datadog.md",
-                "mode": "preview",
-                "backlinks": true,
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -86,7 +81,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Datadog.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +97,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Datadog.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,9 +118,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "Datadog.md"
-              }
+              "state": {}
             }
           },
           {
@@ -153,17 +144,17 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "e00191fc3aaf3a42",
+  "active": "1983dad291bdbb72",
   "lastOpenFiles": [
+    "Estimation.md",
+    "Fail fast, fail early.md",
+    "Feature Flags.md",
+    "Datadog.md",
     "Druid.md",
     "EC2.md",
     "Docker Compose.md",
     "Docker Architecture.md",
     "Deleting Code.md",
-    "Docker.md",
-    "JSON Schema.md",
-    "Jest.md",
-    "Java.md",
-    "Immutable JS.md"
+    "Docker.md"
   ]
 }
