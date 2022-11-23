@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "841a44fce867a7a2",
+        "id": "7c7cc1888269820a",
         "type": "tabs",
         "children": [
           {
-            "id": "17f859f6bc9b85ab",
+            "id": "bd7158da9860a5b2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "screenX, screenY, clientX, clientY, pageX, pageY.md",
+                "file": "12 Factor Service.md",
                 "mode": "preview",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "screenX, screenY, clientX, clientY, pageX, pageY.md",
+                "file": "12 Factor Service.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "screenX, screenY, clientX, clientY, pageX, pageY.md",
+                "file": "12 Factor Service.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "screenX, screenY, clientX, clientY, pageX, pageY.md"
+                "file": "12 Factor Service.md"
               }
             }
           },
@@ -155,6 +155,8 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "AJV.md",
+    "screenX, screenY, clientX, clientY, pageX, pageY.md",
     "Docker.md",
     "Docker Architecture.md",
     "CSS.md",
@@ -162,8 +164,6 @@
     "Source Control.md",
     "TypeScript.md",
     "Clean Code.md",
-    "BASH.md",
-    "Shell.md",
-    "Alan Kay.md"
+    "BASH.md"
   ]
 }
