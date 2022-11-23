@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Database.md",
+                "file": "Immutable JS.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Database.md",
+                "file": "Immutable JS.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Database.md",
+                "file": "Immutable JS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Database.md"
+                "file": "Immutable JS.md"
               }
             }
           },
@@ -153,8 +153,10 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "bd7158da9860a5b2",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Glob.md",
+    "Database.md",
     "Conditionals.md",
     "Clean Code.md",
     "Algorithms.md",
@@ -162,8 +164,6 @@
     "Domain Driven Design.md",
     "Bounded Context.md",
     "12 Factor Service.md",
-    "screenX, screenY, clientX, clientY, pageX, pageY.md",
-    "Docker.md",
-    "Docker Architecture.md"
+    "screenX, screenY, clientX, clientY, pageX, pageY.md"
   ]
 }
