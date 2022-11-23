@@ -1,7 +1,5 @@
 #!/usr/bin/env bash
 
-cp -R ~/Library/Mobile\ Documents/iCloud~md~obsidian/Documents/wiki/* .
-
 git add -A
 git status
 
