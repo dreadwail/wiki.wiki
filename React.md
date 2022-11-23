@@ -1,0 +1,97 @@
+#react #reactjs #js #javascript #ts #typescript #dom #react-testing-library #react-hooks-testing-library #hook #hooks #react-hooks #component #components #web-components #flux #props #naming #jsx #tsx #ssr #server-side-rendering
+
+A declarative, efficient, and flexible component-based JavaScript library for building user interfaces.
+
+- [https://reactjs.org/](https://reactjs.org/)
+- [https://github.com/facebook/react](https://github.com/facebook/react)
+- [https://en.wikipedia.org/wiki/React_(JavaScript_library)](https://en.wikipedia.org/wiki/React_(JavaScript_library))
+- [https://facebook.github.io/flux/docs/overview](https://facebook.github.io/flux/docs/overview)
+- [https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
+- [https://create-react-app.dev/](https://create-react-app.dev/)
+- [https://reactnative.dev/docs/getting-started](https://reactnative.dev/docs/getting-started)
+- [https://dmitripavlutin.com/7-architectural-attributes-of-a-reliable-react-component/](https://dmitripavlutin.com/7-architectural-attributes-of-a-reliable-react-component/)
+- [https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/](https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/)
+- [React Testing Library](React%20Testing%20Library.md)
+- [React Hooks Testing Library](React%20Hooks%20Testing%20Library.md)
+
+## TypeScript
+
+- https://www.typescriptlang.org/docs/handbook/react.html
+- https://reactjs.org/docs/static-type-checking.html
+- https://github.com/typescript-cheatsheets/react
+- https://react-typescript-cheatsheet.netlify.app/docs/basic/setup/
+- [TypeScript](TypeScript.md)
+
+## Capitalizing Component Names
+
+Here is some guidance on why capitalization is important for components:  
+[https://reactjs.org/docs/jsx-in-depth.html#user-defined-components-must-be-capitalized](https://reactjs.org/docs/jsx-in-depth.html#user-defined-components-must-be-capitalized)
+
+## Direct Invocation vs JSX/TSX Invocation
+
+Here is some guidance about why you shouldn't use direct-invocation like `Foo()` on JSX returning functions (components) and should use `<Foo />` instead:
+
+- [https://kentcdodds.com/blog/dont-call-a-react-function-component](https://kentcdodds.com/blog/dont-call-a-react-function-component)  
+- [https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions)
+
+Here are some more resources which may help to understand why React hooks break when using direct invocation, and why direct invocation breaks TSX/JSX optimizations:
+
+- [https://stackoverflow.com/questions/53729917/react-hooks-whats-happening-under-the-hood](https://stackoverflow.com/questions/53729917/react-hooks-whats-happening-under-the-hood)
+- [https://reactjs.org/docs/hooks-faq.html#how-does-react-associate-hook-calls-with-components](https://reactjs.org/docs/hooks-faq.html#how-does-react-associate-hook-calls-with-components)
+- [https://eliav2.github.io/how-react-hooks-work/](https://eliav2.github.io/how-react-hooks-work/)
+- [https://medium.com/the-guild/under-the-hood-of-reacts-hooks-system-eb59638c9dba](https://medium.com/the-guild/under-the-hood-of-reacts-hooks-system-eb59638c9dba)
+- [https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions)
+- [https://reactjs.org/docs/reconciliation.html#the-diffing-algorithm](https://reactjs.org/docs/reconciliation.html#the-diffing-algorithm)
+
+## Functional State Setters
+
+When updating state with a React state setter and the new value is based upon the old value, it's better to use the functional version of the state setter.
+
+❌
+```ts
+const [foos, setFoos] = useState<string[]>([]);
+
+const onNewFoo = useCallback((foo: string) => {
+  setFoos([...foos, foo]);
+}, [])
+
+
+```
+
+✅
+```ts
+const [foos, setFoos] = useState<string[]>([]);
+
+const onNewFoo = useCallback((foo: string) => {
+  setFoos(oldFoos => [...oldFoos, foo]);
+}, [])
+```
+
+Here's a page talking about this approach and why it's important:
+[https://beta.reactjs.org/apis/usestate#updating-state-based-on-the-previous-state](https://beta.reactjs.org/apis/usestate#updating-state-based-on-the-previous-state)
+
+## Props Naming
+
+- [https://dlinau.wordpress.com/2016/02/22/how-to-name-props-for-react-components/](https://dlinau.wordpress.com/2016/02/22/how-to-name-props-for-react-components/)
+- **Event Handlers**
+    - [https://jaketrent.com/post/naming-event-handlers-react](https://jaketrent.com/post/naming-event-handlers-react)
+    - [Handy Naming Conventions for Event Handler Functions & Props in React](https://javascript.plainenglish.io/handy-naming-conventions-for-event-handler-functions-props-in-react-fc1cbb791364)
+    - [https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/jsx-handler-names.md](https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/jsx-handler-names.md)
+
+## Hooks
+
+- [https://reactjs.org/docs/hooks-intro.html](https://reactjs.org/docs/hooks-intro.html)
+- [https://reactjs.org/docs/hooks-overview.html](https://reactjs.org/docs/hooks-overview.html)
+- [https://reactjs.org/docs/hooks-reference.html](https://reactjs.org/docs/hooks-reference.html)
+- [https://www.smashingmagazine.com/2020/04/react-hooks-api-guide/](https://www.smashingmagazine.com/2020/04/react-hooks-api-guide/)
+- [https://usehooks.com/](https://usehooks.com/)
+- [https://rastating.github.io/creating-a-conditional-react-hook/](https://rastating.github.io/creating-a-conditional-react-hook/)
+- [https://overreacted.io/a-complete-guide-to-useeffect/](https://overreacted.io/a-complete-guide-to-useeffect/)
+
+## SSR
+
+- [https://reactjs.org/docs/react-dom-server.html](https://reactjs.org/docs/react-dom-server.html)
+- [https://www.digitalocean.com/community/tutorials/react-server-side-rendering](https://www.digitalocean.com/community/tutorials/react-server-side-rendering)
+- [https://medium.com/jspoint/a-beginners-guide-to-react-server-side-rendering-ssr-bf3853841d55](https://medium.com/jspoint/a-beginners-guide-to-react-server-side-rendering-ssr-bf3853841d55)
+- [https://blog.saeloun.com/2021/12/16/hydration.html](https://blog.saeloun.com/2021/12/16/hydration.html)
+- [https://nextjs.org/](https://nextjs.org/)

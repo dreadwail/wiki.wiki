@@ -1,0 +1,6 @@
+#deleting-code #delete-code #delete #clean-code #refactoring #software-craftsmanship 
+
+Every line of code comes with a maintenance cost. Therefor if you are able to delete code you should do so. If for some reason the code is needed again it’s still in source control.
+
+- [https://programmingisterrible.com/post/139222674273/how-to-write-disposable-code-in-large-systems](https://programmingisterrible.com/post/139222674273/how-to-write-disposable-code-in-large-systems)
+- [https://www.joelonsoftware.com/2012/07/09/software-inventory/](https://www.joelonsoftware.com/2012/07/09/software-inventory/)

@@ -1,0 +1,15 @@
+#estimation #software-estimation #deadline #scope #confidence-interval #tradeoff #trade-off #tradeoffs #trade-offs #budget #planning-poker
+
+## Arbitrary dates / deadlines
+
+- [https://iism.org/article/driving-engineers-to-an-arbitrary-date-is-a-value-destroying-mistake-49](https://iism.org/article/driving-engineers-to-an-arbitrary-date-is-a-value-destroying-mistake-49)
+- [I Suspect many Task Deadlines are Designed to Force Engineers to Work for Free](http://misc-stuff.terraaeon.com/articles/engineering-deadlines.html)
+        
+## Budgets / scope cutting instead of estimates
+
+- [https://medium.com/computers-are-hard/computers-are-hard-building-software-with-david-heinemeier-hansson-c9025cdf225e](https://medium.com/computers-are-hard/computers-are-hard-building-software-with-david-heinemeier-hansson-c9025cdf225e)
+- [https://www.atlassian.com/team-playbook/plays/trade-offs](https://www.atlassian.com/team-playbook/plays/trade-offs)
+
+## Confidence intervals and couches estimates
+
+- [https://camhashemi.com/posts/accurate-estimations/](https://camhashemi.com/posts/accurate-estimations/)
