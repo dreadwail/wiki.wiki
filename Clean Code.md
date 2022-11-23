@@ -9,7 +9,7 @@
 - [https://www.industriallogic.com/xp/refactoring/catalog.html](https://www.industriallogic.com/xp/refactoring/catalog.html)
 - [http://agiledata.org/essays/databaseRefactoringCatalog.html](http://agiledata.org/essays/databaseRefactoringCatalog.html)
 - [https://engineering.gusto.com/does-this-code-spark-joy/](https://engineering.gusto.com/does-this-code-spark-joy/)
-- [[computer_programming)](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming|https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)]])
+- [computer_programming](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming|https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)
 - [https://www.youtube.com/watch?v=BFFY9Zor6zw](https://www.youtube.com/watch?v=BFFY9Zor6zw)
 - [Martin Fowler: Code Smell](https://martinfowler.com/bliki/CodeSmell.html)
 - [Wikipedia: Code smell](https://en.wikipedia.org/wiki/Code_smell)
