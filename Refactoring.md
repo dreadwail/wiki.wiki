@@ -13,11 +13,11 @@
 ## Resources
 
 - [Martin Fowler: Refactoring Catalog](https://refactoring.com/catalog/)
-- [Martin Fowler: Refactoring (Book)](https://martinfowler.com/books/refactoring.html)
+- [[Book)](https://martinfowler.com/books/refactoring.html|Martin Fowler: Refactoring (Book)]]
 - [https://refactoring.guru/refactoring/catalog](https://refactoring.guru/refactoring/catalog)
 - [https://refactoring.guru/refactoring/techniques](https://refactoring.guru/refactoring/techniques)
 - [https://www.industriallogic.com/xp/refactoring/catalog.html](https://www.industriallogic.com/xp/refactoring/catalog.html)
 - [http://agiledata.org/essays/databaseRefactoringCatalog.html](http://agiledata.org/essays/databaseRefactoringCatalog.html)
 - [https://engineering.gusto.com/does-this-code-spark-joy/](https://engineering.gusto.com/does-this-code-spark-joy/)
-- [https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))
+- [[computer_programming)](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming|https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming)]])
 - [https://www.youtube.com/watch?v=BFFY9Zor6zw](https://www.youtube.com/watch?v=BFFY9Zor6zw)

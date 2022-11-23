@@ -10,12 +10,12 @@ With all that in mind it’s best to make code as readable as possible by limiti
 
 **Code smell:** [https://refactoring.guru/smells/long-method](https://refactoring.guru/smells/long-method)
 
-**Refactoring:** [https://refactoring.guru/extract-method#typescript](https://refactoring.guru/extract-method#typescript)
+**Refactoring:** [[https://refactoring.guru/extract-method#typescript](https://refactoring.guru/extract-method#typescript]]
 
 ## Resources
 
 - [https://refactoring.guru/smells/long-method](https://refactoring.guru/smells/long-method)
-- [https://refactoring.guru/extract-method#typescript](https://refactoring.guru/extract-method#typescript)
+- [[https://refactoring.guru/extract-method#typescript](https://refactoring.guru/extract-method#typescript]]
 - [Martin Fowler: Function Length](https://martinfowler.com/bliki/FunctionLength.html)
 - [InformIT: Long Function](https://www.informit.com/articles/article.aspx?p=2952392&seqNum=3)
 - [https://medium.com/@joshsaintjacque/whats-the-problem-with-long-methods-72203f516cdb](https://medium.com/@joshsaintjacque/whats-the-problem-with-long-methods-72203f516cdb)

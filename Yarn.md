@@ -19,5 +19,5 @@ For more information see:
 
 No, never. For details on why see:
 
-- [Should you manually modify yarn.lock?](https://www.arahansen.com/the-ultimate-guide-to-yarn-lock-lockfiles/#should-you-manually-modify-yarnlock)
-- [Yarn.lock - managed by Yarn](https://classic.yarnpkg.com/lang/en/docs/yarn-lock/#toc-managed-by-yarn)
+- [[https://www.arahansen.com/the-ultimate-guide-to-yarn-lock-lockfiles/#should-you-manually-modify-yarnlock]]
+- [[https://classic.yarnpkg.com/lang/en/docs/yarn-lock/#toc-managed-by-yarn]]

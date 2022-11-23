@@ -9,5 +9,6 @@
   "url-into-selection",
   "obsidian-dangling-links",
   "obsidian-auto-link-title",
-  "obsidian-git"
+  "obsidian-git",
+  "obsidian-link-converter"
 ]

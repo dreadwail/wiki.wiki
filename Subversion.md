@@ -1,1 +1,1 @@
-See [SVN](SVN.md)
+See [[SVN]]

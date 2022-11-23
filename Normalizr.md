@@ -4,4 +4,4 @@ A library to help automatically normalize incoming API responses into shapes app
 
 - [https://github.com/paularmstrong/normalizr](https://github.com/paularmstrong/normalizr)
 - [https://redux.js.org/usage/structuring-reducers/normalizing-state-shape](https://redux.js.org/usage/structuring-reducers/normalizing-state-shape)
-- [Normalize Complex Nested Relational State](https://redux.js.org/style-guide/#normalize-complex-nestedrelational-state)
+- [[https://redux.js.org/style-guide/#normalize-complex-nestedrelational-state]]

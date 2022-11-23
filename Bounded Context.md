@@ -1,1 +1,1 @@
-See [Domain Driven Design](Domain%20Driven%20Design.md)
+See [[Domain Driven Design]]

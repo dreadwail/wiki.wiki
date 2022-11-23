@@ -1,1 +1,1 @@
-See [Java](Java.md)
+See [[Java]]

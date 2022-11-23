@@ -2,7 +2,7 @@
 
 - [https://react-redux.js.org/](https://react-redux.js.org/)
 - [https://github.com/reduxjs/react-redux](https://github.com/reduxjs/react-redux)
-- [Use the React-Redux Hooks API](https://redux.js.org/style-guide/#use-the-react-redux-hooks-api)
+- [[https://redux.js.org/style-guide/#use-the-react-redux-hooks-api]]
 - [React-Redux Links](https://github.com/markerikson/react-redux-links)
 
 ## TypeScript

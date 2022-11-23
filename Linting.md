@@ -1,8 +1,8 @@
 #lint #linting #linter #eslint #supression #lint-supression #lint-suppressions
 
-- [https://en.wikipedia.org/wiki/Lint_(software)](https://en.wikipedia.org/wiki/Lint_(software))
+- [[software)](https://en.wikipedia.org/wiki/Lint_(software|https://en.wikipedia.org/wiki/Lint_(software)]])
 - [https://astexplorer.net/](https://astexplorer.net/)
-- [ESLint](ESLint.md)
+- [[ESLint]]
 
 ## Lint Suppressions
 

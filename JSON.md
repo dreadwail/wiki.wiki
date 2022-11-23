@@ -7,5 +7,5 @@
 - [https://jsonlint.com/](https://jsonlint.com/)
 - [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
 - [https://en.wikipedia.org/wiki/Douglas_Crockford](https://en.wikipedia.org/wiki/Douglas_Crockford)
-- [JSON Schema](JSON%20Schema.md)
-- [JQ](JQ.md)
+- [[JSON Schema]]
+- [[JQ]]

@@ -15,7 +15,7 @@ Docker provides the ability to package and run an application in a loosely isola
 | Image | An image is a read-only template with instructions for creating a Docker container. |
 | Container | A container is a runnable instance of an image. |
 | Namespaces | Docker uses a technology called namespaces to provide the isolated workspace called the container. When you run a container, Docker creates a set of namespaces for that container. These namespaces provide a layer of isolation. Each aspect of a container runs in a separate namespace and its access is limited to that namespace. |
-| Docker Compose | A way to orchestrate multiple Docker containers at once. [Docker Compose](Docker%20Compose.md) |
+| Docker Compose | A way to orchestrate multiple Docker containers at once. [[Docker Compose]] |
 
 ## Setup
 
@@ -59,7 +59,7 @@ Common flags:
 -name  // give container a name
 ```
 
-![](assets/dockercli.jpg)
+![[dockercli.jpg]]
 
 ## Dockerfile
 
@@ -87,7 +87,7 @@ To build with a specific name/tag:
 
 ## Docker Compose
 
-[Docker Compose](Docker%20Compose.md)
+[[Docker Compose]]
 
 ## Secrets
 

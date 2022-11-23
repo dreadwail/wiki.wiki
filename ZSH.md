@@ -1,1 +1,1 @@
-See [Shell](Shell.md)
+See [[Shell]]

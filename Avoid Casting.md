@@ -2,7 +2,7 @@
 
 - https://programming.protips.wiki/dont-outsmart-typechecker/
 
-When using a typed language ([TypeScript](TypeScript.md), for example) there is often the ability to “cast” something to be a certain type:
+When using a typed language ([[TypeScript]], for example) there is often the ability to “cast” something to be a certain type:
 
 ```ts
 type Person = {
@@ -19,7 +19,7 @@ This basically says:
 
 > _“I know what the type here actually is, so I’m going to tell the compiler what the variable’s shape is”._
 
-An example of when you might use this in practice is if you get some [JSON](JSON.md) back over the wire and you want to tell the compiler just what kind of thing that JSON represents:
+An example of when you might use this in practice is if you get some [[JSON]] back over the wire and you want to tell the compiler just what kind of thing that JSON represents:
 
 ```ts
 const response = await fetch(url);

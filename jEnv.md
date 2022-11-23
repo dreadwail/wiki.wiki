@@ -1,6 +1,6 @@
 #jenv #java #jdk #jre #jvm
 
-A way to manage multiple [Java](Java.md) version installs on your machine.
+A way to manage multiple [[Java]] version installs on your machine.
 
 - [https://www.jenv.be/](https://www.jenv.be/)
 - [https://github.com/jenv/jenv](https://github.com/jenv/jenv)

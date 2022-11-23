@@ -8,7 +8,7 @@ Articulate in code whenever possible. Using comments about code runs the risk of
 
 - [https://refactoring.guru/smells/comments](https://refactoring.guru/smells/comments)  
 
-![|300](assets/basmati.png)
+![[basmati.png||300]]
 
 ## Explain “why” not “what” or “how”
 

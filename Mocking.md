@@ -1,1 +1,1 @@
-See [Testing](Testing.md)
+See [[Testing]]

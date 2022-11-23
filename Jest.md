@@ -11,8 +11,8 @@ Jest is a testing framework for javascript.
 
 - [Mock Functions](https://jestjs.io/docs/mock-functions)
 - [Mock Functions API](https://jestjs.io/docs/mock-function-api)
-- [Mock Modules](https://jestjs.io/docs/jest-object#mock-modules)
-- [Jest Object: Mock Functions](https://jestjs.io/docs/jest-object#mock-functions)
+- [[https://jestjs.io/docs/jest-object#mock-modules]]
+- [[https://jestjs.io/docs/jest-object#mock-functions]]
 - [https://jestjs.io/docs/timer-mocks](https://jestjs.io/docs/timer-mocks)
 - [https://jestjs.io/docs/es6-class-mocks](https://jestjs.io/docs/es6-class-mocks)
 - [https://jestjs.io/docs/bypassing-module-mocks](https://jestjs.io/docs/bypassing-module-mocks)

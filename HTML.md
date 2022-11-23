@@ -1,1 +1,1 @@
-See [DOM](DOM.md)
+See [[DOM]]

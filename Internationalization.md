@@ -1,1 +1,1 @@
-See [I18n](I18n.md)
+See [[I18n]]

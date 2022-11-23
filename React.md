@@ -4,15 +4,15 @@ A declarative, efficient, and flexible component-based JavaScript library for bu
 
 - [https://reactjs.org/](https://reactjs.org/)
 - [https://github.com/facebook/react](https://github.com/facebook/react)
-- [https://en.wikipedia.org/wiki/React_(JavaScript_library)](https://en.wikipedia.org/wiki/React_(JavaScript_library))
+- [[JavaScript_library)](https://en.wikipedia.org/wiki/React_(JavaScript_library|https://en.wikipedia.org/wiki/React_(JavaScript_library)]])
 - [https://facebook.github.io/flux/docs/overview](https://facebook.github.io/flux/docs/overview)
 - [https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
 - [https://create-react-app.dev/](https://create-react-app.dev/)
 - [https://reactnative.dev/docs/getting-started](https://reactnative.dev/docs/getting-started)
 - [https://dmitripavlutin.com/7-architectural-attributes-of-a-reliable-react-component/](https://dmitripavlutin.com/7-architectural-attributes-of-a-reliable-react-component/)
 - [https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/](https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/)
-- [React Testing Library](React%20Testing%20Library.md)
-- [React Hooks Testing Library](React%20Hooks%20Testing%20Library.md)
+- [[React Testing Library]]
+- [[React Hooks Testing Library]]
 
 ## TypeScript
 
@@ -20,28 +20,28 @@ A declarative, efficient, and flexible component-based JavaScript library for bu
 - https://reactjs.org/docs/static-type-checking.html
 - https://github.com/typescript-cheatsheets/react
 - https://react-typescript-cheatsheet.netlify.app/docs/basic/setup/
-- [TypeScript](TypeScript.md)
+- [[TypeScript]]
 
 ## Capitalizing Component Names
 
 Here is some guidance on why capitalization is important for components:  
-[https://reactjs.org/docs/jsx-in-depth.html#user-defined-components-must-be-capitalized](https://reactjs.org/docs/jsx-in-depth.html#user-defined-components-must-be-capitalized)
+[[https://reactjs.org/docs/jsx-in-depth.html#user-defined-components-must-be-capitalized](https://reactjs.org/docs/jsx-in-depth.html#user-defined-components-must-be-capitalized]]
 
 ## Direct Invocation vs JSX/TSX Invocation
 
 Here is some guidance about why you shouldn't use direct-invocation like `Foo()` on JSX returning functions (components) and should use `<Foo />` instead:
 
 - [https://kentcdodds.com/blog/dont-call-a-react-function-component](https://kentcdodds.com/blog/dont-call-a-react-function-component)  
-- [https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions)
+- [[https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions]]
 
 Here are some more resources which may help to understand why React hooks break when using direct invocation, and why direct invocation breaks TSX/JSX optimizations:
 
 - [https://stackoverflow.com/questions/53729917/react-hooks-whats-happening-under-the-hood](https://stackoverflow.com/questions/53729917/react-hooks-whats-happening-under-the-hood)
-- [https://reactjs.org/docs/hooks-faq.html#how-does-react-associate-hook-calls-with-components](https://reactjs.org/docs/hooks-faq.html#how-does-react-associate-hook-calls-with-components)
+- [[https://reactjs.org/docs/hooks-faq.html#how-does-react-associate-hook-calls-with-components](https://reactjs.org/docs/hooks-faq.html#how-does-react-associate-hook-calls-with-components]]
 - [https://eliav2.github.io/how-react-hooks-work/](https://eliav2.github.io/how-react-hooks-work/)
 - [https://medium.com/the-guild/under-the-hood-of-reacts-hooks-system-eb59638c9dba](https://medium.com/the-guild/under-the-hood-of-reacts-hooks-system-eb59638c9dba)
-- [https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions)
-- [https://reactjs.org/docs/reconciliation.html#the-diffing-algorithm](https://reactjs.org/docs/reconciliation.html#the-diffing-algorithm)
+- [[https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions]]
+- [[https://reactjs.org/docs/reconciliation.html#the-diffing-algorithm](https://reactjs.org/docs/reconciliation.html#the-diffing-algorithm]]
 
 ## Functional State Setters
 
@@ -68,7 +68,7 @@ const onNewFoo = useCallback((foo: string) => {
 ```
 
 Here's a page talking about this approach and why it's important:
-[https://beta.reactjs.org/apis/usestate#updating-state-based-on-the-previous-state](https://beta.reactjs.org/apis/usestate#updating-state-based-on-the-previous-state)
+[[https://beta.reactjs.org/apis/usestate#updating-state-based-on-the-previous-state](https://beta.reactjs.org/apis/usestate#updating-state-based-on-the-previous-state]]
 
 ## Props Naming
 

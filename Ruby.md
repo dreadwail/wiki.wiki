@@ -3,11 +3,11 @@
 Ruby is an interpreted, high-level, general-purpose programming language which supports multiple programming paradigms. It was designed with an emphasis on programming productivity and simplicity.
 
 - [https://www.ruby-lang.org/en/](https://www.ruby-lang.org/en/)
-- [https://en.wikipedia.org/wiki/Ruby_(programming_language)](https://en.wikipedia.org/wiki/Ruby_(programming_language))
+- [[programming_language)](https://en.wikipedia.org/wiki/Ruby_(programming_language|https://en.wikipedia.org/wiki/Ruby_(programming_language)]])
 
 ## Bundler
 
-[Bundler](Bundler.md)
+[[Bundler]]
 
 ## Testing
 
@@ -64,20 +64,20 @@ $ -w True if option -w is set.
 
 ### Rspec
 
-[RSpec](RSpec.md)
+[[RSpec]]
 
 ### Minitest
 
-[Minitest](Minitest.md)
+[[Minitest]]
         
 ## Ruby on Rails
 
-[Ruby on Rails](Ruby%20on%20Rails.md)
+[[Ruby on Rails]]
     
 ## Padrino
 
-[Padrino](Padrino.md)
+[[Padrino]]
 
 ## RTanque
 
-[RTanque](RTanque.md)
+[[RTanque]]

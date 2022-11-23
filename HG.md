@@ -1,1 +1,1 @@
-See [Mercurial](Mercurial.md)
+See [[Mercurial]]

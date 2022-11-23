@@ -1,6 +1,6 @@
 #caddy #webserver #web-server #nginx
 
-Caddy is a powerful, enterprise-ready, open source web server with automatic HTTPS written in [Go](Go.md)
+Caddy is a powerful, enterprise-ready, open source web server with automatic HTTPS written in [[Go]]
 
 -   [Caddy](https://caddyserver.com/)
 -   [https://github.com/abiosoft/caddy-git](https://github.com/abiosoft/caddy-git)

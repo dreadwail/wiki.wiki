@@ -1,6 +1,6 @@
 #ajv #javascript #json #json-schema #validation #validator #validate #form #forms
 
-AJV is a [JSON Schema](JSON%20Schema.md) validator.
+AJV is a [[JSON Schema]] validator.
 
 - [AJV](https://ajv.js.org/)
 - [API docs](https://ajv.js.org/api.html)
@@ -9,7 +9,7 @@ AJV is a [JSON Schema](JSON%20Schema.md) validator.
 
 ## JSON Schema
 
-[JSON Schema](JSON%20Schema.md)
+[[JSON Schema]]
 
 ## Type Definition
 
@@ -19,7 +19,7 @@ AJV is a [JSON Schema](JSON%20Schema.md) validator.
 ## Referencing other fields
 
 - [https://datatracker.ietf.org/doc/rfc6901/](https://datatracker.ietf.org/doc/rfc6901/)
-- [https://opis.io/json-schema/2.x/pointers.html#relative-pointers](https://opis.io/json-schema/2.x/pointers.html#relative-pointers)
+- [[https://opis.io/json-schema/2.x/pointers.html#relative-pointers](https://opis.io/json-schema/2.x/pointers.html#relative-pointers]]
 - [https://datatracker.ietf.org/doc/html/draft-luff-relative-json-pointer-00](https://datatracker.ietf.org/doc/html/draft-luff-relative-json-pointer-00)
 
 ## Related OSS

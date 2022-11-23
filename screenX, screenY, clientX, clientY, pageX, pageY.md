@@ -13,4 +13,4 @@ Relative to the top left of the physical screen/monitor, this reference point on
 `clientX` and `clientY`:  
 Relative to the upper left edge of the content area ([the viewport](https://stackoverflow.com/questions/2939693/what-is-view-port-in-html)) of the browser window. This point does not move even if the user moves a scrollbar from within the browser.
 
-![|600](assets/screenxy.png)
+![[screenxy.png||600]]

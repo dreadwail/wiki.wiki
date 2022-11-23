@@ -1,1 +1,1 @@
-See [CI & CD](CI%20&%20CD.md)
+See [[CI & CD]]

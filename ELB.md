@@ -10,7 +10,7 @@ Also known as “Classic” load balancer.
 
 ## Differences with ALB
 
--   ELBs are slightly more expensive than [ALB](ALB.md)
+-   ELBs are slightly more expensive than [[ALB]]
 -   ELBs can operate with raw TCP in addition to HTTP and HTTPS, whereas ALB can only use HTTP and HTTPS.
 
 ## Routing
@@ -19,4 +19,4 @@ Routing to your service nodes is done by least-connections (the node that has th
 
 ## Deploys
 
-ELBs belong to an individual deployment’s [CloudFormation](CloudFormation.md) stack: when you deploy a new version of your service, you get a new set of ELBs being spun up with it. If your service handles many connections per second, you may have connectivity issues on deployment as the brand-new ELB struggles to handle the sudden switch-over of traffic to it.
+ELBs belong to an individual deployment’s [[CloudFormation]] stack: when you deploy a new version of your service, you get a new set of ELBs being spun up with it. If your service handles many connections per second, you may have connectivity issues on deployment as the brand-new ELB struggles to handle the sudden switch-over of traffic to it.

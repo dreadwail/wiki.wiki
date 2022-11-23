@@ -1,6 +1,6 @@
 #css #cascading-style-sheets #style #styles #style-sheet #stylesheet #specificity #dom
 
-![|300](assets/css.gif)
+![[css.gif||300]]
 
 - [https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)

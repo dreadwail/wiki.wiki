@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 ## Script Tags
 
-[Script Tags](Script%20Tags.md)
+[[Script Tags]]
 
 ## Reflow / Repaint
 

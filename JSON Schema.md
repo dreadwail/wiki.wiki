@@ -1,6 +1,6 @@
 #json #json-schema #ajv #schema
 
-JSON Schema is a way to define schemas using [JSON](JSON.md) and validate documents against them.
+JSON Schema is a way to define schemas using [[JSON]] and validate documents against them.
 
 Some common use-cases are:
 
@@ -16,11 +16,11 @@ Some common use-cases are:
 ## Pointers / References
  
 - [https://datatracker.ietf.org/doc/rfc6901/](https://datatracker.ietf.org/doc/rfc6901/)
-- [https://opis.io/json-schema/2.x/pointers.html#relative-pointers](https://opis.io/json-schema/2.x/pointers.html#relative-pointers)
+- [[https://opis.io/json-schema/2.x/pointers.html#relative-pointers](https://opis.io/json-schema/2.x/pointers.html#relative-pointers]]
 - [https://datatracker.ietf.org/doc/html/draft-luff-relative-json-pointer-00](https://datatracker.ietf.org/doc/html/draft-luff-relative-json-pointer-00)
         
 ## Forms
 
 - [https://react-jsonschema-form.readthedocs.io/](https://react-jsonschema-form.readthedocs.io/)
 - [https://rjsf-team.github.io/react-jsonschema-form/](https://rjsf-team.github.io/react-jsonschema-form/)
-- [AJV](AJV.md)
+- [[AJV]]

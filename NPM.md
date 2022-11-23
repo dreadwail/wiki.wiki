@@ -1,8 +1,8 @@
 #npm #node #js #javascript #ts #typescript #package #packages #package-manager #yarn #package-lock
 
-[NPM](https://www.npmjs.com/) is both the name of a package manager for JavaScript as well as the name of the public package registry that both NPM and [Yarn](Yarn.md) leverage. It supports installing global dependencies as well as project dependencies specified in `package.json` files.
+[NPM](https://www.npmjs.com/) is both the name of a package manager for JavaScript as well as the name of the public package registry that both NPM and [[Yarn]] leverage. It supports installing global dependencies as well as project dependencies specified in `package.json` files.
 
-Originally it was the only package manager but then [Yarn](Yarn.md) was created as an alternative.
+Originally it was the only package manager but then [[Yarn]] was created as an alternative.
 
 -   [https://www.npmjs.com/](https://www.npmjs.com/)
 

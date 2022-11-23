@@ -8,7 +8,7 @@
 
 ## BASH
 - [https://www.gnu.org/software/bash/](https://www.gnu.org/software/bash/)
-- [https://en.wikipedia.org/wiki/Bash_(Unix_shell)](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
+- [[Unix_shell)](https://en.wikipedia.org/wiki/Bash_(Unix_shell|https://en.wikipedia.org/wiki/Bash_(Unix_shell)]])
 
 ## ZSH
 - [https://www.zsh.org/](https://www.zsh.org/)

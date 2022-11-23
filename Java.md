@@ -2,11 +2,11 @@
 
 Java is a high-level, class-based, object-oriented programming language.
 
-- [https://en.wikipedia.org/wiki/Java_(programming_language)](https://en.wikipedia.org/wiki/Java_(programming_language))
+- [[programming_language)](https://en.wikipedia.org/wiki/Java_(programming_language|https://en.wikipedia.org/wiki/Java_(programming_language)]])
 - [https://www.java.com/](https://www.java.com/)
 - [https://google.github.io/styleguide/javaguide.html](https://google.github.io/styleguide/javaguide.html)
 - [http://steve-yegge.blogspot.com/2006/03/execution-in-kingdom-of-nouns.html](http://steve-yegge.blogspot.com/2006/03/execution-in-kingdom-of-nouns.html)
-- [jEnv](jEnv.md)
+- [[jEnv]]
 
 ## JDK
 

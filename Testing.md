@@ -11,7 +11,7 @@
 
 ### Classical vs Mockist
 
-- [https://martinfowler.com/articles/mocksArentStubs.html#ClassicalAndMockistTesting](https://martinfowler.com/articles/mocksArentStubs.html#ClassicalAndMockistTesting)
+- [[https://martinfowler.com/articles/mocksArentStubs.html#ClassicalAndMockistTesting](https://martinfowler.com/articles/mocksArentStubs.html#ClassicalAndMockistTesting]]
 - https://github.com/testdouble/contributing-tests/wiki/Detroit-school-TDD
 - https://github.com/testdouble/contributing-tests/wiki/London-school-TDD
 - https://github.com/testdouble/contributing-tests/wiki/Tests%27-Influence-on-Design
@@ -45,15 +45,15 @@
 
 ## Test Driven Development
 
-[Test Driven Development](Test%20Driven%20Development.md)
+[[Test Driven Development]]
 
 ## Arrange Act Assert / Given When Then
 
-[Arrange Act Assert](Arrange%20Act%20Assert.md)
+[[Arrange Act Assert]]
 
 ## Testing Pyramid
 
-[Testing Pyramid](Testing%20Pyramid.md)
+[[Testing Pyramid]]
 
 ## Avoid Deep Nesting in Tests
 
@@ -61,24 +61,24 @@
 
 ## Avoid IO in Unit Tests
 
-[Avoid IO in Unit Tests](Avoid%20IO%20in%20Unit%20Tests.md)
+[[Avoid IO in Unit Tests]]
 
 ## Single Assertion per Test
 
-[Single Assertion per Test](Single%20Assertion%20per%20Test.md)
+[[Single Assertion per Test]]
 
 ## Jest
 
-[Jest](Jest.md)
+[[Jest]]
 
 ## Minitest
 
-[Minitest](Minitest.md)
+[[Minitest]]
 
 ## RSpec
 
-[RSpec](RSpec.md)
+[[RSpec]]
 
 ## JUnit
 
-[JUnit](JUnit.md)
+[[JUnit]]

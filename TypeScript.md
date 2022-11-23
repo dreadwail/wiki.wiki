@@ -1,6 +1,6 @@
 #typescript #ts #type #types #microsoft #javascript #language #programming-language #languages #programming-languages
 
-TypeScript is a strongly typed programming language that builds on [JavaScript](JavaScript.md).
+TypeScript is a strongly typed programming language that builds on [[JavaScript]].
 
 - [TypeScript Docs](https://www.typescriptlang.org/)
 - [Wikipedia: TypeScript](https://en.wikipedia.org/wiki/TypeScript)
@@ -18,8 +18,8 @@ TypeScript is a strongly typed programming language that builds on [JavaScript](
 - [https://www.typescriptlang.org/docs/handbook/2/narrowing.html](https://www.typescriptlang.org/docs/handbook/2/narrowing.html)
 - [https://jst.hashnode.dev/javascript-higher-order-functions-map-filter-and-reduce](https://jst.hashnode.dev/javascript-higher-order-functions-map-filter-and-reduce)
 - [https://blog.yoavlavi.com/state-machines-would-have-saved-the-roman-republic/](https://blog.yoavlavi.com/state-machines-would-have-saved-the-roman-republic/)
-- [TypeScript: Discriminated Unions](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes-func.html#discriminated-unions)
-- [TypeScript: Unions](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes-func.html#unions)
+- [[https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes-func.html#discriminated-unions]]
+- [[https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes-func.html#unions]]
 
 ### Partial
 

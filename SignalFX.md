@@ -1,7 +1,7 @@
 #signalfx #splunk #metric #metrics #dashboard #dashboards #dashboarding
 
 
-SignalFX is a metrics and dashboarding tool. It was acquired by [Splunk](Splunk.md) in 2019.
+SignalFX is a metrics and dashboarding tool. It was acquired by [[Splunk]] in 2019.
 
 - [Wikipedia: SignalFX](https://en.wikipedia.org/wiki/SignalFx)
 - [SignalFlow language](https://dev.splunk.com/observability/docs/signalflow/)
