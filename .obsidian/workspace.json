@@ -4,15 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "39531e70d8eadc2f",
+        "id": "841a44fce867a7a2",
         "type": "tabs",
         "children": [
           {
-            "id": "4b171c22318da099",
+            "id": "17f859f6bc9b85ab",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "Comments.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
             }
           }
         ]
@@ -148,7 +153,7 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "91061e776215888c",
+  "active": "17f859f6bc9b85ab",
   "lastOpenFiles": [
     "Source Control.md",
     "TypeScript.md",

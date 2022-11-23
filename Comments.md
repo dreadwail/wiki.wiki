@@ -10,6 +10,8 @@ Articulate in code whenever possible. Using comments about code runs the risk of
 
 ![[basmati.png||300]]
 
+![|300](assets/basmati.png)
+
 ## Explain “why” not “what” or “how”
 
 Comments should be reserved for explaining non-intuitive code where a plain-english explanation will benefit the next maintainer of the code. These comments should explain “why” something is the way it is, because the “what” and “how” are already present (that’s the code).
