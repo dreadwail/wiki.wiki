@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Docker Compose.md",
+                "file": "Datadog.md",
                 "mode": "preview",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Docker Compose.md",
+                "file": "Datadog.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Docker Compose.md",
+                "file": "Datadog.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Docker Compose.md"
+                "file": "Datadog.md"
               }
             }
           },
@@ -155,15 +155,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
-    "Docker Architecture.md",
+    "Druid.md",
+    "EC2.md",
     "Docker Compose.md",
+    "Docker Architecture.md",
     "Deleting Code.md",
     "Docker.md",
     "JSON Schema.md",
     "Jest.md",
     "Java.md",
-    "Immutable JS.md",
-    "Glob.md",
-    "Database.md"
+    "Immutable JS.md"
   ]
 }
