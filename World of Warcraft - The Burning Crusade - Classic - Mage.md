@@ -2,7 +2,31 @@
 
 These are notes I took while playing a Mage during TBC Classic.
 
-## Tactics
+## Consumables
+
+These are listed by which share cooldowns (mutually exclusive).  
+  
+**Flask:** [Flask of Pure Death](https://tbc.wowhead.com/item=22866/flask-of-pure-death)  
+**Flask:** [Shattrath Flask of Pure Death](https://tbc.wowhead.com/item=35716/shattrath-flask-of-pure-death) (Scryer [vendor](https://tbc.wowhead.com/npc=23483/arcanist-xorith), Costs 1 [Mark of the Illidari](https://tbc.wowhead.com/item=32897/mark-of-the-illidari), Requires exalted Cenarion Expedition, Sha'tar, Scryer)  
+**Food:** [Blackened Basilisk](https://tbc.wowhead.com/item=27657/blackened-basilisk) / [Crunchy Serpent](https://tbc.wowhead.com/spell=38868/crunchy-serpent) / [Poached Bluefish](https://tbc.wowhead.com/item=27665/poached-bluefish)  
+**Potion:** [Super Mana Potion](https://tbc.wowhead.com/item=22832/super-mana-potion) / [Destruction Potion](https://tbc.wowhead.com/item=22839/destruction-potion)  
+**Item:** Mana Gem (Summoned) / [Flame Cap](https://tbc.wowhead.com/item=22788/flame-cap) / Demonic Rune  
+**Weapon Oil:** [Brilliant Wizard Oil](https://tbc.wowhead.com/item=20749/brilliant-wizard-oil)  
+
+### Cheaper Alternatives
+
+**Flask:** [Flask of Supreme Power](https://tbc.wowhead.com/item=13512/flask-of-supreme-power)  
+**Battle Elixir:** [Elixir of Major Firepower](https://tbc.wowhead.com/item=22833/elixir-of-major-firepower)  
+**Guardian Elixir:** Elixir of Empowerment, Elixir of Major Mageblood, Elixir of Draenic Wisdom  
+**Food:** Skullfish Soup, Juicy Bear Burger  
+**Potion:**   
+**Weapon Oil:** Superior Wizard Oil
+
+## Mac
+
+## AOE Farming
+
+### Tactics
 
 1.  Keep yourself buffed with  [Arcane Intellect](https://classic.wowhead.com/spell=10157/arcane-intellect),  [Frost Armor](https://classic.wowhead.com/spell=7301/frost-armor) or  [Ice Armor](https://classic.wowhead.com/spell=10220/ice-armor) (later) and  [Ice Barrier](https://classic.wowhead.com/spell=13033/ice-barrier) at all times.
 2.  Use your mount and / or Wand to quickly aggro nearby packs of melee enemies and run around until they start dealing significant damage to you or become tightly packed. You can force even very large groups of spread out enemies to pack up tightly by using  [Ice Block](https://classic.wowhead.com/spell=11958/ice-block) after pulling but keep in mind its long cooldown.
@@ -12,7 +36,7 @@ These are notes I took while playing a Mage during TBC Classic.
 6.  Once enemies are low health, consider using  [Arcane Explosion](https://classic.wowhead.com/spell=10202/arcane-explosion) / your Wand to finish them off.
 7.  If at any point you've got your pet out, remember to use their nova as a secondary Frost Nova. This is macro-able.
 
-## **AOE Farm Spots**
+### **Farm Spots**
 
 [https://www.youtube.com/watch?v=HSB6DjsUqis](https://www.youtube.com/watch?v=HSB6DjsUqis)
 
