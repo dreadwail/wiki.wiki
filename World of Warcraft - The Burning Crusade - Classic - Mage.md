@@ -15,3 +15,9 @@ These are notes I took while playing a Mage during TBC Classic.
 ## **AOE Farm Spots**
 
 [https://www.youtube.com/watch?v=HSB6DjsUqis](https://www.youtube.com/watch?v=HSB6DjsUqis)
+
+!(assets/aoe-terrokar.png)
+!(assets/aoe-shadowmoon.png)
+!(assets/aoe-netherstorm.png)
+!(assets/aoe-nagrang.png)
+!(assets/aoe-hellfire.png)
