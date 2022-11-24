@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Refactoring.md",
+                "file": "Shell.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Refactoring.md",
+                "file": "Shell.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Refactoring.md",
+                "file": "Shell.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Refactoring.md"
+                "file": "Shell.md"
               }
             }
           },
@@ -155,15 +155,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Ruby.md",
+    "Reselect.md",
+    "Refactoring.md",
     "Redux.md",
     "Redux-Thunk.md",
     "React.md",
     "React-Redux.md",
     "React Testing Library.md",
     "Python.md",
-    "Padrino.md",
-    "Normalizr.md",
-    "Martin Fowler.md",
-    "Magic Numbers.md"
+    "Padrino.md"
   ]
 }
