@@ -268,6 +268,233 @@ Use the highest mana gem available with one button (level 70)
 
 ## Gear
 
+### Pre-Raid Best in Slot
+
+Helm  
+
+-   [Spellstrike Hood - Tailoring - Nethekurse - Shattered Halls](https://tbc.wowhead.com/item=24312/pattern-spellstrike-hood)
+-   [**Evoker's Helmet of Second Sight - Quest - Shadowmoon Valley**](https://tbc.wowhead.com/item=31104/evokers-helmet-of-second-sight)
+-   [Incanter's Cowl - Pathaleon - Mechanar](https://tbc.wowhead.com/item=28278/incanters-cowl)
+-   [**Mana-Etched Crown - Aeonus - Black Morass**](https://tbc.wowhead.com/item=28193/mana-etched-crown)
+-   [Hood of Oblivion - Harbinger Skyriss - Arcatraz](https://tbc.wowhead.com/item=28415/hood-of-oblivion)
+
+Neck  
+
+-   [Brooch of Heightened Potential - Blackheart - Shadow Labs](https://tbc.wowhead.com/item=28134/brooch-of-heightened-potential)
+-   [Hydra-fang Necklace - Ghaz'an - Underbog (Heroic)](https://tbc.wowhead.com/item=27758/hydra-fang-necklace)
+-   [Eye of the Night - Jewelcrafting - World BoE](https://tbc.wowhead.com/item=24116/eye-of-the-night)
+-   [**Warp Engineer's Prismatic Chain - Mechano Lord Capacitus - Mechanar**](https://tbc.wowhead.com/item=28254/warp-engineers-prismatic-chain)
+
+Shoulder  
+
+-   [Spaulders of the Torn-heart - Quest - Shadowmoon Valley](https://tbc.wowhead.com/item=30925/spaulders-of-the-torn-heart)
+-   [Mana-Etched Spaulders - Quagmirran - Slave Pens (Heroic)](https://tbc.wowhead.com/item=27796/mana-etched-spaulders)
+-   [**Spaulders of Oblivion - Murmur - Shadow Labs**](https://tbc.wowhead.com/item=27778/spaulders-of-oblivion)
+-   [**Mantle of Three Terrors - Chrono Lord Deja - Black Morass**](https://tbc.wowhead.com/item=27994/mantle-of-three-terrors)
+
+Back  
+
+-   [Sethekk Oracle Cloak - Talon King Ikiss - Sethekk Halls](https://tbc.wowhead.com/item=27981/sethekk-oracle-cloak)
+-   [**Cloak of Woven Energy - Quest - Netherstorm**](https://tbc.wowhead.com/item=29813/cloak-of-woven-energy)
+-   [Shawl of Shifting Probabilities - 25 Badges](https://tbc.wowhead.com/item=29369/shawl-of-shifting-probabilities)
+
+Chest  
+
+-   [**~~Spellfire Robe - Tailoring - Trainer](https://tbc.wowhead.com/item=21910/pattern-spellfire-robe) (Fire)~~**
+-   [Auchenai Anchorite's Robe - Quest - Auchenai Crypts](https://tbc.wowhead.com/item=29341/auchenai-anchorites-robe)
+-   [Warp-Infused Drape - Warp Splinter - Botanica](https://tbc.wowhead.com/item=28342/warp-infused-drape)
+
+Bracer  
+
+-   [Crimson Bracers of Gloom - Omor - Ramparts (Heroic)](https://tbc.wowhead.com/item=27462/crimson-bracers-of-gloom)
+-   [Arcanium Signet Bands - Hungarfen - Underbog (Heroic)](https://tbc.wowhead.com/item=27746/arcanium-signet-bands)
+-   [Bracers of Havok - Tailoring - World Drop](https://tbc.wowhead.com/item=24250/bracers-of-havok)
+-   [Bands of Negation - Nexus-Prince Shaffar - Mana Tombs (Heroic)](https://tbc.wowhead.com/item=29240/bands-of-negation)
+
+Hands  
+
+-   [Spellfire Gloves - Tailoring - Trainer](https://tbc.wowhead.com/item=21909/pattern-spellfire-gloves) **(Fire)**
+-   [Gloves of the Deadwatcher - Shirrak - Auchenai Crypts (Heroic)](https://tbc.wowhead.com/item=27493/gloves-of-the-deadwatcher)
+-   [**Globes of Oblivion - Warchief Kargath Bladefist - Shattered Halls**](https://tbc.wowhead.com/item=27537/gloves-of-oblivion)
+-   [Mana-Etched Gloves - Omor - Ramparts](https://tbc.wowhead.com/item=27465/mana-etched-gloves)
+
+Belt  
+
+-   [Spellfire Belt - Tailoring - Trainer](https://tbc.wowhead.com/item=21908/pattern-spellfire-belt) **(Fire)**
+-   [Belt of Depravity - Skyriss - Arcatraz (Heroic)](https://tbc.wowhead.com/item=29241/belt-of-depravity)
+-   [Girdle of Ruination - Tailoring - BoE](https://tbc.wowhead.com/item=24256/girdle-of-ruination)
+-   [**A'dal's Gift - Quest**](https://tbc.wowhead.com/item=31461/adals-gift)
+
+Legs  
+
+-   [**Spellstrike Pants - Tailoring - Murmur - Shadow Labs (Heroic)**](https://tbc.wowhead.com/item=24309/pattern-spellstrike-pants)
+-   [Breeches of the Occultist - Aeonus - Black Morass (Heroic)](https://tbc.wowhead.com/item=30531/breeches-of-the-occultist)
+-   [Khadgar's Kilt of Abjuration - Temporus - Black Morass](https://tbc.wowhead.com/item=28185/khadgars-kilt-of-abjuration)
+-   [Pantaloons of Flaming Wrath - Blood Guard Porung - Shattered Halls (Heroic)](https://tbc.wowhead.com/item=30709/pantaloons-of-flaming-wrath)
+-   [Kirin Tor Master's Trousers - Murmur - Shadow Labs (Heroic)](https://tbc.wowhead.com/item=30532/kirin-tor-masters-trousers)
+
+Boots  
+
+-   [Extravagant Boots of Malice - Tavarok - Mana Tombs (Heroic)](https://tbc.wowhead.com/item=27821/extravagant-boots-of-malice)
+-   [Sigil-Laced Boots - Skyriss - Arcatraz](https://tbc.wowhead.com/item=28406/sigil-laced-boots)
+-   [**Boots of the Nexus Warden - Quest - Netherstorm**](https://tbc.wowhead.com/item=30519/boots-of-the-nexus-warden)
+
+Rings  
+
+-   [Ashyen's Gift - Reputation - Cenarion Expedition](https://tbc.wowhead.com/item=29172/ashyens-gift)
+-   [Sparking Arcanite Ring - Epoch Hunter - Escape from Durnholde (Heroic)](https://tbc.wowhead.com/item=28227/sparking-arcanite-ring)
+-   [**Manastorm Band - Quest - Netherstorm**](https://tbc.wowhead.com/item=30366/manastorm-band)
+-   [Seal of the Exorcist - Spirit Shards](https://tbc.wowhead.com/item=28555/seal-of-the-exorcist)
+
+Trinkets  
+
+-   [**Scryer's Bloodgem - Reputation - Scryer**](https://tbc.wowhead.com/item=29132/scryers-bloodgem)
+-   [Icon of the Silver Crescent - Badges](https://tbc.wowhead.com/item=29370/icon-of-the-silver-crescent)
+-   [Quagmirran's Eye - Quagmirran - Slave Pens (Heroic)](https://tbc.wowhead.com/item=27683/quagmirrans-eye)
+-   [**Shiffar's Nexus-Horn - Skyriss - Arcatraz**](https://tbc.wowhead.com/item=28418/shiffars-nexus-horn)
+-   [Arcanist's Stone - Epoch Hunter - Escape from Durnholde (Heroic)](https://tbc.wowhead.com/item=28223/arcanists-stone)
+-   [Darkmoon Card: Crusade - Quest - Darkmoon Faire](https://tbc.wowhead.com/item=31856/darkmoon-card-crusade) (maybe.....)
+
+Wand  
+
+-   [Nether Core's Control Rod - Dalliah - Arcatraz](https://tbc.wowhead.com/item=28386/nether-cores-control-rod)
+-   [Illidari Rod of Discipline - Quest - SMV](https://tbc.wowhead.com/item=32872/illidari-rod-of-discipline) (P2?)
+-   [Voidfire Wand - Pandemonious - Mana Tombs](https://tbc.wowhead.com/item=25939/voidfire-wand)
+-   [The Black Stalk - The Black Stalker - Underbog (Heroic)](https://tbc.wowhead.com/item=29350/the-black-stalk)
+
+Weapon/Offhand  
+
+-   [1H - Blade of the Archmage - Reputation - Honor Hold](https://tbc.wowhead.com/item=29153/blade-of-the-archmage)
+-   [~~**1H - Greatsword of Horrid Dreams - Murmur - Shadow Labs](https://tbc.wowhead.com/item=27905/greatsword-of-horrid-dreams) (hit gear)**~~
+-   [1H - Eternium Runed Blade - Blacksmithing BOE - World Drop](https://tbc.wowhead.com/item=23554/eternium-runed-blade)
+-   [1H - Starlight Dagger - Mennu - Slave Pens (Heroic)](https://tbc.wowhead.com/item=27543/starlight-dagger) (hit gear)
+-   [1H - Continuum Blade - Reputation - Keepers of Time](https://tbc.wowhead.com/item=29185/continuum-blade) (hit gear)
+-   [OH - Flametongue Seal - Badges](https://tbc.wowhead.com/item=29270/flametongue-seal)
+-   [OH - Sapphiron's Wing Bone - 25 Badges](https://tbc.wowhead.com/item=29269/sapphirons-wing-bone)
+-   [OH - Lamp of Peaceful Radiance - Skyriss - Arcatraz](https://tbc.wowhead.com/item=28412/lamp-of-peaceful-radiance)
+-   [**OH - Star-Heart Lamp - Temporus - Escape from Durnholde**](https://tbc.wowhead.com/item=28187/star-heart-lamp)
+-   [OH - Khadgar's Knapsack - 25 Badges](https://tbc.wowhead.com/item=29273/khadgars-knapsack)
+-   [2H - Terokk's Shadowstaff - Ikiss - Sethekk Halls](https://tbc.wowhead.com/item=29355/terokks-shadowstaff)
+-   [2H - Warpstaff of the Arcanum - Warp Splinter - Botanica](https://tbc.wowhead.com/item=28341/warpstaff-of-arcanum)
+-   [2H - Grand Scepter of the Nexus-Kings - Shaffar - Mana Tombs (Heroic)](https://tbc.wowhead.com/item=27842/grand-scepter-of-the-nexus-kings)
+
+### Tier 4
+
+Helm  
+
+-   [Spellstrike Hood - Tailoring - Nethekurse - Shattered Halls](https://tbc.wowhead.com/item=24312/pattern-spellstrike-hood)
+-   [Collar of the Aldor - Prince Malchezaar - Karazhan](https://tbc.wowhead.com/item=29076/collar-of-the-aldor)
+-   [Uni-Mind Headdress - Netherspite - Karazhan](https://tbc.wowhead.com/item=28744/uni-mind-headdress)
+-   [Incanter's Cowl - Pathaleon - Mechanar](https://tbc.wowhead.com/item=28278/incanters-cowl)
+
+Neck  
+
+-   [Brooch of Unquenchable Fury - Moroes - Karazhan](https://tbc.wowhead.com/item=28530/brooch-of-unquenchable-fury)
+-   [Brooch of Heightened Potential - Blackheart - Shadow Labs](https://tbc.wowhead.com/item=28134/brooch-of-heightened-potential)
+-   [Adornment of Stolen Souls - Prince Malchezaar - Karazhan](https://tbc.wowhead.com/item=28762/adornment-of-stolen-souls)
+-   [Hydra-fang Necklace - Ghaz'an - Underbog (Heroic)](https://tbc.wowhead.com/item=27758/hydra-fang-necklace)
+
+Shoulder  
+
+-   [Pauldrons of the Aldor - High King Maulgar - Gruul's Lair](https://tbc.wowhead.com/item=29079/pauldrons-of-the-aldor)
+-   [Spaulders of the Torn-heart - Quest - Shadowmoon Valley](https://tbc.wowhead.com/item=30925/spaulders-of-the-torn-heart)
+-   [Mana-Etched Spaulders - Quagmirran - Slave Pens (Heroic)](https://tbc.wowhead.com/item=27796/mana-etched-spaulders)
+-   [Mantle of Three Terrors - Chrono Lord Deja - Black Morass](https://tbc.wowhead.com/item=27994/mantle-of-three-terrors)
+
+Back  
+
+-   [Ruby Drape of the Mysticant - Prince Malchezaar - Karazhan](https://tbc.wowhead.com/item=28766/ruby-drape-of-the-mysticant)
+-   [Sethekk Oracle Cloak - Talon King Ikiss - Sethekk Halls](https://tbc.wowhead.com/item=27981/sethekk-oracle-cloak)
+-   [Brute Cloak of the Ogre-Magi - High King Maulgar - Gruul's Lair](https://tbc.wowhead.com/item=28797/brute-cloak-of-the-ogre-magi)
+-   [Shawl of Shifting Probabilities - 25 Badges](https://tbc.wowhead.com/item=29369/shawl-of-shifting-probabilities)
+
+Chest  
+
+-   [Spellfire Robe - Tailoring - Trainer](https://tbc.wowhead.com/item=21910/pattern-spellfire-robe) **(Fire)**
+-   [Auchenai Anchorite's Robe - Quest - Auchenai Crypts](https://tbc.wowhead.com/item=29341/auchenai-anchorites-robe)
+-   [Vestments of the Aldor - Magtheridon - Magtheridon's Lair](https://tbc.wowhead.com/item=29077/vestments-of-the-aldor)
+
+Bracer  
+
+-   [Crimson Bracers of Gloom - Omor - Ramparts (Heroic)](https://tbc.wowhead.com/item=27462/crimson-bracers-of-gloom)
+-   [Arcanium Signet Bands - Hungarfen - Underbog (Heroic)](https://tbc.wowhead.com/item=27746/arcanium-signet-bands)
+-   [Bands of Neferious Deeds - Maiden - Karazhan](https://tbc.wowhead.com/item=28515/bands-of-nefarious-deeds)
+-   [Bracers of Havok - Tailoring - BoE](https://tbc.wowhead.com/item=24250/bracers-of-havok)
+
+Hands  
+
+-   [Spellfire Gloves - Tailoring - Trainer](https://tbc.wowhead.com/item=21909/pattern-spellfire-gloves) **(Fire)**
+-   [Handwraps of Flowing Thought - Attumen - Karazhan](https://tbc.wowhead.com/item=28507/handwraps-of-flowing-thought)
+-   [Gloves of the Aldor - Curator - Karazhan](https://tbc.wowhead.com/item=29080/gloves-of-the-aldor)
+-   [Soul-Eater's Handwraps - Magtheridon - Magtheridon's Lair](https://tbc.wowhead.com/item=28780/soul-eaters-handwraps)
+
+Belt  
+
+-   [Spellfire Belt - Tailoring - Trainer](https://tbc.wowhead.com/item=21908/pattern-spellfire-belt) **(Fire)**
+-   [Girdle of Ruination - Tailoring - BoE](https://tbc.wowhead.com/item=24256/girdle-of-ruination)
+-   [Inferno Waist Cord - Trash - Karazhan](https://tbc.wowhead.com/item=30673/inferno-waist-cord)
+-   [Belt of Divine Inspiration - High King Maulgar - Gruul's Lair](https://tbc.wowhead.com/item=28799/belt-of-divine-inspiration)
+-   [Belt of Depravity - Harbinger Skyriss - Arcatraz (Heroic)](https://tbc.wowhead.com/item=29241/belt-of-depravity)
+-   [Adal's Gift - Quest](https://tbc.wowhead.com/item=31461/adals-gift)
+
+Legs  
+
+-   [Spellstrike Pants - Tailoring - Murmur - Shadow Labs (Heroic)](https://tbc.wowhead.com/item=24309/pattern-spellstrike-pants)
+-   [Breeches of the Occultist - Aeonus - Black Morass (Heroic)](https://tbc.wowhead.com/item=30531/breeches-of-the-occultist)
+-   [Legwraps of the Aldor - Gruul - Gruul's Lair](https://tbc.wowhead.com/item=29078/legwraps-of-the-aldor)
+-   [Trial-Fire Trousers - Opera - Karazhan](https://tbc.wowhead.com/item=28594/trial-fire-trousers)
+
+Boots  
+
+-   [Ruby Slippers - Opera (The Crone) - Karazhan](https://tbc.wowhead.com/item=28585/ruby-slippers)
+-   [Boots of Foretelling - Maiden - Karazhan](https://tbc.wowhead.com/item=28517/boots-of-foretelling)
+-   [Extravagant Boots of Malice - Tavarok - Mana Tombs (Heroic)](https://tbc.wowhead.com/item=27821/extravagant-boots-of-malice)
+-   [Sigil-Laced Boots - Skyriss - Arcatraz](https://tbc.wowhead.com/item=28406/sigil-laced-boots)
+
+Rings  
+
+-   [Band of Crimson Fury - Quest - Magtheridon's Lair](https://tbc.wowhead.com/item=28793/band-of-crimson-fury) (Mags Head)
+-   [Ashyen's Gift - Reputation - Cenarion Expedition](https://tbc.wowhead.com/item=29172/ashyens-gift)
+-   [Ring of Recurrence - Chess - Karazhan](https://tbc.wowhead.com/item=28753/ring-of-recurrence)
+-   [Sparking Arcanite Ring - Epoch Hunter - Escape from Durnholde (Heroic)](https://tbc.wowhead.com/item=28227/sparking-arcanite-ring)
+-   [Violet Signet of the Archmage - Exalted - Violet Eye](https://tbc.wowhead.com/item=29287/violet-signet-of-the-archmage)
+-   [Ring of Cryptic Dreams - 25 Badges](https://tbc.wowhead.com/item=29367/ring-of-cryptic-dreams)
+
+Trinkets  
+
+-   [Scryer's Bloodgem - Reputation - Scryer](https://tbc.wowhead.com/item=29132/scryers-bloodgem)
+-   [Icon of the Silver Crescent - Badges](https://tbc.wowhead.com/item=29370/icon-of-the-silver-crescent)
+-   [Quagmirran's Eye - Quagmirran - Slave Pens (Heroic)](https://tbc.wowhead.com/item=27683/quagmirrans-eye)
+-   [The Lightning Capacitor - Illhoof - Karazhan](https://tbc.wowhead.com/item=28785/the-lightning-capacitor)
+-   [Arcanist's Stone - Epoch Hunter - Escape from Durnholde (Heroic)](https://tbc.wowhead.com/item=28223/arcanists-stone)
+-   [Eye of Magtheridon - Magtheridon - Magtheridon's Lair](https://tbc.wowhead.com/item=28789/eye-of-magtheridon)
+-   [Darkmoon Card: Crusade - Quest - Darkmoon Faire](https://tbc.wowhead.com/item=31856/darkmoon-card-crusade) (maybe....)
+
+Wand  
+
+-   [Tirisfal Wand of Ascendancy - Shade of Aran - Karazhan](https://tbc.wowhead.com/item=28673/tirisfal-wand-of-ascendancy)
+-   [Nether Core's Control Rod - Dalliah - Arcatraz](https://tbc.wowhead.com/item=28386/nether-cores-control-rod)
+-   [Eredar Wand of Obliteration - Magtheridon - Magtheridon's Lair](https://tbc.wowhead.com/item=28783/eredar-wand-of-obliteration)
+-   [The Black Stalk - The Black Stalker - Underbog (Heroic)](https://tbc.wowhead.com/item=29350/the-black-stalk)
+-   [Voidfire Wand - Pandemonious - Mana Tombs](https://tbc.wowhead.com/item=25939/voidfire-wand)
+-   [Illidari Rod of Discipline - Quest - SMV](https://tbc.wowhead.com/item=32872/illidari-rod-of-discipline)
+
+Weapon/Offhand  
+
+-   [1H - Bloodmaw Magus-Blade - Gruul - Gruul's Lair](https://tbc.wowhead.com/item=28802/bloodmaw-magus-blade)
+-   [1H - Nathrezim Mindblade - Prince Malchezaar - Karazhan](https://tbc.wowhead.com/item=28770/nathrezim-mindblade)
+-   [1H - Eternium Runed Blade - Blacksmithing BOE - World Drop](https://tbc.wowhead.com/item=23554/eternium-runed-blade)
+-   [1H - Blade of the Archmage - Reputation - Honor Hold](https://tbc.wowhead.com/item=29153/blade-of-the-archmage)
+-   [OH - Flametongue Seal - 25 Badges](https://tbc.wowhead.com/item=29270/flametongue-seal)
+-   [OH - Jewel of Infinite Possibilities - Netherspite - Karazhan](https://tbc.wowhead.com/item=28734/jewel-of-infinite-possibilities)
+-   [OH - Lamp of Peaceful Radiance - Skyriss - Arcatraz](https://tbc.wowhead.com/item=28412/lamp-of-peaceful-radiance)
+-   [OH - Star-Heart Lamp - Temporus - Escape from Durnholde](https://tbc.wowhead.com/item=28187/star-heart-lamp)
+-   [OH - Talisman of Nightbane - Nightbane - Karazhan](https://tbc.wowhead.com/item=28603/talisman-of-nightbane)
+-   [OH - Karaborian Talisman - Magtheridon - Magtheridon's Lair](https://tbc.wowhead.com/item=28781/karaborian-talisman)
+-   [2H - Staff of Infinite Mysteries - Curator - Karazhan](https://tbc.wowhead.com/item=28633/staff-of-infinite-mysteries)
+-   [2H - Terokk's Shadowstaff - Ikiss - Sethekk Halls](https://tbc.wowhead.com/item=29355/terokks-shadowstaff)
+-   [2H - Warpstaff of the Arcanum - Warp Splinter - Botanica](https://tbc.wowhead.com/item=28341/warpstaff-of-arcanum)
+
 ### Krosh (Gruul's Lair)
 
 Ideal to get around 8-10k hp unbuffed, 11-13k hp raid buffed  
@@ -285,4 +512,5 @@ Evoker's Helmet of Second Sight - stam gemmable
 **FR:**  
   
 Flameheart
+
 
