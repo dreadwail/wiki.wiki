@@ -45,9 +45,8 @@ A predictable state container for [[JavaScript]] apps.
 
 ### React State vs Redux State
 
-- [[https://redux.js.org/style-guide/#evaluate-where-each-piece-of-state-should-live]]
-- [Style Guide | Redux - Evaluate Where Each Pie](https://redux.js.org/style-guide/#evaluate-where-each-piece-of-state-should-live)
-- [[https://redux.js.org/faq/organizing-state#do-i-have-to-put-all-my-state-into-redux-should-i-ever-use-reacts-setstate]]
+- [Style Guide | Redux - Evaluate Where Each Piece of State Should Live](https://redux.js.org/style-guide/#evaluate-where-each-piece-of-state-should-live)
+- [Organizing State | Redux - Do I have to Put All My State Into Redux](https://redux.js.org/faq/organizing-state#do-i-have-to-put-all-my-state-into-redux-should-i-ever-use-reacts-setstate)
 
 ### Actions
 
