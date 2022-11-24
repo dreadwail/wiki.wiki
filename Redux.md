@@ -50,13 +50,13 @@ A predictable state container for [[JavaScript]] apps.
 
 ### Actions
 
-- [[https://redux.js.org/style-guide/#model-actions-as-events-not-setters]]
-- [[https://redux.js.org/style-guide/#write-meaningful-action-names]]
-- [[https://redux.js.org/style-guide/#write-actions-using-the-flux-standard-action-convention]]
-- [[https://redux.js.org/style-guide/#allow-many-reducers-to-respond-to-the-same-action]]
-- [[https://redux.js.org/style-guide/#avoid-dispatching-many-actions-sequentially]]
-- [[https://redux.js.org/style-guide/#do-not-put-non-serializable-values-in-state-or-actions]]
-- [[https://redux.js.org/style-guide/#use-thunks-for-async-logic]]
+- [Style Guide | Redux - Model Actions as Events not Setters](https://redux.js.org/style-guide/#model-actions-as-events-not-setters)
+- [Style Guide | Redux - Write Meaningful Action Names](https://redux.js.org/style-guide/#write-meaningful-action-names)
+- [Style Guide | Redux - Write Actions Using the Flux Standard Actio](https://redux.js.org/style-guide/#write-actions-using-the-flux-standard-action-convention)
+- [Style Guide | Redux](https://redux.js.org/style-guide/#allow-many-reducers-to-respond-to-the-same-action)
+- [Style Guide | Redux](https://redux.js.org/style-guide/#avoid-dispatching-many-actions-sequentially)
+- [Style Guide | Redux](https://redux.js.org/style-guide/#avoid-dispatching-many-actions-sequentially)
+- [Style Guide | Redux](https://redux.js.org/style-guide/#use-thunks-for-async-logic)
 - [[Redux-Thunk]]
 
 ### Reducers
