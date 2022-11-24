@@ -36,16 +36,17 @@ A predictable state container for [[JavaScript]] apps.
 ## Flux Standard Action
 
 - [https://github.com/redux-utilities/flux-standard-action](https://github.com/redux-utilities/flux-standard-action)
-- [Style Guide | Redux - Write A](https://redux.js.org/style-guide/#write-actions-using-the-flux-standard-action-convention)
+- [Style Guide | Redux - Write Actions Using the Flux Standard Action Convention](https://redux.js.org/style-guide/#write-actions-using-the-flux-standard-action-convention)
 
 ## Best Practices
 
-- [[https://redux.js.org/style-guide/#use-the-react-redux-hooks-api]]
+- [Style Guide | Redux - Use the React-Redux Hooks API](https://redux.js.org/style-guide/#use-the-react-redux-hooks-api)
 - [React-Redux Links](https://github.com/markerikson/react-redux-links)
 
 ### React State vs Redux State
 
 - [[https://redux.js.org/style-guide/#evaluate-where-each-piece-of-state-should-live]]
+- [Style Guide | Redux - Evaluate Where Each Pie](https://redux.js.org/style-guide/#evaluate-where-each-piece-of-state-should-live)
 - [[https://redux.js.org/faq/organizing-state#do-i-have-to-put-all-my-state-into-redux-should-i-ever-use-reacts-setstate]]
 
 ### Actions
