@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Yarn.md",
-                "mode": "source",
+                "file": "12 Factor Service.md",
+                "mode": "preview",
                 "backlinks": true,
                 "source": true
               }
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Yarn.md",
+                "file": "12 Factor Service.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Yarn.md",
+                "file": "12 Factor Service.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Yarn.md"
+                "file": "12 Factor Service.md"
               }
             }
           },
@@ -155,15 +155,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "AJV.md",
+    "Mocks.md",
+    "Postman.md",
+    "NPM.md",
+    "Shell.md",
+    "BASH.md",
+    "Yarn.md",
     "Visual Studio Code.md",
     "URL.md",
-    "TypeScript.md",
-    "Testing.md",
-    "Single Assertion per Test.md",
-    "Shell.md",
-    "Ruby.md",
-    "Reselect.md",
-    "Refactoring.md",
-    "Redux.md"
+    "TypeScript.md"
   ]
 }
