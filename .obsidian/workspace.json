@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "JSON Schema.md",
+                "file": "Long Functions.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "JSON Schema.md",
+                "file": "Long Functions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "JSON Schema.md",
+                "file": "Long Functions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "JSON Schema.md"
+                "file": "Long Functions.md"
               }
             }
           },
@@ -153,8 +153,10 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "07a4f7684f1ed44c",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Linting.md",
+    "JSON Schema.md",
     "Avoid IO in Unit Tests.md",
     "Untitled.md",
     "Caddy.md",
@@ -162,8 +164,6 @@
     "BASH.md",
     "Big O.md",
     "Druid.md",
-    "Docker Compose.md",
-    "Docker Architecture.md",
-    "DOM.md"
+    "Docker Compose.md"
   ]
 }

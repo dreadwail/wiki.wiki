@@ -10,7 +10,9 @@ With all that in mind it’s best to make code as readable as possible by limiti
 
 **Code smell:** [https://refactoring.guru/smells/long-method](https://refactoring.guru/smells/long-method)
 
-**Refactoring:** [[https://refactoring.guru/extract-method#typescript](https://refactoring.guru/extract-method#typescript]]
+[Long Method](https://refactoring.guru/smells/long-method)
+
+**Refactoring:**  [Extract Method](https://refactoring.guru/extract-method#typescript)
 
 ## Resources
 

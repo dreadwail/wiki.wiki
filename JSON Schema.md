@@ -16,7 +16,6 @@ Some common use-cases are:
 ## Pointers / References
  
 - [https://datatracker.ietf.org/doc/rfc6901/](https://datatracker.ietf.org/doc/rfc6901/)
-- [https://opis.io/json-schema/2.x/pointers.html#relative-pointers](https://opis.io/json-schema/2.x/pointers.html#relative-pointers)
 - [Json Pointers | Opis JSON Schema](https://opis.io/json-schema/2.x/pointers.html#relative-pointers)
 - [https://datatracker.ietf.org/doc/html/draft-luff-relative-json-pointer-00](https://datatracker.ietf.org/doc/html/draft-luff-relative-json-pointer-00)
         
