@@ -268,6 +268,15 @@ Use the highest mana gem available with one button (level 70)
 
 ## Gear
 
+### Tier Sets
+
+Tier 4  
+[https://wowwiki-archive.fandom.com/wiki/Aldor_Regalia](https://wowwiki-archive.fandom.com/wiki/Aldor_Regalia)  
+Tier 5  
+[https://wowwiki-archive.fandom.com/wiki/Tirisfal_Regalia](https://wowwiki-archive.fandom.com/wiki/Tirisfal_Regalia)  
+Tier 6  
+[https://wowwiki-archive.fandom.com/wiki/Tempest_Regalia](https://wowwiki-archive.fandom.com/wiki/Tempest_Regalia)
+
 ### Pre-Raid Best in Slot
 
 Helm  
