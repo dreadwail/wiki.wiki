@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Redux.md",
+                "file": "Refactoring.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Redux.md",
+                "file": "Refactoring.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Redux.md",
+                "file": "Refactoring.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Redux.md"
+                "file": "Refactoring.md"
               }
             }
           },
@@ -155,6 +155,7 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Redux.md",
     "Redux-Thunk.md",
     "React.md",
     "React-Redux.md",
@@ -163,7 +164,6 @@
     "Padrino.md",
     "Normalizr.md",
     "Martin Fowler.md",
-    "Magic Numbers.md",
-    "Long Functions.md"
+    "Magic Numbers.md"
   ]
 }

@@ -75,7 +75,7 @@ A predictable state container for [[JavaScript]] apps.
 ### Normalize State
 
 - [https://redux.js.org/usage/structuring-reducers/normalizing-state-shape](https://redux.js.org/usage/structuring-reducers/normalizing-state-shape)
-- [Style Guide | Redux](https://redux.js.org/style-guide/#normalize-complex-nestedrelational-state)
+- [Style Guide | Redux - Normalize Complex Nested Relational State](https://redux.js.org/style-guide/#normalize-complex-nestedrelational-state)
 - [[Normalizr]]
 
 
