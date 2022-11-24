@@ -4,7 +4,7 @@ A declarative, efficient, and flexible component-based JavaScript library for bu
 
 - [https://reactjs.org/](https://reactjs.org/)
 - [https://github.com/facebook/react](https://github.com/facebook/react)
-- [[JavaScript_library)](https://en.wikipedia.org/wiki/React_(JavaScript_library|https://en.wikipedia.org/wiki/React_(JavaScript_library)]])
+- [React (JavaScript library) - Wikipedia](https://en.wikipedia.org/wiki/React_(JavaScript_library))
 - [https://facebook.github.io/flux/docs/overview](https://facebook.github.io/flux/docs/overview)
 - [https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
 - [https://create-react-app.dev/](https://create-react-app.dev/)
@@ -25,7 +25,8 @@ A declarative, efficient, and flexible component-based JavaScript library for bu
 ## Capitalizing Component Names
 
 Here is some guidance on why capitalization is important for components:  
-[[https://reactjs.org/docs/jsx-in-depth.html#user-defined-components-must-be-capitalized](https://reactjs.org/docs/jsx-in-depth.html#user-defined-components-must-be-capitalized]]
+[JSX In Depth – React - User Defined Components Must be Capitalized](https://reactjs.org/docs/jsx-in-depth.html#user-defined-components-must-be-capitalized)
+
 
 ## Direct Invocation vs JSX/TSX Invocation
 
@@ -33,6 +34,7 @@ Here is some guidance about why you shouldn't use direct-invocation like `Foo()
 
 - [https://kentcdodds.com/blog/dont-call-a-react-function-component](https://kentcdodds.com/blog/dont-call-a-react-function-component)  
 - [[https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions]]
+- [Rules of Hooks – React](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions)
 
 Here are some more resources which may help to understand why React hooks break when using direct invocation, and why direct invocation breaks TSX/JSX optimizations:
 
