@@ -19,22 +19,8 @@
                 "source": true
               }
             }
-          },
-          {
-            "id": "6e0f60c51d34cd67",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Domain Driven Design.md",
-                "mode": "preview",
-                "backlinks": true,
-                "source": true
-              }
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -100,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Domain Driven Design.md",
+                "file": "DOM.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -117,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Domain Driven Design.md",
+                "file": "DOM.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -140,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Domain Driven Design.md"
+                "file": "DOM.md"
               }
             }
           },
@@ -169,15 +155,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Docker Compose.md",
+    "Docker Architecture.md",
+    "DOM.md",
+    "Domain Driven Design.md",
     "Druid.md",
     "EC2.md",
     "Estimation.md",
     "ELB.md",
     "Fail fast, fail early.md",
-    "Feature Flags.md",
-    "Datadog.md",
-    "Docker Compose.md",
-    "Docker Architecture.md",
-    "Deleting Code.md"
+    "Feature Flags.md"
   ]
 }
