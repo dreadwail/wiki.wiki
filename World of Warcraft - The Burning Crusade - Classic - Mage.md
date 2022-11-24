@@ -45,6 +45,57 @@ N% spell crit = (intellect / 80.0) + .91 + (crit rating / 22.1)
 1% spell haste = 15.75 spell haste rating
 ```
 
+## Specs
+
+T4: Frost / Fire, T5: Fire, T6: Fire/Arcane  
+  
+When in doubt: Fire  
+  
+Once have 2 pc bonus from T5 then Arcane becomes possible but is really mana intensive and basically requires supporting spriest and druid innervates. **Probably best to stick to Fire.**  
+  
+**Talent calculator:**  
+[https://tbc.wowhead.com/talent-calc/mage](https://tbc.wowhead.com/talent-calc/mage)
+
+### Frost
+
+**Leveling / AoE'ing:**  
+  
+[https://tbc.wowhead.com/talent-calc/mage/230005--0535023313233013201551](https://tbc.wowhead.com/talent-calc/mage/230005--0535023313233013201551)  
+  
+[https://legacy-wow.com/pve-tbc-frost-mage-dps-guide-short/](https://legacy-wow.com/pve-tbc-frost-mage-dps-guide-short/)  
+  
+
+# Single Target Rotation
+
+-   Frostbolt
+-   At 5x Winter's Chill (or during DPS pushes)
+
+-   Summon Water Elemental
+-   Cold Snap, Icy Veins, Trinkets
+
+-   This will permit summoning 2nd elemental which will also benefit from Icy Veins + trinkets
+
+-   Summon another Water Elemental
+
+-   If moving: Ice Lance to refresh Winter's Chill
+
+**DPS Tips**  
+  
+
+-   If heroism/bloodlust/drums will be used, ensure you pop these right prior to that otherwise elementals won't benefit
+
+# AoE Rotation
+
+-   Cone of Cold
+-   Blizzard
+-   Arcane Explosion (if a full Blizzard won't have time)
+
+### Fire
+
+
+### Arcane
+
+
 ## Consumables
 
 These are listed by which share cooldowns (mutually exclusive).  
