@@ -65,6 +65,39 @@ These are listed by which share cooldowns (mutually exclusive).
 **Potion:**   
 **Weapon Oil:** Superior Wizard Oil
 
+## Enchants
+
+### **Standard Enchants**
+
+**Head:** Glyph of Power  
+**Shoulders:** Greater Inscription of the Orb (Scryers)  
+**Back:** Enchant Cloak - Subtlety  
+**Chest:** Enchant Chest - Exceptional Stats  
+**Bracers:** Enchant Bracer - Spellpower  
+**Gloves (if not hit capped):** Enchant Gloves - Spell Strike  
+**Gloves (if hit capped):** Enchant Gloves - Major Spellpower  
+**Pants:** Runic Spellthread  
+**Feet:** Enchant Boots - Boar's Speed or Enchant Boots - Vitality  
+**_Rings:_** _Enchant Ring - Spellpower (Enchanters only)_  
+**Weapon:** Enchant Weapon - Sunfire (Fire), Enchant Weapon - Soulfrost (Frost)  
+  
+
+### **Cheaper / Alternative Enchants**
+
+**Head:**   
+**Shoulders:** Inscription of the Orb (Scryers)  
+**Back:**   
+**Chest:** Enchant Chest - Greater Stats  
+**Bracers:** Enchant Bracer - Major Intellect  
+**Gloves:**   
+**Pants:** Mystic Spellthread  
+**Feet:**   
+**Rings:** Enchant Ring - Spellpower (Enchanters only)  
+**Weapon:** Enchant Weapon - Major Spellpower
+
+
+
+
 ## Macros
 
 DPS cooldown macro (frost):  
