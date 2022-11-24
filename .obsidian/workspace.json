@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "React.md",
+                "file": "Redux.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "React.md",
+                "file": "Redux.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "React.md",
+                "file": "Redux.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "React.md"
+                "file": "Redux.md"
               }
             }
           },
@@ -155,6 +155,8 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Redux-Thunk.md",
+    "React.md",
     "React-Redux.md",
     "React Testing Library.md",
     "Python.md",
@@ -162,8 +164,6 @@
     "Normalizr.md",
     "Martin Fowler.md",
     "Magic Numbers.md",
-    "Long Functions.md",
-    "Linting.md",
-    "JSON Schema.md"
+    "Long Functions.md"
   ]
 }

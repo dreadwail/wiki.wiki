@@ -42,7 +42,7 @@ Here are some more resources which may help to understand why React hooks break 
 - [https://eliav2.github.io/how-react-hooks-work/](https://eliav2.github.io/how-react-hooks-work/)
 - [https://medium.com/the-guild/under-the-hood-of-reacts-hooks-system-eb59638c9dba](https://medium.com/the-guild/under-the-hood-of-reacts-hooks-system-eb59638c9dba)
 - [Rules of Hooks – React - Only Call Hooks from React Functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions)
-- [[https://reactjs.org/docs/reconciliation.html#the-diffing-algorithm](https://reactjs.org/docs/reconciliation.html#the-diffing-algorithm]]
+- [Reconciliation – React - The Diffing Algorithm](https://reactjs.org/docs/reconciliation.html#the-diffing-algorithm)
 
 ## Functional State Setters
 
@@ -69,7 +69,7 @@ const onNewFoo = useCallback((foo: string) => {
 ```
 
 Here's a page talking about this approach and why it's important:
-[[https://beta.reactjs.org/apis/usestate#updating-state-based-on-the-previous-state](https://beta.reactjs.org/apis/usestate#updating-state-based-on-the-previous-state]]
+[useState - Updating State Based on the Previous State](https://beta.reactjs.org/apis/usestate#updating-state-based-on-the-previous-state)
 
 ## Props Naming
 
