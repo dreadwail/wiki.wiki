@@ -65,7 +65,7 @@ Once have 2 pc bonus from T5 then Arcane becomes possible but is really mana int
 [https://legacy-wow.com/pve-tbc-frost-mage-dps-guide-short/](https://legacy-wow.com/pve-tbc-frost-mage-dps-guide-short/)  
   
 
-# Single Target Rotation
+#### Single Target Rotation
 
 -   Frostbolt
 -   At 5x Winter's Chill (or during DPS pushes)
@@ -81,10 +81,9 @@ Once have 2 pc bonus from T5 then Arcane becomes possible but is really mana int
 
 **DPS Tips**  
   
-
 -   If heroism/bloodlust/drums will be used, ensure you pop these right prior to that otherwise elementals won't benefit
 
-# AoE Rotation
+#### AoE Rotation
 
 -   Cone of Cold
 -   Blizzard
@@ -92,6 +91,67 @@ Once have 2 pc bonus from T5 then Arcane becomes possible but is really mana int
 
 ### Fire
 
+Old guide from Elitist Jerks:  
+  
+[https://web.archive.org/web/20080913120526/http://elitistjerks.com/f31/t18441-mage_sweet_informational_thread/](https://web.archive.org/web/20080913120526/http://elitistjerks.com/f31/t18441-mage_sweet_informational_thread/)  
+  
+#### Variations
+
+**Starter spec (lower geared) - Arcane Concentration (Clearcasting) + Icy Veins:**  
+[https://tbc.wowhead.com/talent-calc/mage/230005-505102002302230052125-053002001](https://tbc.wowhead.com/talent-calc/mage/230005-505102002302230052125-053002001)  
+  
+**Alternative starter spec (lower geared) - Arcane Concentration (Clearcasting) + Dragon's Breath:**  
+[https://tbc.wowhead.com/talent-calc/mage/230005-5052120123033310531251-003](https://tbc.wowhead.com/talent-calc/mage/230005-5052120123033310531251-003)  
+  
+**Geared spec (some flexibility in deep fire choices) - Icy Veins + Deep Fire:**  
+[https://tbc.wowhead.com/talent-calc/mage/2-5052020123033311531251-053002001](https://tbc.wowhead.com/talent-calc/mage/2-5052020123033311531251-053002001)  
+  
+#### Buffs
+
+Molten Armor is the go-to PVE self-buff. 3% crit, reduces enemy crit by 5%  
+  
+Arcane Intellect  
+
+#### Single Target Rotation
+
+-   Scorch up to +15% dmg debuff (5x)
+-   Fireball and dont let scorch drop. (7-9x fireball, 1x scorch, usually)
+-   Fireblast when target almost dead or while moving
+
+**DPS tips**  
+
+-   Ensure cooldowns will be available <20% boss health (Molten Fury).
+-   Use cooldowns (combustion, trinkets, icy veins) early so they are available again in the same fight. Stack cooldowns/trinkets/heroism/bloodlust/drums as they multiply better together.
+-   Iceblock and Invisibility for threat dumps (right after using cooldowns for example)
+-   In dire mana situations you can invis and then drink (?)
+
+#### AoE Rotation
+
+**High Sustain Damage, Low Threat**  
+Arcane Explosion  
+  
+**High Sustain Damage, High Threat**  
+Alternate Flamestrike 7 and 6 (stack)  
+  
+**Highest Possible Damage, Threat be Damned**  
+Flamestrike 6, Flamestrike 7, Arcane Explosion  
+  
+**Low Damage, Safest**  
+  
+Blizzard  
+  
+**Low Damage, Slows**  
+Blizzard (rank 1)  
+  
+**High Burst Damage, High Threat, Mana Costly, Non-Spammable, Talent Dependent**  
+Blast Wave, Dragon's Breath  
+
+#### Misc
+
+-   On physical-only fights, Amplify Magic on tank if healers need.
+-   Rank 1 Frostbolt to apply slows without much mana and faster cast
+-   Rank 1 Frost Nova because the other ranks dont increase the time frozen (only damage)
+-   Rank 1 Blizzard for slows
 
 ### Arcane
 
