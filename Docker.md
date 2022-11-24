@@ -59,7 +59,7 @@ Common flags:
 -name  // give container a name
 ```
 
-![dockercli](dockercli.jpg)
+![[assets/dockercli.jpg]]
 
 ## Dockerfile
 
