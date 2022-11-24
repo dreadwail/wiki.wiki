@@ -153,9 +153,6 @@ Blast Wave, Dragon's Breath
 -   Rank 1 Frost Nova because the other ranks dont increase the time frozen (only damage)
 -   Rank 1 Blizzard for slows
 
-### Arcane
-
-
 ## Consumables
 
 These are listed by which share cooldowns (mutually exclusive).  

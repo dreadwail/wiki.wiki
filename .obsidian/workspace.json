@@ -13,14 +13,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Classic - Mage.md",
+                "file": "World of Warcraft - The Burning Crusade.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
+            "id": "160ca9f354ca6c5d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Warcraft - The Burning Crusade - Black Temple.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -86,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Classic - Mage.md",
+                "file": "World of Warcraft - The Burning Crusade - Black Temple.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +117,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Classic - Mage.md",
+                "file": "World of Warcraft - The Burning Crusade - Black Temple.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +140,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Classic - Mage.md"
+                "file": "World of Warcraft - The Burning Crusade - Black Temple.md"
               }
             }
           },
@@ -153,8 +167,9 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "40692bea90fa1115",
+  "active": "160ca9f354ca6c5d",
   "lastOpenFiles": [
+    "World of Warcraft - The Burning Crusade.md",
     "World of Warcraft - The Burning Crusade - Classic - Mage.md",
     "Vertical Density.md",
     "Docker Architecture.md",
@@ -163,7 +178,6 @@
     "World of Warcraft - The Burning Crusade - Classic - Tailoring.md",
     "World of Warcraft - The Burning Crusade - Classic - Phases.md",
     "World of Warcraft - The Burning Crusade - Classic - Addons.md",
-    "World of Warcraft - The Burning Crusade.md",
     "World of Warcraft.md"
   ]
 }
