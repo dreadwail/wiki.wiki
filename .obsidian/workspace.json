@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TypeScript.md",
+                "file": "Visual Studio Code.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TypeScript.md",
+                "file": "Visual Studio Code.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "TypeScript.md",
+                "file": "Visual Studio Code.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "TypeScript.md"
+                "file": "Visual Studio Code.md"
               }
             }
           },
@@ -155,6 +155,8 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "URL.md",
+    "TypeScript.md",
     "Testing.md",
     "Single Assertion per Test.md",
     "Shell.md",
@@ -162,8 +164,6 @@
     "Reselect.md",
     "Refactoring.md",
     "Redux.md",
-    "Redux-Thunk.md",
-    "React.md",
-    "React-Redux.md"
+    "Redux-Thunk.md"
   ]
 }

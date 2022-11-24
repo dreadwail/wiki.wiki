@@ -8,6 +8,7 @@
 ## Debug Jest Tests
 
 - [[https://jestjs.io/docs/troubleshooting#debugging-in-vs-code](https://jestjs.io/docs/troubleshooting#debugging-in-vs-code]]
+- [Jest - Debugging in vscode](https://jestjs.io/docs/troubleshooting#debugging-in-vs-code)
 - [https://www.basefactor.com/using-visual-studio-code-to-debug-jest-based-unit-tests](https://www.basefactor.com/using-visual-studio-code-to-debug-jest-based-unit-tests)
 - [https://mattmazzola.medium.com/how-to-debug-jest-tests-with-vscode-48f003c7cb41](https://mattmazzola.medium.com/how-to-debug-jest-tests-with-vscode-48f003c7cb41)
 - [https://gist.github.com/jherax/231b2dda7f9cce20e13f4590594fdb70](https://gist.github.com/jherax/231b2dda7f9cce20e13f4590594fdb70)
