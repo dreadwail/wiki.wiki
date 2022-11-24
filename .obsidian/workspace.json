@@ -19,8 +19,22 @@
                 "source": true
               }
             }
+          },
+          {
+            "id": "70f918718df8d6d5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -86,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_WIP.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +117,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_WIP.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +140,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_WIP.md"
+                "file": "Home.md"
               }
             }
           },
@@ -153,8 +167,9 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "91061e776215888c",
+  "active": "70f918718df8d6d5",
   "lastOpenFiles": [
+    "_WIP.md",
     "12 Factor Service.md",
     "AJV.md",
     "Mocks.md",
@@ -163,7 +178,6 @@
     "Shell.md",
     "BASH.md",
     "Yarn.md",
-    "Visual Studio Code.md",
-    "URL.md"
+    "Visual Studio Code.md"
   ]
 }
