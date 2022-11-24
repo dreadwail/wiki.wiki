@@ -16,6 +16,8 @@ These are notes I took while playing a Mage during TBC Classic.
 
 [https://www.youtube.com/watch?v=HSB6DjsUqis](https://www.youtube.com/watch?v=HSB6DjsUqis)
 
+![[assets/aoe-hellfire 1.png]]
+
 ![](assets/aoe-hellfire.png)
 ![](assets/aoe-terrokar.png)
 ![](assets/aoe-nagrang.png)
