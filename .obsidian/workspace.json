@@ -8,98 +8,19 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b70fb9543171c318",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "_WIP.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
-            }
-          },
-          {
-            "id": "0afc1b3fb89b8eba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "World of Warcraft.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
-            }
-          },
-          {
-            "id": "95cb66c525612330",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "World of Warcraft - The Burning Crusade.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
-            }
-          },
-          {
-            "id": "f991d6cc2a5c9e63",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "World of Warcraft - The Burning Crusade - Classic - Addons.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
-            }
-          },
-          {
-            "id": "0eb65efa9ef157ba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "World of Warcraft - The Burning Crusade - Classic - Phases.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
-            }
-          },
-          {
-            "id": "aa2e8c70f09a9af8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "World of Warcraft - The Burning Crusade - Classic - Tailoring.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
-            }
-          },
-          {
             "id": "687aeeb7c6fd687c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Classic - Mage.md",
+                "file": "Comments.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
               }
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -128,7 +49,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#dom",
+                "query": "![",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -145,7 +66,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -165,7 +87,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Classic - Mage.md",
+                "file": "Comments.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -182,7 +104,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Classic - Mage.md",
+                "file": "Comments.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -205,7 +127,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Classic - Mage.md"
+                "file": "Comments.md"
               }
             }
           },
@@ -234,6 +156,7 @@
   },
   "active": "687aeeb7c6fd687c",
   "lastOpenFiles": [
+    "World of Warcraft - The Burning Crusade - Classic - Mage.md",
     "World of Warcraft - The Burning Crusade - Classic - Tailoring.md",
     "World of Warcraft - The Burning Crusade - Classic - Phases.md",
     "World of Warcraft - The Burning Crusade - Classic - Addons.md",
@@ -242,7 +165,6 @@
     "_WIP.md",
     "Home.md",
     "12 Factor Service.md",
-    "AJV.md",
-    "Mocks.md"
+    "AJV.md"
   ]
 }
