@@ -33,16 +33,15 @@ Here is some guidance on why capitalization is important for components:
 Here is some guidance about why you shouldn't use direct-invocation like `Foo()` on JSX returning functions (components) and should use `<Foo />` instead:
 
 - [https://kentcdodds.com/blog/dont-call-a-react-function-component](https://kentcdodds.com/blog/dont-call-a-react-function-component)  
-- [[https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions]]
-- [Rules of Hooks – React](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions)
+- [Rules of Hooks – React - Only Call Hooks from React Functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions)
 
 Here are some more resources which may help to understand why React hooks break when using direct invocation, and why direct invocation breaks TSX/JSX optimizations:
 
 - [https://stackoverflow.com/questions/53729917/react-hooks-whats-happening-under-the-hood](https://stackoverflow.com/questions/53729917/react-hooks-whats-happening-under-the-hood)
-- [[https://reactjs.org/docs/hooks-faq.html#how-does-react-associate-hook-calls-with-components](https://reactjs.org/docs/hooks-faq.html#how-does-react-associate-hook-calls-with-components]]
+- [Hooks FAQ – React - How Does React Associate Hook Calls with Components](https://reactjs.org/docs/hooks-faq.html#how-does-react-associate-hook-calls-with-components)
 - [https://eliav2.github.io/how-react-hooks-work/](https://eliav2.github.io/how-react-hooks-work/)
 - [https://medium.com/the-guild/under-the-hood-of-reacts-hooks-system-eb59638c9dba](https://medium.com/the-guild/under-the-hood-of-reacts-hooks-system-eb59638c9dba)
-- [[https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions]]
+- [Rules of Hooks – React - Only Call Hooks from React Functions](https://reactjs.org/docs/hooks-rules.html#only-call-hooks-from-react-functions)
 - [[https://reactjs.org/docs/reconciliation.html#the-diffing-algorithm](https://reactjs.org/docs/reconciliation.html#the-diffing-algorithm]]
 
 ## Functional State Setters
