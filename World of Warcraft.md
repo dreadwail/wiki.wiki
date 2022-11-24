@@ -2,3 +2,4 @@
 
 - [World of Warcraft](https://worldofwarcraft.com/)
 - [World of Warcraft - Wikipedia](https://en.wikipedia.org/wiki/World_of_Warcraft)
+- [[World of Warcraft - The Burning Crusade]]
