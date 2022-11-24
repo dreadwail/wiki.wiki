@@ -23,7 +23,7 @@ Need interrupts on Blindeye because he has a self-heal and a prayer mass heal. N
 After killing Olm kill any of his remaining demons before moving on.  
   
 
-## Mage
+#### Mage
 
 Gear: [Krosh (Gruul’s Lair)](https://quip.com/1bXFAovkUK4B)  
   
@@ -50,7 +50,7 @@ There may be a gap before spell steal cooldown comes up again.
 Do NOT iceblock or its a threat wipe.  
   
 
-# Positioning
+### Positioning
 
 Tank boss in the hall that you came in  
 Mage tank off to the right (opposite of where boss is pre-pull)  
@@ -58,14 +58,47 @@ Blindeye/Olm tanked where they start
 Kiggler tanked far back towards gruul (opposite of hall you came in)  
   
 
-## Boomkins
+#### Boomkins
 
 Boomkin can tank Kiggler because he polymorphs and boomkin will be immune. Else dispel (?).  
   
 
-## Warlocks
+#### Warlocks
 
 Warlocks enslave or banish the demons Olm summons.
 
 
 ## Gruul
+
+### Videos
+
+[https://www.youtube.com/watch?v=MaeYcRLfLFE](https://www.youtube.com/watch?v=MaeYcRLfLFE)  
+  
+
+### Strategy
+
+#### General
+
+He will periodically grow increasing his damage. DPS race.  
+Cave-in ceiling - move out of the way.  
+Spread out because periodically he will shatter which will damage those in your proximity.  
+  
+
+#### Tanks
+
+2 tanks  
+Tanks in middle  
+Hurtful strike on 2nd threat melee. Does not hit ranged.  
+Off-tank should stand to side of King so they don't trigger parry-haste.  
+Hunters keep an eye on threat situation and misdirect the OT if they are falling below melee.  
+  
+
+#### Casters
+
+Random silences on ranged.  
+Do NOT finish a cast in cave-in. Stop and get out first.  
+  
+**Mages:**  
+Blink away to corners during shatter. Blink out of cave-ins.  
+Amplify magic on tanks (physical only fight).  
+The random 4 second silence will screw with scorch (don't let it drop so cast more frequently).
