@@ -95,8 +95,25 @@ These are listed by which share cooldowns (mutually exclusive).
 **Rings:** Enchant Ring - Spellpower (Enchanters only)  
 **Weapon:** Enchant Weapon - Major Spellpower
 
+## Gems
 
+**Meta:** Chaotic Skyfire Diamond  
+**Red:** Runed Crimson Spinel or Runed Living Ruby  
+**Yellow (if Hit required):** Veiled Pyrestone or Veiled Noble Topaz  
+**Yellow (if Hit capped):** Reckless Pyrestone or Reckless Noble Topaz  
+**Blue:** Glowing Shadowsong Amethyst / Glowing Nightseye  
+  
+Blue Gems are used to activate the Meta Gem. Use them to complete the best socket bonus, preferable +spell damage. The rest of the slots can be filled with Red Gems.  
+  
+Use at most 2 Glowing gems, only in sockets that give worthwhile socket bonuses. This is so you can activate your meta gem bonus.  
+Use Veiled gems when you’re not hit capped, Reckless when you are.  
 
+## Cheaper / Alternative Gems
+
+**Meta Gem:** Ember Skyfire Diamond  
+**Red:** Potent Noble Topaz, Runed Living Ruby, Veiled Noble Topaz  
+**Yellow:** Potent Noble Topaz or Veiled Noble Topaz  
+**Blue:** Glowing Nightseye
 
 ## Macros
 
@@ -247,3 +264,25 @@ Use the highest mana gem available with one button (level 70)
 ![[assets/aoe-nagrang.png]]
 ![[assets/aoe-shadowmoon.png]]
 ![[assets/aoe-netherstorm.png]]
+
+
+## Gear
+
+### Krosh (Gruul's Lair)
+
+Ideal to get around 8-10k hp unbuffed, 11-13k hp raid buffed  
+  
+PvP epics can help get the stam up  
+  
+Knothide Armor Kit (chest, legs, hands, feet)  
+  
+**Gemming:**  
+  
+Stick stam gems in stam gear (gear that you won't keep using as part of normal set) (Solid Star of Elune)  
+  
+Evoker's Helmet of Second Sight - stam gemmable  
+  
+**FR:**  
+  
+Flameheart
+
