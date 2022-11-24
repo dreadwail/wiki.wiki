@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Martin Fowler.md",
+                "file": "Python.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Martin Fowler.md",
+                "file": "Python.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Martin Fowler.md",
+                "file": "Python.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Martin Fowler.md"
+                "file": "Python.md"
               }
             }
           },
@@ -155,15 +155,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Padrino.md",
+    "Normalizr.md",
+    "Martin Fowler.md",
     "Magic Numbers.md",
     "Long Functions.md",
     "Linting.md",
     "JSON Schema.md",
     "Avoid IO in Unit Tests.md",
     "Untitled.md",
-    "Caddy.md",
-    "Apollo GraphQL.md",
-    "BASH.md",
-    "Big O.md"
+    "Caddy.md"
   ]
 }

@@ -4,4 +4,4 @@ Padrino is a free and open-source [[Ruby]] web framework built on [[Sinatra]] an
 
 - [http://padrinorb.com/](http://padrinorb.com/)
 - [https://github.com/padrino/padrino-framework](https://github.com/padrino/padrino-framework)
-- [[web_framework)](https://en.wikipedia.org/wiki/Padrino_(web_framework|https://en.wikipedia.org/wiki/Padrino_(web_framework)]])
+- [Padrino (web framework) - Wikipedia](https://en.wikipedia.org/wiki/Padrino_(web_framework))
