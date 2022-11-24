@@ -15,6 +15,7 @@
               "state": {
                 "file": "Alan Kay.md",
                 "mode": "source",
+                "backlinks": true,
                 "source": false
               }
             }
@@ -116,6 +117,14 @@
           "state": {
             "file": "Alan Kay.md"
           }
+        }
+      },
+      {
+        "id": "5c58ae3c7505daf6",
+        "type": "leaf",
+        "state": {
+          "type": "online.larslockefeer.obsidian-plugin-todo",
+          "state": {}
         }
       }
     ],
