@@ -16,22 +16,10 @@ There's always a `1%` chance to miss that is unavoidable.
 
 | Target Level |  Change to miss | Needed to cap (%) |  Needed to cap (rating) |
 | - | - | - | - |
-| +0 | 4% |  3% | +1 
-5%
-
-4%
-
-+2
-
-6%
-
-5%
-
-+3
-
-17%
-
-16%
+| +0 | 4% | 3% | |
+| +1 | 5% | 4% |
+| +2 | 6% | 5% |
+| +3 | 17% | 16% |
 
 202 without Elemental Precision  
 164 with Elemental Precision
