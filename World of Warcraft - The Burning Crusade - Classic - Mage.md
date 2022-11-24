@@ -2,6 +2,8 @@
 
 These are notes I took while playing a Mage during TBC Classic.
 
+## Stat
+
 ## Consumables
 
 These are listed by which share cooldowns (mutually exclusive).  
@@ -60,144 +62,88 @@ Ensure if water elemental is out, attacks same target as you:
 /cast Frostbolt  
 /petattack
 ```
-
-
   
 Fireblast right now:  
-
-
 ```
 #showtooltip  
 /stopcasting  
 /cast Fire Blast
 ```
-
-
   
 Iceblock right now  
-
-
 ```
 #showtooltip  
 /stopcasting  
 /cast Ice Block
 ```
-
-
   
 Alternate stacking flamestrikes (Adjust ranks for level)  
-
-
 ```
 #showtooltip  
 /castsequence Flamestrike(Rank 5), Flamestrike(Rank 6)
 ```
 
-
-  
 Spam wand so its no longer a goofy toggle  
-
-
 ```
 #showtooltip Shoot  
 /castsequence reset=1 !Shoot, null
 ```
-
-
   
 GTFO  
-
-
 ```
 #showtooltip  
 /castsequence reset=7 Blink, Escape Artist
 ```
-
-
   
 Counterspell immediately regardless of if in the middle of another cast  
-
-
 ```
 #showtooltip Counterspell  
 /stopcasting  
 /cast Counterspell
 ```
-
-
   
 Nova / Defensive  
-
-
 ```
 #showtooltip  
 /castsequence reset=14 Frost Nova(Rank 1), Cold Snap
 ```
-
-
   
 Focus  
-
-
 ```
 /focus
 ```
-
-
   
 Unfocus  
-
-
 ```
 /clearfocus
 ```
-
-
   
 Cast something at the focus target  
-
-
 ```
 /cast [target=focus] Polymorph
 ```
 
-
-  
 Chain cast all the mana gems with one button (level 60)  
-
-
 ```
 #showtooltip  
 /castsequence reset=20 Conjure Mana Ruby, Conjure Mana Citrine, Conjure Mana Jade, Conjure Mana Agate
 ```
 
-
-  
 Chain cast all the mana gems with one button (level 70)  
-
-
 ```
 #showtooltip  
 /castsequence reset=20 Conjure Mana Emerald, Conjure Mana Ruby, Conjure Mana Citrine, Conjure Mana Jade, Conjure Mana Agate
 ```
-
-
   
 Use the highest mana gem available with one button (level 60)  
-
-
 ```
 /use Mana Ruby  
 /use Mana Citrine  
 /use Mana Jade  
 /use Mana Agate
 ```
-
-
   
 Use the highest mana gem available with one button (level 70)  
-
-
 ```
 /use Mana Emerald  
 /use Mana Ruby  
@@ -205,7 +151,6 @@ Use the highest mana gem available with one button (level 70)
 /use Mana Jade  
 /use Mana Agate
 ```
-
 
 ## AOE Farming
 
