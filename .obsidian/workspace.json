@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "React Testing Library.md",
+                "file": "React.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "React Testing Library.md",
+                "file": "React.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "React Testing Library.md",
+                "file": "React.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "React Testing Library.md"
+                "file": "React.md"
               }
             }
           },
@@ -155,6 +155,8 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "React-Redux.md",
+    "React Testing Library.md",
     "Python.md",
     "Padrino.md",
     "Normalizr.md",
@@ -162,8 +164,6 @@
     "Magic Numbers.md",
     "Long Functions.md",
     "Linting.md",
-    "JSON Schema.md",
-    "Avoid IO in Unit Tests.md",
-    "Untitled.md"
+    "JSON Schema.md"
   ]
 }
