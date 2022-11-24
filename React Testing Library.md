@@ -20,4 +20,4 @@ You should avoid Test IDs. For more information on why:
 
 - [Why You Should Avoid Testing React Components with Test IDs](https://betterprogramming.pub/why-you-should-avoid-testing-react-components-with-test-ids-ee50d20d37d2)
 - [https://testing-library.com/docs/queries/bytestid/](https://testing-library.com/docs/queries/bytestid/) (blurb at bottom of API section)
-- [[https://kentcdodds.com/blog/common-mistakes-with-react-testing-library#not-querying-by-text](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library#not-querying-by-text]]
+- [Common mistakes with React Testing Library - Not Querying by Text](https://kentcdodds.com/blog/common-mistakes-with-react-testing-library#not-querying-by-text)

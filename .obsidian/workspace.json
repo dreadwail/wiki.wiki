@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Python.md",
+                "file": "React Testing Library.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Python.md",
+                "file": "React Testing Library.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Python.md",
+                "file": "React Testing Library.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Python.md"
+                "file": "React Testing Library.md"
               }
             }
           },
@@ -155,6 +155,7 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Python.md",
     "Padrino.md",
     "Normalizr.md",
     "Martin Fowler.md",
@@ -163,7 +164,6 @@
     "Linting.md",
     "JSON Schema.md",
     "Avoid IO in Unit Tests.md",
-    "Untitled.md",
-    "Caddy.md"
+    "Untitled.md"
   ]
 }
