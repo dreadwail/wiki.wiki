@@ -1,0 +1,3 @@
+- [ ] Clean up full URL links into well named links
+- [ ] Cross-link pages to eachother
+- [ ] 
