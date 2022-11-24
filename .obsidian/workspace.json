@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Shell.md",
+                "file": "TypeScript.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Shell.md",
+                "file": "TypeScript.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Shell.md",
+                "file": "TypeScript.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Shell.md"
+                "file": "TypeScript.md"
               }
             }
           },
@@ -155,15 +155,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Testing.md",
+    "Single Assertion per Test.md",
+    "Shell.md",
     "Ruby.md",
     "Reselect.md",
     "Refactoring.md",
     "Redux.md",
     "Redux-Thunk.md",
     "React.md",
-    "React-Redux.md",
-    "React Testing Library.md",
-    "Python.md",
-    "Padrino.md"
+    "React-Redux.md"
   ]
 }

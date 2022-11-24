@@ -11,7 +11,7 @@
 
 ### Classical vs Mockist
 
-- [[https://martinfowler.com/articles/mocksArentStubs.html#ClassicalAndMockistTesting](https://martinfowler.com/articles/mocksArentStubs.html#ClassicalAndMockistTesting]]
+- [Martin Fowler: Mocks Aren't Stubs](https://martinfowler.com/articles/mocksArentStubs.html#ClassicalAndMockistTesting)
 - https://github.com/testdouble/contributing-tests/wiki/Detroit-school-TDD
 - https://github.com/testdouble/contributing-tests/wiki/London-school-TDD
 - https://github.com/testdouble/contributing-tests/wiki/Tests%27-Influence-on-Design

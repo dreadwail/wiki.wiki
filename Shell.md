@@ -7,10 +7,12 @@
 - [https://gist.github.com/johnnypea/b0cd77e5734d65691fa21d93274b305b](https://gist.github.com/johnnypea/b0cd77e5734d65691fa21d93274b305b)
 
 ## BASH
+
 - [https://www.gnu.org/software/bash/](https://www.gnu.org/software/bash/)
 - [Bash (Unix shell) - Wikipedia](https://en.wikipedia.org/wiki/Bash_(Unix_shell))
 
 ## ZSH
+
 - [https://www.zsh.org/](https://www.zsh.org/)
 - [https://ohmyz.sh/](https://ohmyz.sh/)
-- [https://en.wikipedia.org/wiki/Z_shell](https://en.wikipedia.org/wiki/Z_shell)
+- [Z shell - Wikipedia](https://en.wikipedia.org/wiki/Z_shell)
