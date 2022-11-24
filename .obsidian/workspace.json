@@ -4,20 +4,15 @@
     "type": "split",
     "children": [
       {
-        "id": "f46a0a2ba3629523",
+        "id": "e47a6af7502553c4",
         "type": "tabs",
         "children": [
           {
-            "id": "1983dad291bdbb72",
+            "id": "07a4f7684f1ed44c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Druid.md",
-                "mode": "preview",
-                "backlinks": true,
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -86,7 +81,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "DOM.md",
+                "file": "BASH.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +98,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "DOM.md",
+                "file": "BASH.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +121,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOM.md"
+                "file": "BASH.md"
               }
             }
           },
@@ -155,15 +150,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Avoid IO in Unit Tests.md",
+    "BASH.md",
+    "Big O.md",
+    "Druid.md",
     "Docker Compose.md",
     "Docker Architecture.md",
     "DOM.md",
     "Domain Driven Design.md",
-    "Druid.md",
     "EC2.md",
-    "Estimation.md",
-    "ELB.md",
-    "Fail fast, fail early.md",
-    "Feature Flags.md"
+    "Estimation.md"
   ]
 }
