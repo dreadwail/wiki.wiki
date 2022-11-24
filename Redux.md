@@ -60,12 +60,12 @@ A predictable state container for [[JavaScript]] apps.
 
 ### Reducers
 
-- [Style Guide | Redux](https://redux.js.org/style-guide/#reducers-must-not-have-side-effects)
-- [Style Guide | Redux](https://redux.js.org/style-guide/#reducers-should-own-the-state-shape)
-- [[https://redux.js.org/style-guide/#name-state-slices-based-on-the-stored-data]]
-- [[https://redux.js.org/style-guide/#keep-state-minimal-and-derive-additional-values]]
-- [[https://redux.js.org/style-guide/#allow-many-reducers-to-respond-to-the-same-action]]
-- [[https://redux.js.org/style-guide/#do-not-put-non-serializable-values-in-state-or-actions]]
+- [Style Guide | Redux - Reducers Must Not Have Side Effects](https://redux.js.org/style-guide/#reducers-must-not-have-side-effects)
+- [Style Guide | Redux - Reducers Should Own the State Shape](https://redux.js.org/style-guide/#reducers-should-own-the-state-shape)
+- [Style Guide | Redux - Name State Slices Based on the Stored Data](https://redux.js.org/style-guide/#name-state-slices-based-on-the-stored-data)
+- [Style Guide | Redux - Keep State Minimal ](https://redux.js.org/style-guide/#keep-state-minimal-and-derive-additional-values)
+- [Style Guide | Redux](https://redux.js.org/style-guide/#allow-many-reducers-to-respond-to-the-same-action)
+- [Style Guide | Redux](https://redux.js.org/style-guide/#do-not-put-non-serializable-values-in-state-or-actions)
 
 ### Selectors
 
