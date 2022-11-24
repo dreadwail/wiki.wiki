@@ -8,13 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "07a4f7684f1ed44c",
+            "id": "b70fb9543171c318",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "12 Factor Service.md",
-                "mode": "preview",
+                "file": "_WIP.md",
+                "mode": "source",
                 "backlinks": true,
                 "source": true
               }
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "12 Factor Service.md",
+                "file": "_WIP.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "12 Factor Service.md",
+                "file": "_WIP.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "12 Factor Service.md"
+                "file": "_WIP.md"
               }
             }
           },
@@ -153,8 +153,9 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "91061e776215888c",
+  "active": "b70fb9543171c318",
   "lastOpenFiles": [
+    "12 Factor Service.md",
     "AJV.md",
     "Mocks.md",
     "Postman.md",
@@ -163,7 +164,6 @@
     "BASH.md",
     "Yarn.md",
     "Visual Studio Code.md",
-    "URL.md",
-    "TypeScript.md"
+    "URL.md"
   ]
 }
