@@ -13,5 +13,6 @@
   "attachmentFolderPath": "assets",
   "promptDelete": true,
   "livePreview": false,
-  "defaultViewMode": "preview"
+  "defaultViewMode": "preview",
+  "autoPairMarkdown": false
 }

@@ -14,22 +14,9 @@ There's always a `1%` chance to miss that is unavoidable.
 
 #### Spell Hit Caps
 
-Target Level
-
-Change to miss
-
-Needed to cap (%)
-
-Needed to cap (rating)
-
-+0
-
-4%
-
-3%
-
-+1
-
+| Target Level |  Change to miss | Needed to cap (%) |  Needed to cap (rating) |
+| - | - | - | - |
+| +0 | 4% |  3% | +1 
 5%
 
 4%
