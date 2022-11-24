@@ -27,67 +27,12 @@ Spell haste cap is 50% (GCD reduction at 1.0s) (788 spell haste). Unreasonable/u
 
 | Stat | Legacy WoW P4 | Felmyst P5 | Legacy WoW P5 | Legacy WoW P6 |  tbcwowaddons weebly |
 | - | - | - | - | - | - |
-
-spell damage  1  1  1  1  1 
-intellect
-
-0.2
-
-0.2
-
-0.2
-
-0.2
-
-0.44
-
-spell crit
-
-0.6
-
-0.6
-
-0.6
-
-0.7
-
-0.77
-
-spell haste
-
-0.95
-
-0.9
-
-1.1
-
-1.2
-
-0.82
-
-spell hit
-
-1.4
-
-1.4
-
-1.5
-
-1.6
-
-0.93
-
-meta gem
-
-20
-
-20
-
-25
-
-30
-
-20
+| spell damage | 1    |    1  1  1  1 
+| intellect    | 0.2  |  0.2  0.2  0.2  0.44 
+| spell crit   | 0.6  |  0.6  0.6  0.7  0.77
+| spell haste  | 0.95 |  0.9  1.1  1.2  0.82 
+| spell hit    | 1.4  |  1.4  1.5  1.6  0.93 
+| meta gem     | 20   |   20  25  30  20
 
 ### Equivilences
 
