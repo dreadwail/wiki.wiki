@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "e47a6af7502553c4",
+        "id": "bc5b4298b4a6ddc2",
         "type": "tabs",
         "children": [
           {
-            "id": "687aeeb7c6fd687c",
+            "id": "40692bea90fa1115",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -153,10 +153,10 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "91061e776215888c",
+  "active": "40692bea90fa1115",
   "lastOpenFiles": [
-    "Vertical Density.md",
     "World of Warcraft - The Burning Crusade - Classic - Mage.md",
+    "Vertical Density.md",
     "Docker Architecture.md",
     "Docker.md",
     "Comments.md",

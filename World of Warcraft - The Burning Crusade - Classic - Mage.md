@@ -17,28 +17,15 @@ There's always a `1%` chance to miss that is unavoidable.
 | Target Level |  Change to miss | Needed to cap (%) |  Needed to cap (rating) |
 | - | - | - | - |
 | +0 | 4% | 3% | |
-| +1 | 5% | 4% |
-| +2 | 6% | 5% |
-| +3 | 17% | 16% |
-
-202 without Elemental Precision  
-164 with Elemental Precision
+| +1 | 5% | 4% | |
+| +2 | 6% | 5% | |
+| +3 | 17% | 16% | 202 without Elemental Precision<br />164 with Elemental Precision |
 
 Spell haste cap is 50% (GCD reduction at 1.0s) (788 spell haste). Unreasonable/unlikely to cap.  
 
 ### Weights
 
-Stat
-
-Legacy WoW P4
-
-Felmyst P5
-
-Legacy WoW P5
-
-Legacy WoW P6
-
-tbcwowaddons weebly
+Stat  Legacy WoW P4  Felmyst P5  Legacy WoW P5  Legacy WoW P6  tbcwowaddons weebly
 
 spell damage
 
