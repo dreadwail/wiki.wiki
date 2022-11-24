@@ -18,16 +18,16 @@ A predictable state container for [[JavaScript]] apps.
 
 ## Hooks
 
-- [[https://redux.js.org/style-guide/#use-the-react-redux-hooks-api]]
+- [Style Guide | Redux - Use the React Redux Hooks API](https://redux.js.org/style-guide/#use-the-react-redux-hooks-api)
 - [https://blog.isquaredsoftware.com/2019/07/blogged-answers-thoughts-on-hooks/](https://blog.isquaredsoftware.com/2019/07/blogged-answers-thoughts-on-hooks/)
 - [https://blog.isquaredsoftware.com/2019/09/presentation-hooks-hocs-tradeoffs/](https://blog.isquaredsoftware.com/2019/09/presentation-hooks-hocs-tradeoffs/)
 
 ## Immutability
 
-- [[https://redux.js.org/style-guide/#do-not-mutate-state]]
+- [Style Guide | Redux - Do Not Mutate State](https://redux.js.org/style-guide/#do-not-mutate-state)
 - [[Immutable JS]]
-- [[https://redux.js.org/style-guide/#use-immer-for-writing-immutable-updates]]
-- [[https://redux.js.org/style-guide/#use-plain-javascript-objects-for-state]]
+- [Style Guide | Redux - Use Immer for Writing Immutable Updates](https://redux.js.org/style-guide/#use-immer-for-writing-immutable-updates)
+- [Style Guide | Redux - Use Plain JavaScript Objects for State](https://redux.js.org/style-guide/#use-plain-javascript-objects-for-state)
 
 ## Testing
 
@@ -36,7 +36,7 @@ A predictable state container for [[JavaScript]] apps.
 ## Flux Standard Action
 
 - [https://github.com/redux-utilities/flux-standard-action](https://github.com/redux-utilities/flux-standard-action)
-- [[https://redux.js.org/style-guide/#write-actions-using-the-flux-standard-action-convention]]
+- [Style Guide | Redux - Write A](https://redux.js.org/style-guide/#write-actions-using-the-flux-standard-action-convention)
 
 ## Best Practices
 
