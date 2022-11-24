@@ -63,17 +63,22 @@ A predictable state container for [[JavaScript]] apps.
 - [Style Guide | Redux - Reducers Must Not Have Side Effects](https://redux.js.org/style-guide/#reducers-must-not-have-side-effects)
 - [Style Guide | Redux - Reducers Should Own the State Shape](https://redux.js.org/style-guide/#reducers-should-own-the-state-shape)
 - [Style Guide | Redux - Name State Slices Based on the Stored Data](https://redux.js.org/style-guide/#name-state-slices-based-on-the-stored-data)
-- [Style Guide | Redux - Keep State Minimal ](https://redux.js.org/style-guide/#keep-state-minimal-and-derive-additional-values)
-- [Style Guide | Redux](https://redux.js.org/style-guide/#allow-many-reducers-to-respond-to-the-same-action)
-- [Style Guide | Redux](https://redux.js.org/style-guide/#do-not-put-non-serializable-values-in-state-or-actions)
+- [Style Guide | Redux - Keep State Minimal and Derive Additional Values](https://redux.js.org/style-guide/#keep-state-minimal-and-derive-additional-values)
+- [Style Guide | Redux - Allow Many Reducers to Respond to the Same Action](https://redux.js.org/style-guide/#allow-many-reducers-to-respond-to-the-same-action)
+- [Style Guide | Redux - Do Not Put Non-Serializable Values in State or Actions](https://redux.js.org/style-guide/#do-not-put-non-serializable-values-in-state-or-actions)
 
 ### Selectors
 
-- [[https://redux.js.org/style-guide/#use-selector-functions-to-read-from-store-state]]
+- [Style Guide | Redux - Use Selector Functions to Read from Store State](https://redux.js.org/style-guide/#use-selector-functions-to-read-from-store-state)
 - [[Reselect]]
 
 ### Normalize State
 
 - [https://redux.js.org/usage/structuring-reducers/normalizing-state-shape](https://redux.js.org/usage/structuring-reducers/normalizing-state-shape)
-- [[https://redux.js.org/style-guide/#normalize-complex-nestedrelational-state]]
+- [Style Guide | Redux](https://redux.js.org/style-guide/#normalize-complex-nestedrelational-state)
 - [[Normalizr]]
+
+
+
+
+
