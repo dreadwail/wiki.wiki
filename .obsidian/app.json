@@ -7,7 +7,7 @@
   "vimMode": true,
   "trashOption": "system",
   "alwaysUpdateLinks": true,
-  "newLinkFormat": "shortest",
+  "newLinkFormat": "absolute",
   "useMarkdownLinks": false,
   "showUnsupportedFiles": true,
   "attachmentFolderPath": "assets",
