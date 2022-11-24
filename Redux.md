@@ -52,17 +52,16 @@ A predictable state container for [[JavaScript]] apps.
 
 - [Style Guide | Redux - Model Actions as Events not Setters](https://redux.js.org/style-guide/#model-actions-as-events-not-setters)
 - [Style Guide | Redux - Write Meaningful Action Names](https://redux.js.org/style-guide/#write-meaningful-action-names)
-- [Style Guide | Redux - Write Actions Using the Flux Standard Actio](https://redux.js.org/style-guide/#write-actions-using-the-flux-standard-action-convention)
-- [Style Guide | Redux](https://redux.js.org/style-guide/#allow-many-reducers-to-respond-to-the-same-action)
-- [Style Guide | Redux](https://redux.js.org/style-guide/#avoid-dispatching-many-actions-sequentially)
-- [Style Guide | Redux](https://redux.js.org/style-guide/#avoid-dispatching-many-actions-sequentially)
-- [Style Guide | Redux](https://redux.js.org/style-guide/#use-thunks-for-async-logic)
+- [Style Guide | Redux - Write Actions Using the Flux Standard Action Convention](https://redux.js.org/style-guide/#write-actions-using-the-flux-standard-action-convention)
+- [Style Guide | Redux - Allow Many Reducers to Respond to the Same Action](https://redux.js.org/style-guide/#allow-many-reducers-to-respond-to-the-same-action)
+- [Style Guide | Redux - Avoid Dispatching Many Actions Sequentially](https://redux.js.org/style-guide/#avoid-dispatching-many-actions-sequentially)
+- [Style Guide | Redux - Use Thunks for Async Logic](https://redux.js.org/style-guide/#use-thunks-for-async-logic)
 - [[Redux-Thunk]]
 
 ### Reducers
 
-- [[https://redux.js.org/style-guide/#reducers-must-not-have-side-effects]]
-- [[https://redux.js.org/style-guide/#reducers-should-own-the-state-shape]]
+- [Style Guide | Redux](https://redux.js.org/style-guide/#reducers-must-not-have-side-effects)
+- [Style Guide | Redux](https://redux.js.org/style-guide/#reducers-should-own-the-state-shape)
 - [[https://redux.js.org/style-guide/#name-state-slices-based-on-the-stored-data]]
 - [[https://redux.js.org/style-guide/#keep-state-minimal-and-derive-additional-values]]
 - [[https://redux.js.org/style-guide/#allow-many-reducers-to-respond-to-the-same-action]]
