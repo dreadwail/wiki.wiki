@@ -73,6 +73,19 @@
             }
           },
           {
+            "id": "35fabe7d419c6f6f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Investing.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
             "id": "160ca9f354ca6c5d",
             "type": "leaf",
             "state": {
@@ -86,7 +99,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -152,7 +165,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Attunements.md",
+                "file": "Investing.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -169,7 +182,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Attunements.md",
+                "file": "Investing.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -192,7 +205,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Attunements.md"
+                "file": "Investing.md"
               }
             }
           },
@@ -219,8 +232,9 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "5c82f42b2d5bf11b",
+  "active": "35fabe7d419c6f6f",
   "lastOpenFiles": [
+    "World of Warcraft - The Burning Crusade - Attunements.md",
     "World of Warcraft - The Burning Crusade - Raid Composition.md",
     "World of Warcraft - The Burning Crusade - Serpentshrine Cavern.md",
     "World of Warcraft - The Burning Crusade - Magtheridon.md",
@@ -229,7 +243,6 @@
     "_WIP.md",
     "Home.md",
     "World of Warcraft - The Burning Crusade - Gruul's Lair.md",
-    "World of Warcraft - The Burning Crusade - Classic - Mage.md",
-    "Vertical Density.md"
+    "World of Warcraft - The Burning Crusade - Classic - Mage.md"
   ]
 }
