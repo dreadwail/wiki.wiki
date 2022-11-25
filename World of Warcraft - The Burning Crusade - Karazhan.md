@@ -143,3 +143,83 @@ Shamans grounding totem Holy Fire.
 Paladin's use Divine Shield to get rid of Holy Fire.  
 Healers dispel Holy Fire (magic, fire - priests/paladins).
 
+# Opera Trash
+
+[https://www.warcrafttavern.com/tbc/guides/opera-event/](https://www.warcrafttavern.com/tbc/guides/opera-event/)  
+CC 'em.
+
+# Opera
+
+[https://www.warcrafttavern.com/tbc/guides/opera-event/](https://www.warcrafttavern.com/tbc/guides/opera-event/)  
+  
+[Little Red Riding Hood](https://quip.com/RE2gA7APH0Rf)  
+[Romulo and Julianne](https://quip.com/urJoAHwKXbxa)  
+[Wizard of Oz](https://quip.com/qJj9AqKWJRtb)
+
+# Little Red Riding Hood
+
+[https://www.warcrafttavern.com/tbc/guides/opera-event/](https://www.warcrafttavern.com/tbc/guides/opera-event/)  
+  
+Tank the boss in a corner.  
+  
+Ranged and Healers stay away from the boss in the other corner to avoid the AoE Fear and be ready for red riding hood.  
+Priests fear ward.  
+  
+Shaman's tremor totem.  
+  
+Every 30 seconds 1 raid member becomes red riding hood. Can't attack or use abilities. 50% speed buff. Run away from the boss in a wide circle around the room. Do not run too far from the boss or he gains a speed buff. DPS ease off during this because the tank is not building threat.  
+  
+Hunter's feign out of it.  
+  
+Mages ice block out of it.  
+  
+Rogues vanish out of it.  
+  
+If the shit hits the fan a pally can BoP riding hood, or a warrior can Intervene.
+
+# Romulo and Julianne
+
+[https://www.warcrafttavern.com/tbc/guides/opera-event/](https://www.warcrafttavern.com/tbc/guides/opera-event/)  
+
+## Phase 1
+
+Julianne.  
+Must interrupt Julianne's heals.  
+Interrupt other stuff if able, but not if it means you can't interrupt her heal.  
+Dispell her Devotion (haste and damage buff). Mages spell steal, warriors shield slam, shamans purge, priests dispel.  
+**Mages: Spell steal Devotion**  
+
+## Phase 2
+
+Romulo.  
+Warrior's disarm him.  
+Melee avoid cleave zone.  
+Tank him with his back to wall so he doesn't jump back.  
+Clear poisons off the tank.  
+
+## Phase 3
+
+Both Romulo and Julianne.  
+Must kill them within 10 seconds of eachother, so keep damage even on both.
+
+# Wizard of Oz
+
+[https://www.warcrafttavern.com/tbc/guides/opera-event/](https://www.warcrafttavern.com/tbc/guides/opera-event/)  
+
+## Phase 1
+
+**Kill order:**  
+
+1.  Dorothee (cant be tanked, uninterruptable, highest damage)
+2.  Tito (interrupts, causes enrage if killed first)
+3.  Roar (AoE fears, can be feared by warlocks/hunters/priests)
+4.  Strawman (vulnerable to fire - disorients him)
+5.  Tinhead (must be tanked, cleaves, slows as fight progresses so kiteable)
+
+## Phase 2
+
+Crone spawns.  
+Easier phase.  
+Spread out because she chain lightnings.  
+Periodically spawns a cyclone - run away from it.
+
