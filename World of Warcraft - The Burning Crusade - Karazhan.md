@@ -10,7 +10,7 @@ Only 1 person needs to be attuned to open the door
 
 ### Comp
 
-[Raid Composition](https://quip.com/V9RvAt9ta6VU)  
+[[World of Warcraft - The Burning Crusade - Raid Composition]]
 2 tanks, 3 healers, 5 dps Ideally include a Priest (shackles, fear wards) and a Warlock (Terestian Illhoof)  
 
 ### Required bosses

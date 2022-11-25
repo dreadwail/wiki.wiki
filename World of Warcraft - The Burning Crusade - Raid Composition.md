@@ -37,21 +37,12 @@
         - in with healers for mana tide totem
         - in with tanks for earth shield
 - hunter
-
-- beast
-
-- in with phys dps for increased damage
-
-- survival
-
-- in with phys dps for increased attack power against enemies
-
+    - beast
+        - in with phys dps for increased damage
+    - survival
+        - in with phys dps for increased attack power against enemies
 - warlock
-
-- one with imp in with the tanks
-
+    - one with imp in with the tanks
 - warrior
-
-- arms/fury
-
-- in with melee dps and tanks for battle shout + demo shout / tclap
+    - arms/fury
+        - in with melee dps and tanks for battle shout + demo shout / tclap
