@@ -49,39 +49,30 @@
 
 ## Types
 
--   Stocks 
-
--   Low/no fees
--   Taxes easy to manage
--   More effort required
-
--   Mutual Funds 
-
--   Pool of money from lots of investors
--   Professional management
--   Higher fees
-
--   Index Funds 
-
--   Bunch of stocks that track a market index (S&P, Nasdaq)
--   Low fees
--   No control
--   No strategy
-
--   Exchange Traded Funds (ETF) 
-
--   Basket of stocks to mimic 1 sector
--   Higher fees
--   By definition not diverse
--   Dont trade often or commissions will negate gains
-
--   REIT funds 
-
--   Lumped together real estate
--   Stable dividends
--   Historically sound
--   Dividends taxed as income
--   High fees
+- Stocks 
+    - Low/no fees
+    - Taxes easy to manage
+    - More effort required
+- Mutual Funds 
+    - Pool of money from lots of investors
+    - Professional management
+    - Higher fees
+- Index Funds 
+    - Bunch of stocks that track a market index (S&P, Nasdaq)
+    - Low fees
+    - No control
+    - No strategy
+- Exchange Traded Funds (ETF) 
+    - Basket of stocks to mimic 1 sector
+    - Higher fees
+    - By definition not diverse
+    - Dont trade often or commissions will negate gains
+- REIT funds 
+    - Lumped together real estate
+    - Stable dividends
+    - Historically sound
+    - Dividends taxed as income
+    - High fees
 
 ## Learning Notes
 
