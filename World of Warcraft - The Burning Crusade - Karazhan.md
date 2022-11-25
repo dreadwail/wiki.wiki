@@ -53,3 +53,93 @@ Lasts until Attumen 25%.
 MT face him away from the raid because he cleaves. Disarm him.  
 Assign a ranged DPS to soak the charges. Assign a healer to them. Everyone else remain within 8yds behind the boss so they can't be hit by it.
 
+# Moroes Trash
+
+[https://www.warcrafttavern.com/tbc/guides/moroes/](https://www.warcrafttavern.com/tbc/guides/moroes/)  
+Kill all trash in the banquet room for the space.  
+Pull one at a time.  
+Priests can shackle attendants/waiters.
+
+# Moroes
+
+[https://www.warcrafttavern.com/tbc/guides/moroes/](https://www.warcrafttavern.com/tbc/guides/moroes/)  
+[https://wowtbc.gg/boss-guides/karazhan](https://wowtbc.gg/boss-guides/karazhan)  
+
+## Adds Phase
+
+MT grab Moroes.  
+OT grab an add (or two, if manageable). Build threat on Moroes too so that when MT is gouged (threat cleared) it goes to you. Let another melee be closer to soak the blind to prevent you from having a threat clear.  
+DPS Kill 2 adds.  
+CC 2 adds (note: shackle works) away from the boss/raid.  
+  
+**Kill priority in order of danger**  
+Millstipe (Shadow priest) - Mana burns. Interrupt it.  
+Von'Indi (Holy priest) - PW: Shields and Heals. Interrupt heals.  
+Berrybuck (Holy Paladin) - Heals. Self-bubbles.  
+Dreuger (Ret Paladin) - Stuns. Avoid melee range.  
+Daris (Arms Warrior) - Mortal strikes. Whirlwinds.  
+Ference (Prot Warrior) - Interrupts.  
+
+## Moroes Phase
+
+Heavier damage <30% boss health. Save cooldowns.  
+After Moroes dies, kill remaining 2 adds in order.  
+  
+  
+  
+Adds:  
+  
+Von Indi - Holy Priest  
+Crispin - Prot Warrior  
+Millstipe - Shadow Priest  
+Kira - Holy Paladin  
+Rafe - Ret Paladin  
+Robin - Arms Warrior  
+  
+Gouge - Main target  
+Vanishes, garrotes random player, nasty bleed  
+30% frenzy  
+  
+shackle paladin  
+kill shadow priest  
+prot/arms cc  
+shackle paladin, cant bubble  
+  
+mt moroes  
+ot first target  
+side by side  
+ot 2nd threat  
+gouges mt then goes to ot  
+stoneform garrote  
+paladin bubble garrote  
+mage ice block garrote  
+warr intervene prior to garrote to take garrote
+
+# Maiden Trash
+
+[https://www.warcrafttavern.com/tbc/guides/maiden-of-virtue/](https://www.warcrafttavern.com/tbc/guides/maiden-of-virtue/)  
+[https://wowtbc.gg/boss-guides/karazhan](https://wowtbc.gg/boss-guides/karazhan)  
+Stay on the right side of the all to avoid pulling the rooms.  
+Use CC.
+
+# Maiden
+
+[https://www.warcrafttavern.com/tbc/guides/maiden-of-virtue/](https://www.warcrafttavern.com/tbc/guides/maiden-of-virtue/)  
+[https://wowtbc.gg/boss-guides/karazhan](https://wowtbc.gg/boss-guides/karazhan)  
+  
+Spread out to avoid chaining Holy Wrath.  
+  
+Tank in the middle of the room.  
+  
+Repentance is cast every 30 seconds and stuns the entire raid for 12 seconds, but not the Tank or anyone in melee range. Any damage taken will break Repentance, including Holy Ground near her.  
+  
+Immediately prior to Repentance 1 healer and a couple DPS (?) should dip in so they can take damage from Holy Ground and thus get broken free to keep the tank alive. HoT classes should also apply HoTs right prior to Repentance. Tanks should blow defensive cooldowns for Repentance.  
+  
+If for whatever reason all healers were stunned, the Tank needs to drag the boss onto a healer to break them free.  
+  
+Mages ice block out of Holy Fire.  
+Rogues cloak off Holy Fire.  
+Shamans grounding totem Holy Fire.  
+Paladin's use Divine Shield to get rid of Holy Fire.  
+Healers dispel Holy Fire (magic, fire - priests/paladins).
+
