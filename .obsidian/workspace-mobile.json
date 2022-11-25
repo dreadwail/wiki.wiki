@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Alan Kay.md",
+                "file": "_WIP.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": false
@@ -86,7 +86,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Alan Kay.md",
+            "file": "_WIP.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
         "state": {
           "type": "outgoing-link",
           "state": {
-            "file": "Alan Kay.md",
+            "file": "_WIP.md",
             "linksCollapsed": false,
             "unlinkedCollapsed": true
           }
@@ -115,7 +115,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "Alan Kay.md"
+            "file": "_WIP.md"
           }
         }
       },
@@ -130,6 +130,9 @@
     ],
     "currentTab": 0
   },
-  "active": "20ed1c7c3b67f490",
-  "lastOpenFiles": []
+  "active": "ce3e14dfe8727c3d",
+  "lastOpenFiles": [
+    "12 Factor Service.md",
+    "Alan Kay.md"
+  ]
 }
