@@ -1,19 +1,19 @@
 #wow #world-of-warcraft #game #games #gaming #blizzard #blizzard-entertainment #tbc #the-burning-crusade #burning-crusade #karazhan #medivh
 
-# _General
+## General
 
 Only 1 person needs to be attuned to open the door  
 
-## Map
+### Map
 
 [https://www.warcrafttavern.com/wp-content/uploads/2020/10/Karazhan-Quick-Clear-Map-731x1024.jpg](https://www.warcrafttavern.com/wp-content/uploads/2020/10/Karazhan-Quick-Clear-Map-731x1024.jpg)  
 
-## Comp
+### Comp
 
 [Raid Composition](https://quip.com/V9RvAt9ta6VU)  
 2 tanks, 3 healers, 5 dps Ideally include a Priest (shackles, fear wards) and a Warlock (Terestian Illhoof)  
 
-## Required bosses
+### Required bosses
 
 Moroes > Opera > Curator > Chess > Prince
 
@@ -302,3 +302,103 @@ Paladins: DI chains.
 
 Nothing of note
 
+# Netherspite
+
+Shadow resist can help (either potions or buffs) due to a constant shadow pulse from Nether Burn.  
+  
+Split into 3 groups  
+  
+Group 1 (right): 2 tanks  
+Group 2 (left): healers  
+Group 3 (back): some dps  
+  
+Alternates between 2 phases: Beams, Banish  
+  
+9 minute enrage (6 beam phase cycles)  
+  
+
+# Beam Phase
+
+3 portals will fire beams at the boss.   
+  
+Tanks soak red (swap out half way)  
+DPS soak blue (swap out half way)  
+Healers soak green (2 pairs of 2. First 2 will do first beam phase, then the other on the next. Each pair swap half way.)  
+  
+Run out of void zones  
+  
+**Healers:** You won't need to heal the tanks much during this phase.  
+  
+**Red beam = Tanks.**  
+  
+
+-   Increases threat
+-   Reduces damage taken
+-   Increases HP
+-   Heals to full on tick
+
+**Green beam = Healers**  
+  
+
+-   Increases healing done
+-   Reduces mana cost
+-   Reduces max mana
+-   Replenishes mana to full on tick
+
+**Blue beam = DPS**  
+  
+
+-   Increases damage done
+-   Reduces incoming healing
+-   Increases damage taken
+
+# Banish Phase
+
+At 1:00 mark he banishes himself. Doubles his damage, but can't move.  
+Obviously get out of melee range.  
+Periodically turns and breathes at a target. Avoid the cone of damage.  
+After 30 seconds, goes back to Beam phase.
+
+# Chess
+
+-   Move pawns out of the way initially.
+-   Prioritize killing the Bishops and Queen.
+-   Move out of fire.
+-   Kill the opposing King to win the match.
+
+# Prince Malchezaar Trash
+
+Hardest trash in the dungeon.  
+Do not pull more than 1 pack.  
+Focus fire one Fleshbeast down.
+
+# Prince Malchezaar
+
+Avoid infernals. Spawns are RNG. Stationary, constant hellfire, can't be attacked.  
+If you are Enfeebled, avoid any damage (1 hp)  
+  
+**Melee:** Run away from Shadow Nova (30yd range)  
+**Ranged:** Stay at max range to avoid Shadow Nova (30yd range)  
+**Priests/Paladins:** Dispel SW: Pain  
+  
+**Tanks:**   
+Keep the boss positioned so melee are safe from infernals.  
+Keep back to a wall for the Shadow Nova knockback.  
+  
+
+## Phase 1
+
+Infernals, Shadow Novas, SW: Pains, Enfeebles  
+  
+
+## Phase 2 (60%)
+
+Ramps up his melee damage.  
+Healers have to step up their game on the tank.  
+  
+
+## Phase 3 (30%)
+
+Eases up on the melee.  
+Infernals spawn faster.  
+Periodically he will put axes on someone, which will stay on them and must be healed thru.
