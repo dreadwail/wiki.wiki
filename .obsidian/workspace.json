@@ -136,7 +136,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 462.5
+    "width": 436.5
   },
   "right": {
     "id": "8d7c0b2cebf7d324",
@@ -217,9 +217,9 @@
       }
     ],
     "direction": "horizontal",
-    "width": 360.5
+    "width": 272.5
   },
-  "active": "91061e776215888c",
+  "active": "5c82f42b2d5bf11b",
   "lastOpenFiles": [
     "World of Warcraft - The Burning Crusade - Raid Composition.md",
     "World of Warcraft - The Burning Crusade - Serpentshrine Cavern.md",
