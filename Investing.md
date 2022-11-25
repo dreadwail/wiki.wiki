@@ -1,1 +1,1 @@
-#investing #money #finance #stock #equity #stockls
+#invest #investing #money #finance #stock #equity #stocks #etf #stock-market #dow #nasdaq #vanguard #fidelity #edward-jones #vti #voo #spy #index-fund #index-funds 
