@@ -2,7 +2,8 @@
 
 ## General
 
-Only 1 person needs to be attuned to open the door  
+- Only 1 person needs to be attuned to open the door  
+- This guide is written in approximate boss kill order (if you are raid leading this may be helpful).
 
 ### Map
 
