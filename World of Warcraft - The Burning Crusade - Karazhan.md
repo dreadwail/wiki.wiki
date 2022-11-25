@@ -150,7 +150,7 @@ CC 'em.
 
 [https://www.warcrafttavern.com/tbc/guides/opera-event/](https://www.warcrafttavern.com/tbc/guides/opera-event/)  
   
-## Little Red Riding Hood
+### Little Red Riding Hood
 
 [https://www.warcrafttavern.com/tbc/guides/opera-event/](https://www.warcrafttavern.com/tbc/guides/opera-event/)  
   
@@ -171,11 +171,11 @@ Rogues vanish out of it.
   
 If the shit hits the fan a pally can BoP riding hood, or a warrior can Intervene.
 
-## Romulo and Julianne
+### Romulo and Julianne
 
 [https://www.warcrafttavern.com/tbc/guides/opera-event/](https://www.warcrafttavern.com/tbc/guides/opera-event/)  
 
-### Phase 1
+#### Phase 1
 
 Julianne.  
 Must interrupt Julianne's heals.  
@@ -183,7 +183,7 @@ Interrupt other stuff if able, but not if it means you can't interrupt her heal.
 Dispell her Devotion (haste and damage buff). Mages spell steal, warriors shield slam, shamans purge, priests dispel.  
 **Mages: Spell steal Devotion**  
 
-## Phase 2
+#### Phase 2
 
 Romulo.  
 Warrior's disarm him.  
@@ -191,16 +191,16 @@ Melee avoid cleave zone.
 Tank him with his back to wall so he doesn't jump back.  
 Clear poisons off the tank.  
 
-## Phase 3
+#### Phase 3
 
 Both Romulo and Julianne.  
 Must kill them within 10 seconds of eachother, so keep damage even on both.
 
-# Wizard of Oz
+### Wizard of Oz
 
 [https://www.warcrafttavern.com/tbc/guides/opera-event/](https://www.warcrafttavern.com/tbc/guides/opera-event/)  
 
-## Phase 1
+#### Phase 1
 
 **Kill order:**  
 
@@ -210,20 +210,20 @@ Must kill them within 10 seconds of eachother, so keep damage even on both.
 4.  Strawman (vulnerable to fire - disorients him)
 5.  Tinhead (must be tanked, cleaves, slows as fight progresses so kiteable)
 
-## Phase 2
+#### Phase 2
 
 Crone spawns.  
 Easier phase.  
 Spread out because she chain lightnings.  
 Periodically spawns a cyclone - run away from it.
 
-# Curator Trash
+## Curator Trash
 
 If affected by Arcane Charge run away from other people.
 
-# Curator
+## Curator
 
-## Flare Phase
+### Flare Phase
 
 Boss will be tanked center of the room.  
 DPS and heals spread around max range.  
@@ -234,27 +234,27 @@ Flares are not CC'able.
 **DPS must focus on Flares ONLY. Do not focus on the boss during this phase.**  
 Do not use DPS cooldowns during this phase. Save DPS cooldowns for DPS phase.  
 
-## DPS Phase
+### DPS Phase
 
 Starts when the boss runs out of mana and starts evocating.  
 Kill remaining flares first before switching to the boss.  
 20 seconds. Boss does no damage and takes 200% damage.  
 Burn the boss hard. DPS cooldowns.  
 
-## 15% Phase
+### 15% Phase
 
 No flares  
 No evocation  
 Hits harder, casts Hateful Bolt more frequently.  
 Tank/spank.
 
-# Shade of Aran Trash
+## Shade of Aran Trash
 
 Kill Mana Warps last.  
   
 Before Mana Warps die, run away from them (explode). Can CC (shackle, etc) them to give melee time to run out.
 
-# Shade of Aran
+## Shade of Aran
 
 Tanks: You can't tank him, but you will be able to grab the elementals when they spawn.  
   
@@ -276,7 +276,7 @@ Casters/Healers: Stay at max range to avoid 10 yard silence.
   
 12 minute enrage timer.
 
-# Terestian Illhoof
+## Terestian Illhoof
 
 1 tank on Illhoof. 1 tank on Kil'rek.  
 Throughout the fight, keep Illhoof and Kil'rek tanked near eachother so they can be cleaved/aoe'd.  
@@ -292,11 +292,11 @@ Kil'rek respawns after 45 seconds.
 Mages: Ice block out of chains.  
 Paladins: DI chains.
 
-# Netherspite Trash
+## Netherspite Trash
 
 Nothing of note
 
-# Netherspite
+## Netherspite
 
 Shadow resist can help (either potions or buffs) due to a constant shadow pulse from Nether Burn.  
   
@@ -311,7 +311,7 @@ Alternates between 2 phases: Beams, Banish
 9 minute enrage (6 beam phase cycles)  
   
 
-# Beam Phase
+### Beam Phase
 
 3 portals will fire beams at the boss.   
   
@@ -340,13 +340,12 @@ Run out of void zones
 -   Replenishes mana to full on tick
 
 **Blue beam = DPS**  
-  
 
 -   Increases damage done
 -   Reduces incoming healing
 -   Increases damage taken
 
-# Banish Phase
+### Banish Phase
 
 At 1:00 mark he banishes himself. Doubles his damage, but can't move.  
 Obviously get out of melee range.  
