@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_WIP.md",
+                "file": "World of Warcraft - The Burning Crusade - Karazhan.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_WIP.md",
+                "file": "World of Warcraft - The Burning Crusade - Karazhan.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +116,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_WIP.md",
+                "file": "World of Warcraft - The Burning Crusade - Karazhan.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -139,7 +139,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_WIP.md"
+                "file": "World of Warcraft - The Burning Crusade - Karazhan.md"
               }
             }
           },
@@ -168,6 +168,7 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "_WIP.md",
     "World of Warcraft - The Burning Crusade.md",
     "Home.md",
     "World of Warcraft - The Burning Crusade - Karazhan.md",
@@ -176,7 +177,6 @@
     "Vertical Density.md",
     "Docker Architecture.md",
     "Docker.md",
-    "Comments.md",
-    "World of Warcraft - The Burning Crusade - Classic - Tailoring.md"
+    "Comments.md"
   ]
 }
