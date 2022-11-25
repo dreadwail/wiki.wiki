@@ -13,7 +13,20 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Karazhan.md",
+                "file": "World of Warcraft - The Burning Crusade.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
+            "id": "12d0ea1f4cb60fa0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Warcraft - The Burning Crusade - Raid Composition.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -33,7 +46,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -99,7 +113,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Karazhan.md",
+                "file": "World of Warcraft - The Burning Crusade - Raid Composition.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +130,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Karazhan.md",
+                "file": "World of Warcraft - The Burning Crusade - Raid Composition.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -139,7 +153,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "World of Warcraft - The Burning Crusade - Karazhan.md"
+                "file": "World of Warcraft - The Burning Crusade - Raid Composition.md"
               }
             }
           },
@@ -166,12 +180,12 @@
     "direction": "horizontal",
     "width": 360.5
   },
-  "active": "95d2d3a9e6268024",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
-    "_WIP.md",
     "World of Warcraft - The Burning Crusade.md",
-    "Home.md",
     "World of Warcraft - The Burning Crusade - Karazhan.md",
+    "_WIP.md",
+    "Home.md",
     "World of Warcraft - The Burning Crusade - Gruul's Lair.md",
     "World of Warcraft - The Burning Crusade - Classic - Mage.md",
     "Vertical Density.md",

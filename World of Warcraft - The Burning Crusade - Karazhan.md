@@ -324,7 +324,6 @@ Run out of void zones
 **Healers:** You won't need to heal the tanks much during this phase.  
   
 **Red beam = Tanks.**  
-  
 
 -   Increases threat
 -   Reduces damage taken
@@ -332,7 +331,6 @@ Run out of void zones
 -   Heals to full on tick
 
 **Green beam = Healers**  
-  
 
 -   Increases healing done
 -   Reduces mana cost
@@ -352,20 +350,20 @@ Obviously get out of melee range.
 Periodically turns and breathes at a target. Avoid the cone of damage.  
 After 30 seconds, goes back to Beam phase.
 
-# Chess
+## Chess
 
 -   Move pawns out of the way initially.
 -   Prioritize killing the Bishops and Queen.
 -   Move out of fire.
 -   Kill the opposing King to win the match.
 
-# Prince Malchezaar Trash
+## Prince Malchezaar Trash
 
 Hardest trash in the dungeon.  
 Do not pull more than 1 pack.  
 Focus fire one Fleshbeast down.
 
-# Prince Malchezaar
+## Prince Malchezaar
 
 Avoid infernals. Spawns are RNG. Stationary, constant hellfire, can't be attacked.  
 If you are Enfeebled, avoid any damage (1 hp)  
@@ -377,20 +375,17 @@ If you are Enfeebled, avoid any damage (1 hp)
 **Tanks:**   
 Keep the boss positioned so melee are safe from infernals.  
 Keep back to a wall for the Shadow Nova knockback.  
-  
 
-## Phase 1
+### Phase 1
 
 Infernals, Shadow Novas, SW: Pains, Enfeebles  
   
-
-## Phase 2 (60%)
+### Phase 2 (60%)
 
 Ramps up his melee damage.  
 Healers have to step up their game on the tank.  
-  
 
-## Phase 3 (30%)
+### Phase 3 (30%)
 
 Eases up on the melee.  
 Infernals spawn faster.  
