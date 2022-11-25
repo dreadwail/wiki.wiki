@@ -4,7 +4,7 @@
 - [https://tbcraidcomp.com/](https://tbcraidcomp.com/)  
 - [https://wowtbc.gg/raid-comp/](https://wowtbc.gg/raid-comp/)  
   
-# Counts
+## Role Counts
 
 - 25 man
     - 3 tanks
@@ -15,60 +15,57 @@
     - 3 healers
     - 5 dps
 
-# **Placement**
+## Placement
 
--   druid
+- druid
+    - tree of life druid
+        - in with tanks for increased healing received
+- feral
 
--   tree of life druid
+- leader of the pack in with phys dps for crit
 
--   in with tanks for increased healing received
+- moonkin
 
--   feral
+- in with caster dps for spell crit
 
--   leader of the pack in with phys dps for crit
+- priest
 
--   moonkin
+- shadow
 
--   in with caster dps for spell crit
+- in with holy priests and resto shamans for mana battery
 
--   priest
+- shaman
 
--   shadow
+- in with dps for heroism
+- elemental
 
--   in with holy priests and resto shamans for mana battery
+- in with caster dps for spell hit/crit
 
--   shaman
+- enhancement
 
--   in with dps for heroism
--   elemental
+- in with melee/tanks for attack power
 
--   in with caster dps for spell hit/crit
+- resto
 
--   enhancement
+- in with healers for mana tide totem
+- in with tanks for earth shield
 
--   in with melee/tanks for attack power
+- hunter
 
--   resto
+- beast
 
--   in with healers for mana tide totem
--   in with tanks for earth shield
+- in with phys dps for increased damage
 
--   hunter
+- survival
 
--   beast
+- in with phys dps for increased attack power against enemies
 
--   in with phys dps for increased damage
+- warlock
 
--   survival
+- one with imp in with the tanks
 
--   in with phys dps for increased attack power against enemies
+- warrior
 
--   warlock
+- arms/fury
 
--   one with imp in with the tanks
-
--   warrior
-
--   arms/fury
-
--   in with melee dps and tanks for battle shout + demo shout / tclap
+- in with melee dps and tanks for battle shout + demo shout / tclap
