@@ -94,12 +94,10 @@ Dollar cost averaging?
 
 ## Ratios
 
--   valuation
-
--   p/e ratio
-
--   profitability
--   liquidity
--   debt
--   efficiency
+- valuation
+    - p/e ratio
+- profitability
+- liquidity
+- debt
+- efficiency
 
