@@ -35,29 +35,29 @@ Completing this in order will get you attuned for:
     - [ ] After killing first boss, loot container nearby.
     - [ ] Kill Guardian.
     - [ ] Loot Second Key Fragment [Second Key Fragment - Item - TBC Classic](https://tbc.wowhead.com/item=24487/second-key-fragment)
-- [ ] At Nether-Stalker Khay'ji [Fetching Title#cm08](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
+- [ ] At Nether-Stalker Khay'ji [Nether-Stalker Khay'ji - NPC - TBC Classic](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
     - [ ] Pick up Consortium Crystal Collection [Consortium Crystal Collection - Quest - TBC Classic](https://tbc.wowhead.com/quest=10265/consortium-crystal-collection)
 - [ ] Southeast from there
     - [ ] Kill Pentatharon [Pentatharon - NPC - TBC Classic](https://tbc.wowhead.com/npc=20215/pentatharon)
-    - [ ] Loot Arklon Crystal Artifact [Fetching Title#ditv](https://tbc.wowhead.com/item=28829/arklon-crystal-artifact)
-- [ ] Return to Nether-Stalker Khay'ji [Fetching Title#t673](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
+    - [ ] Loot Arklon Crystal Artifact [Arklon Crystal Artifact - Item - TBC Classic](https://tbc.wowhead.com/item=28829/arklon-crystal-artifact)
+- [ ] Return to Nether-Stalker Khay'ji [Nether-Stalker Khay'ji - NPC - TBC Classic](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
     - [ ] Turn in Consortium Crystal Collection [Consortium Crystal Collection - Quest - TBC Classic](https://tbc.wowhead.com/quest=10265/consortium-crystal-collection)
     - [ ] Pick up A Heap of Ethereals [A Heap of Ethereals - Quest - TBC Classic](https://tbc.wowhead.com/quest=10262/a-heap-of-ethereals)
 - [ ] South from there
-    - [ ] Kill ethereals for Zaxxis Insignia [Fetching Title#9mm9](https://tbc.wowhead.com/item=29209/zaxxis-insignia)
+    - [ ] Kill ethereals for Zaxxis Insignia [Zaxxis Insignia - Item - TBC Classic](https://tbc.wowhead.com/item=29209/zaxxis-insignia)
 - [ ] Return to Nether-Stalker Khay'ji [Nether-Stalker Khay'ji - NPC - TBC Classic](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
-    - [ ] Turn in A Heap of Ethereals [Fetching Title#g6u1](https://tbc.wowhead.com/quest=10262/a-heap-of-ethereals)
-    - [ ] Pick up Warp-Raider Nesaad [Fetching Title#5qpj](https://tbc.wowhead.com/quest=10205/warp-raider-nesaad)
+    - [ ] Turn in A Heap of Ethereals [A Heap of Ethereals - Quest - TBC Classic](https://tbc.wowhead.com/quest=10262/a-heap-of-ethereals)
+    - [ ] Pick up Warp-Raider Nesaad [Site Unreachable](https://tbc.wowhead.com/quest=10205/warp-raider-nesaad)
 - [ ] South from there
-    - [ ] Kill Warp-Raider Nesaad [Fetching Title#snge](https://tbc.wowhead.com/npc=19641/warp-raider-nesaad)
+    - [ ] Kill Warp-Raider Nesaad [Warp-Raider Nesaad - NPC - TBC Classic](https://tbc.wowhead.com/npc=19641/warp-raider-nesaad)
 - [ ] Return to Nether-Stalker Khay'ji [Nether-Stalker Khay'ji - NPC - TBC Classic](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
     - [ ] Turn in Warp-Raider Nesaad [Warp-Raider Nesaad - Quest - TBC Classic](https://tbc.wowhead.com/quest=10205/warp-raider-nesaad)
     - [ ] Pick up Request for Assistance [Request for Assistance - Quest - TBC Classic](https://tbc.wowhead.com/quest=10266/request-for-assistance)
-- [ ] Go to Gahruj [Fetching Title#tye4](https://tbc.wowhead.com/npc=20066/gahruj) at Eco-Dome Midrealm
-    - [ ] Turn in Request for Assistance [Fetching Title#00hh](https://tbc.wowhead.com/quest=10266/request-for-assistance)
+- [ ] Go to Gahruj [Gahruj - NPC - TBC Classic](https://tbc.wowhead.com/npc=20066/gahruj) at Eco-Dome Midrealm
+    - [ ] Turn in Request for Assistance [Request for Assistance - Quest - TBC Classic](https://tbc.wowhead.com/quest=10266/request-for-assistance)
     - [ ] Pick up Rightful Repossession [Rightful Repossession - Quest - TBC Classic](https://tbc.wowhead.com/quest=10267/rightful-repossession)
 - [ ] At Eco-Dome Midrealm
-    - [ ] Loot the Box of Surveying Equipment [Fetching Title#6ckp](https://tbc.wowhead.com/item=28913/box-of-surveying-equipment)
+    - [ ] Loot the Box of Surveying Equipment [Box of Surveying Equipment - Item - TBC Classic](https://tbc.wowhead.com/item=28913/box-of-surveying-equipment)
 - [ ] Return to Gahruj [Gahruj - NPC - TBC Classic](https://tbc.wowhead.com/npc=20066/gahruj) at Eco-Dome Midrealm
     - [ ] Turn in Rightful Repossession [Rightful Repossession - Quest - TBC Classic](https://tbc.wowhead.com/quest=10267/rightful-repossession)
     - [ ] Pick up An Audience with the Prince [An Audience with the Prince - Quest - TBC Classic](https://tbc.wowhead.com/quest=10268/an-audience-with-the-prince)
@@ -65,75 +65,75 @@ Completing this in order will get you attuned for:
     - [ ] Turn in An Audience with the Prince [An Audience with the Prince - Quest - TBC Classic](https://tbc.wowhead.com/quest=10268/an-audience-with-the-prince)
     - [ ] Pick up Triangulation Point One [Triangulation Point One - Quest - TBC Classic](https://tbc.wowhead.com/quest=10269/triangulation-point-one)
 - [ ] Go to Manaforge Ultris
-    - [ ] Use Triangulation Device [Fetching Title#zijr](https://tbc.wowhead.com/item=28962/triangulation-device) until complete
+    - [ ] Use Triangulation Device [Triangulation Device - Item - TBC Classic](https://tbc.wowhead.com/item=28962/triangulation-device) until complete
 - [ ] Go to Dealer Hazzin [Dealer Hazzin - NPC - TBC Classic](https://tbc.wowhead.com/npc=20092/dealer-hazzin) nearby
     - [ ] Turn in Triangulation Point One [Triangulation Point One - Quest - TBC Classic](https://tbc.wowhead.com/quest=10269/triangulation-point-one)
-    - [ ] Pick up Triangulation Point Two [Fetching Title#x8gw](https://tbc.wowhead.com/quest=10275/triangulation-point-two)
+    - [ ] Pick up Triangulation Point Two [Triangulation Point Two - Quest - TBC Classic](https://tbc.wowhead.com/quest=10275/triangulation-point-two)
 - [ ] Go to Manaforge Ara
     - [ ] Use Triangulation Device [Triangulation Device - Item - TBC Classic](https://tbc.wowhead.com/item=29018/triangulation-device) until complete
 - [ ] Go to Wind Trader Tuluman [Wind Trader Tuluman - NPC - TBC Classic](https://tbc.wowhead.com/npc=20112/wind-trader-tuluman) nearby
     - [ ] Turn in Triangulation Point Two [Triangulation Point Two - Quest - TBC Classic](https://tbc.wowhead.com/quest=10275/triangulation-point-two)
-    - [ ] Pick up Full Triangle [Fetching Title#exg0](https://tbc.wowhead.com/quest=10276/full-triangle)
+    - [ ] Pick up Full Triangle [Full Triangle - Quest - TBC Classic](https://tbc.wowhead.com/quest=10276/full-triangle)
 - [ ] Go northeast to Ruins of Farahlon
     - [ ] Kill Culuthas [Culuthas - NPC - TBC Classic](https://tbc.wowhead.com/npc=20138/culuthas)
-    - [ ] Loot Ata'mal Crystal [Fetching Title#43uf](https://tbc.wowhead.com/item=29026/atamal-crystal)
-- [ ] Return to Image of Nexus-Prince Haramad [Fetching Title#xn9m](https://tbc.wowhead.com/npc=20084/image-of-nexus-prince-haramad) at Stormspire
-    - [ ] Turn in Full Triangle [Fetching Title#x4lq](https://tbc.wowhead.com/quest=10276/full-triangle)
-    - [ ] Pick up Special Delivery to Shattrath City [Fetching Title#lnrk](https://tbc.wowhead.com/quest=10280/special-delivery-to-shattrath-city)
+    - [ ] Loot Ata'mal Crystal [Ata'mal Crystal - Item - TBC Classic](https://tbc.wowhead.com/item=29026/atamal-crystal)
+- [ ] Return to Image of Nexus-Prince Haramad [Image of Nexus-Prince Haramad - NPC - TBC Classic](https://tbc.wowhead.com/npc=20084/image-of-nexus-prince-haramad) at Stormspire
+    - [ ] Turn in Full Triangle [Full Triangle - Quest - TBC Classic](https://tbc.wowhead.com/quest=10276/full-triangle)
+    - [ ] Pick up Special Delivery to Shattrath City [Special Delivery to Shattrath City - Quest - TBC Classic](https://tbc.wowhead.com/quest=10280/special-delivery-to-shattrath-city)
 - [ ] Go to A'dal [A'dal - NPC - TBC Classic](https://tbc.wowhead.com/npc=18481/adal) in Shattrath
     - [ ] Turn in Special Delivery to Shattrath City [Special Delivery to Shattrath City - Quest - TBC Classic](https://tbc.wowhead.com/quest=10280/special-delivery-to-shattrath-city)
-    - [ ] Pick up How to Break Into the Arcatraz [Fetching Title#ylu4](https://tbc.wowhead.com/quest=10704/how-to-break-into-the-arcatraz)
+    - [ ] Pick up How to Break Into the Arcatraz [How to Break Into the Arcatraz - Quest - TBC Classic](https://tbc.wowhead.com/quest=10704/how-to-break-into-the-arcatraz)
 - [ ] Run Mechanar
     - [ ] Kill the last boss Pathaleon
-    - [ ] Loot the Bottom Shard of the Arcatraz Key https://tbc.wowhead.com/item=31086/bottom-shard-of-the-arcatraz-key
+    - [ ] Loot the Bottom Shard of the Arcatraz Key [Bottom Shard of the Arcatraz Key - Item - TBC Classic](https://tbc.wowhead.com/item=31086/bottom-shard-of-the-arcatraz-key)
 - [ ] Run Botanica
     - [ ] Kill the last boss Warp Splinter
-    - [ ] Loot the Top Shard of the Arcatraz Key https://tbc.wowhead.com/item=31085/top-shard-of-the-arcatraz-key
-- [ ] Return to A'dal https://tbc.wowhead.com/npc=18481/adal in Shattrath
-    - [ ] Turn in How to Break Into the Arcatraz https://tbc.wowhead.com/quest=10704/how-to-break-into-the-arcatraz
+    - [ ] Loot the Top Shard of the Arcatraz Key [Top Shard of the Arcatraz Key - Item - TBC Classic](https://tbc.wowhead.com/item=31085/top-shard-of-the-arcatraz-key)
+- [ ] Return to A'dal [A'dal - NPC - TBC Classic](https://tbc.wowhead.com/npc=18481/adal) in Shattrath
+    - [ ] Turn in How to Break Into the Arcatraz [How to Break Into the Arcatraz - Quest - TBC Classic](https://tbc.wowhead.com/quest=10704/how-to-break-into-the-arcatraz)
 - [ ] Run Arcatraz Flying and key required
     - [ ] In the voidwalker room, loot the container nearby.
     - [ ] Kill the guardian.
-    - [ ] Loot the Third Key Fragment https://tbc.wowhead.com/item=24488/third-key-fragment
-- [ ] Return to Khadgar https://tbc.wowhead.com/npc=18166/khadgar in Shattrath
-    - [ ] Turn in The Second and Third Fragments https://tbc.wowhead.com/quest=9832/the-second-and-third-fragments
-    - [ ] Pick up The Master's Touch https://tbc.wowhead.com/quest=9836/the-masters-touch
-- [ ] Go to Steward of Time https://tbc.wowhead.com/npc=20142/steward-of-time in the Cavern's of Time
-    - [ ] Pick up To The Master's Lair https://tbc.wowhead.com/quest=10279/to-the-masters-lair
-- [ ] Go to Andormu https://tbc.wowhead.com/npc=20130/andormu nearby
-    - [ ] Turn in To The Master's Lair https://tbc.wowhead.com/quest=10279/to-the-masters-lair
-    - [ ] Pick up The Cavern's of Time https://tbc.wowhead.com/quest=10277/the-caverns-of-time
+    - [ ] Loot the Third Key Fragment [Third Key Fragment - Item - TBC Classic](https://tbc.wowhead.com/item=24488/third-key-fragment)
+- [ ] Return to Khadgar [Khadgar - NPC - TBC Classic](https://tbc.wowhead.com/npc=18166/khadgar) in Shattrath
+    - [ ] Turn in The Second and Third Fragments [The Second and Third Fragments - Quest - TBC Classic](https://tbc.wowhead.com/quest=9832/the-second-and-third-fragments)
+    - [ ] Pick up The Master's Touch [The Master's Touch - Quest - TBC Classic](https://tbc.wowhead.com/quest=9836/the-masters-touch)
+- [ ] Go to Steward of Time [Steward of Time - NPC - TBC Classic](https://tbc.wowhead.com/npc=20142/steward-of-time) in the Cavern's of Time
+    - [ ] Pick up To The Master's Lair [To The Master's Lair - Quest - TBC Classic](https://tbc.wowhead.com/quest=10279/to-the-masters-lair)
+- [ ] Go to Andormu [Andormu - NPC - TBC Classic](https://tbc.wowhead.com/npc=20130/andormu) nearby
+    - [ ] Turn in To The Master's Lair [To The Master's Lair - Quest - TBC Classic](https://tbc.wowhead.com/quest=10279/to-the-masters-lair)
+    - [ ] Pick up The Cavern's of Time [The Caverns of Time - Quest - TBC Classic](https://tbc.wowhead.com/quest=10277/the-caverns-of-time)
     - [ ] Follow the NPC until it completes
-    - [ ] Pick up Old Hillsbrad https://tbc.wowhead.com/quest=10282/old-hillsbrad
+    - [ ] Pick up Old Hillsbrad [Old Hillsbrad - Quest - TBC Classic](https://tbc.wowhead.com/quest=10282/old-hillsbrad)
 - [ ] Run Old Hillsbrad
-    - [ ] Go to Erozion https://tbc.wowhead.com/npc=18723/erozion nearby
-    - [ ] Turn in Old Hillsbrad https://tbc.wowhead.com/quest=10282/old-hillsbrad
-    - [ ] Pick up Taretha's Diversion https://tbc.wowhead.com/quest=10283/tarethas-diversion
+    - [ ] Go to Erozion [Erozion - NPC - TBC Classic](https://tbc.wowhead.com/npc=18723/erozion) nearby
+    - [ ] Turn in Old Hillsbrad [Old Hillsbrad - Quest - TBC Classic](https://tbc.wowhead.com/quest=10282/old-hillsbrad)
+    - [ ] Pick up Taretha's Diversion [Taretha's Diversion - Quest - TBC Classic](https://tbc.wowhead.com/quest=10283/tarethas-diversion)
     - [ ] Bomb the 5 buildings.
-    - [ ] At Thrall https://tbc.wowhead.com/npc=17876/thrall
-        - [ ] Turn in Taretha's Diversion https://tbc.wowhead.com/quest=10283/tarethas-diversion
-        - [ ] Pick up Escape from Durnholde https://tbc.wowhead.com/quest=10284/escape-from-durnholde
+    - [ ] At Thrall [Thrall - NPC - TBC Classic](https://tbc.wowhead.com/npc=17876/thrall)
+        - [ ] Turn in Taretha's Diversion [Taretha's Diversion - Quest - TBC Classic](https://tbc.wowhead.com/quest=10283/tarethas-diversion)
+        - [ ] Pick up Escape from Durnholde [Escape from Durnholde - Quest - TBC Classic](https://tbc.wowhead.com/quest=10284/escape-from-durnholde)
     - [ ] Complete the dungeon
-    - [ ] At the dungeon entrance at Erozion https://tbc.wowhead.com/npc=18723/erozion
-        - [ ] Turn in Escape from Durnholde https://tbc.wowhead.com/quest=10284/escape-from-durnholde
-        - [ ] Pick up Return to Andormu https://tbc.wowhead.com/quest=10285/return-to-andormu
-- [ ] Return to Andormu https://tbc.wowhead.com/npc=20130/andormu
-    - [ ] Turn in Return to Andormu https://tbc.wowhead.com/quest=10285/return-to-andormu
-    - [ ] Pick up The Black Morass https://tbc.wowhead.com/quest=10296/the-black-morass
+    - [ ] At the dungeon entrance at Erozion [Erozion - NPC - TBC Classic](https://tbc.wowhead.com/npc=18723/erozion)
+        - [ ] Turn in Escape from Durnholde [Escape from Durnholde - Quest - TBC Classic](https://tbc.wowhead.com/quest=10284/escape-from-durnholde)
+        - [ ] Pick up Return to Andormu [Return to Andormu - Quest - TBC Classic](https://tbc.wowhead.com/quest=10285/return-to-andormu)
+- [ ] Return to Andormu [Andormu - NPC - TBC Classic](https://tbc.wowhead.com/npc=20130/andormu)
+    - [ ] Turn in Return to Andormu [Return to Andormu - Quest - TBC Classic](https://tbc.wowhead.com/quest=10285/return-to-andormu)
+    - [ ] Pick up The Black Morass [The Black Morass - Quest - TBC Classic](https://tbc.wowhead.com/quest=10296/the-black-morass)
 - [ ] Run Black Morass
-    - [ ] At Sa'at https://tbc.wowhead.com/npc=20201/saat
-        - [ ] Turn in The Black Morass https://tbc.wowhead.com/quest=10296/the-black-morass
-        - [ ] Pick up The Opening of the Dark Portal https://tbc.wowhead.com/quest=10297/the-opening-of-the-dark-portal
+    - [ ] At Sa'at [Sa'at - NPC - TBC Classic](https://tbc.wowhead.com/npc=20201/saat)
+        - [ ] Turn in The Black Morass [The Black Morass - Quest - TBC Classic](https://tbc.wowhead.com/quest=10296/the-black-morass)
+        - [ ] Pick up The Opening of the Dark Portal [The Opening of the Dark Portal - Quest - TBC Classic](https://tbc.wowhead.com/quest=10297/the-opening-of-the-dark-portal)
     - [ ] Complete the dungeon
-    - [ ] At Medivh https://tbc.wowhead.com/npc=15608/medivh
-        - [ ] Turn in The Master's Touch https://tbc.wowhead.com/quest=9836/the-masters-touch
-        - [ ] Pick up Return to Khadgar https://tbc.wowhead.com/quest=9837/return-to-khadgar
+    - [ ] At Medivh [Medivh - NPC - TBC Classic](https://tbc.wowhead.com/npc=15608/medivh)
+        - [ ] Turn in The Master's Touch [The Master's Touch - Quest - TBC Classic](https://tbc.wowhead.com/quest=9836/the-masters-touch)
+        - [ ] Pick up Return to Khadgar [Return to Khadgar - Quest - TBC Classic](https://tbc.wowhead.com/quest=9837/return-to-khadgar)
     - [ ] At Sa'at 
-        - [ ] Turn in The Opening of the Dark Portal https://tbc.wowhead.com/quest=10297/the-opening-of-the-dark-portal
-        - [ ] Pick up Hero of the Brood https://tbc.wowhead.com/quest=10298/hero-of-the-brood
+        - [ ] Turn in The Opening of the Dark Portal [The Opening of the Dark Portal - Quest - TBC Classic](https://tbc.wowhead.com/quest=10297/the-opening-of-the-dark-portal)
+        - [ ] Pick up Hero of the Brood [Hero of the Brood - Quest - TBC Classic](https://tbc.wowhead.com/quest=10298/hero-of-the-brood)
     - [ ] Outside the dungeon 
-        - [ ] Turn in Hero of the Brood https://tbc.wowhead.com/quest=10298/hero-of-the-brood
-- [ ] Return to Khadgar https://tbc.wowhead.com/npc=18166/khadgar in Shattrath
-    - [ ] Turn in Return to Khadgar https://tbc.wowhead.com/quest=9837/return-to-khadgar
+        - [ ] Turn in Hero of the Brood [Hero of the Brood - Quest - TBC Classic](https://tbc.wowhead.com/quest=10298/hero-of-the-brood)
+- [ ] Return to Khadgar [Khadgar - NPC - TBC Classic](https://tbc.wowhead.com/npc=18166/khadgar) in Shattrath
+    - [ ] Turn in Return to Khadgar [Return to Khadgar - Quest - TBC Classic](https://tbc.wowhead.com/quest=9837/return-to-khadgar)
     - [ ] Pick up Karazhan quests
 
