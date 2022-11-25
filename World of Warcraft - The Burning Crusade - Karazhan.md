@@ -223,3 +223,82 @@ Easier phase.
 Spread out because she chain lightnings.  
 Periodically spawns a cyclone - run away from it.
 
+# Curator Trash
+
+If affected by Arcane Charge run away from other people.
+
+# Curator
+
+## Flare Phase
+
+Boss will be tanked center of the room.  
+DPS and heals spread around max range.  
+Stay away from Astral Flares.  
+Stay away from eachother to avoid chain damage.  
+Flares are not CC'able.  
+2nd highest threat (off-tank) will get Hateful Bolt every 12 seconds, high damage.  
+**DPS must focus on Flares ONLY. Do not focus on the boss during this phase.**  
+Do not use DPS cooldowns during this phase. Save DPS cooldowns for DPS phase.  
+
+## DPS Phase
+
+Starts when the boss runs out of mana and starts evocating.  
+Kill remaining flares first before switching to the boss.  
+20 seconds. Boss does no damage and takes 200% damage.  
+Burn the boss hard. DPS cooldowns.  
+
+## 15% Phase
+
+No flares  
+No evocation  
+Hits harder, casts Hateful Bolt more frequently.  
+Tank/spank.
+
+# Shade of Aran Trash
+
+Kill Mana Warps last.  
+  
+Before Mana Warps die, run away from them (explode). Can CC (shackle, etc) them to give melee time to run out.
+
+# Shade of Aran
+
+Tanks: You can't tank him, but you will be able to grab the elementals when they spawn.  
+  
+Interrupts on his Arcane Missiles are critical. An interrupt rotation is needed. Do not interrupt other spells prior to his mass polymorph. After his mass polymorph interrupting other spells is fine, but prioritize Arcane Missiles. You also cannot interrupt blizzard, arcane explosion, or flame wreath.  
+  
+Run away from blizzard as it spirals around the room. Easier towards the center of the room.  
+  
+Run away from him after he pulls you to him (Arcane Explosion incoming, will 1 shot you).  
+  
+DO NOT MOVE WHEN HE CASTS FLAME WREATH OR ITS A WIPE. It 1 shots the whole raid if you move during its 20 second duration.  
+  
+At 40% health he summons elementals. Focus down the elementals when they are out before going back to the boss.  
+  
+At 20% mana he mass polymorphs, drinks, and then goes back to work. Do NOT interrupt him while he is drinking if people that are not poly'd are low until healers top them off because he immediately does a mass pyroblast. DO interrupt him if the raid is all topped off. This can only happen once during the fight.  
+  
+Paladins/Priests: Dispel Chains of Ice otherwise those in it will die from the inability to move out of damage.  
+  
+Casters/Healers: Stay at max range to avoid 10 yard silence.  
+  
+12 minute enrage timer.
+
+# Terestian Illhoof
+
+1 tank on Illhoof. 1 tank on Kil'rek.  
+Throughout the fight, keep Illhoof and Kil'rek tanked near eachother so they can be cleaved/aoe'd.  
+A person will get chained periodically. While chained, the boss heals.  
+DPS chains above all else if they are up.  
+Don't focus DPS on Kil'rek, let him die to cleave/aoe. Focus down the chains, or Illhoof if there are no chains up.  
+Warlock seed of corruption near the portals to clear the imps out, which will be continuous.  
+Spam heal the chained targets.  
+When Kil'rek dies, Illhoof takes more incoming damage.  
+Kil'rek respawns after 45 seconds.  
+10 minute enrage timer.  
+  
+Mages: Ice block out of chains.  
+Paladins: DI chains.
+
+# Netherspite Trash
+
+Nothing of note
+
