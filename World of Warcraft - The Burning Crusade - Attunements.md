@@ -27,62 +27,62 @@ Completing this in order will get you attuned for:
 - [ ] Run Shadow Labs
     - [ ] After killing the last boss Murmur loot container nearby.
     - [ ] Kill Guardian.
-    - [ ] Loot First Key Fragment [Fetching Title#wihc](https://tbc.wowhead.com/item=24514/first-key-fragment.)
+    - [ ] Loot First Key Fragment [First Key Fragment - Item - TBC Classic](https://tbc.wowhead.com/item=24514/first-key-fragment.)
 - [ ] Go to Khadgar [Khadgar - NPC - TBC Classic](https://tbc.wowhead.com/npc=18166/khadgar) in Shattrath
     - [ ] Turn in Entry Into Karazhan [Entry Into Karazhan - Quest - TBC Classic](https://tbc.wowhead.com/quest=9831/entry-into-karazhan)
     - [ ] Pick up The Second and Third Fragments [The Second and Third Fragments - Quest - TBC Classic](https://tbc.wowhead.com/quest=9832/the-second-and-third-fragments)
 - [ ] Run Steamvaults
     - [ ] After killing first boss, loot container nearby.
     - [ ] Kill Guardian.
-    - [ ] Loot Second Key Fragment [Fetching Title#2w4l](https://tbc.wowhead.com/item=24487/second-key-fragment)
+    - [ ] Loot Second Key Fragment [Second Key Fragment - Item - TBC Classic](https://tbc.wowhead.com/item=24487/second-key-fragment)
 - [ ] At Nether-Stalker Khay'ji [Fetching Title#cm08](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
     - [ ] Pick up Consortium Crystal Collection [Consortium Crystal Collection - Quest - TBC Classic](https://tbc.wowhead.com/quest=10265/consortium-crystal-collection)
 - [ ] Southeast from there
-    - [ ] Kill Pentatharon [Fetching Title#1rou](https://tbc.wowhead.com/npc=20215/pentatharon)
+    - [ ] Kill Pentatharon [Pentatharon - NPC - TBC Classic](https://tbc.wowhead.com/npc=20215/pentatharon)
     - [ ] Loot Arklon Crystal Artifact [Fetching Title#ditv](https://tbc.wowhead.com/item=28829/arklon-crystal-artifact)
 - [ ] Return to Nether-Stalker Khay'ji [Fetching Title#t673](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
-    - [ ] Turn in Consortium Crystal Collection [Fetching Title#j119](https://tbc.wowhead.com/quest=10265/consortium-crystal-collection)
-    - [ ] Pick up A Heap of Ethereals [Fetching Title#pq3e](https://tbc.wowhead.com/quest=10262/a-heap-of-ethereals)
+    - [ ] Turn in Consortium Crystal Collection [Consortium Crystal Collection - Quest - TBC Classic](https://tbc.wowhead.com/quest=10265/consortium-crystal-collection)
+    - [ ] Pick up A Heap of Ethereals [A Heap of Ethereals - Quest - TBC Classic](https://tbc.wowhead.com/quest=10262/a-heap-of-ethereals)
 - [ ] South from there
     - [ ] Kill ethereals for Zaxxis Insignia [Fetching Title#9mm9](https://tbc.wowhead.com/item=29209/zaxxis-insignia)
-- [ ] Return to Nether-Stalker Khay'ji [Fetching Title#hwnx](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
+- [ ] Return to Nether-Stalker Khay'ji [Nether-Stalker Khay'ji - NPC - TBC Classic](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
     - [ ] Turn in A Heap of Ethereals [Fetching Title#g6u1](https://tbc.wowhead.com/quest=10262/a-heap-of-ethereals)
     - [ ] Pick up Warp-Raider Nesaad [Fetching Title#5qpj](https://tbc.wowhead.com/quest=10205/warp-raider-nesaad)
 - [ ] South from there
     - [ ] Kill Warp-Raider Nesaad [Fetching Title#snge](https://tbc.wowhead.com/npc=19641/warp-raider-nesaad)
-- [ ] Return to Nether-Stalker Khay'ji [Fetching Title#sfcz](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
-    - [ ] Turn in Warp-Raider Nesaad [Fetching Title#vpcr](https://tbc.wowhead.com/quest=10205/warp-raider-nesaad)
-    - [ ] Pick up Request for Assistance [Fetching Title#sux4](https://tbc.wowhead.com/quest=10266/request-for-assistance)
-- [ ] Go to Gahruj https://tbc.wowhead.com/npc=20066/gahruj at Eco-Dome Midrealm
-    - [ ] Turn in Request for Assistance https://tbc.wowhead.com/quest=10266/request-for-assistance
-    - [ ] Pick up Rightful Repossession https://tbc.wowhead.com/quest=10267/rightful-repossession
+- [ ] Return to Nether-Stalker Khay'ji [Nether-Stalker Khay'ji - NPC - TBC Classic](https://tbc.wowhead.com/npc=19880/nether-stalker-khayji) in Area 52 in Netherstorm
+    - [ ] Turn in Warp-Raider Nesaad [Warp-Raider Nesaad - Quest - TBC Classic](https://tbc.wowhead.com/quest=10205/warp-raider-nesaad)
+    - [ ] Pick up Request for Assistance [Request for Assistance - Quest - TBC Classic](https://tbc.wowhead.com/quest=10266/request-for-assistance)
+- [ ] Go to Gahruj [Fetching Title#tye4](https://tbc.wowhead.com/npc=20066/gahruj) at Eco-Dome Midrealm
+    - [ ] Turn in Request for Assistance [Fetching Title#00hh](https://tbc.wowhead.com/quest=10266/request-for-assistance)
+    - [ ] Pick up Rightful Repossession [Rightful Repossession - Quest - TBC Classic](https://tbc.wowhead.com/quest=10267/rightful-repossession)
 - [ ] At Eco-Dome Midrealm
-    - [ ] Loot the Box of Surveying Equipment https://tbc.wowhead.com/item=28913/box-of-surveying-equipment
-- [ ] Return to Gahruj https://tbc.wowhead.com/npc=20066/gahruj at Eco-Dome Midrealm
-    - [ ] Turn in Rightful Repossession https://tbc.wowhead.com/quest=10267/rightful-repossession
-    - [ ] Pick up An Audience with the Prince https://tbc.wowhead.com/quest=10268/an-audience-with-the-prince
-- [ ] Go to Image of Nexus-Prince Haramad https://tbc.wowhead.com/npc=20084/image-of-nexus-prince-haramad at Stormspire
-    - [ ] Turn in An Audience with the Prince https://tbc.wowhead.com/quest=10268/an-audience-with-the-prince
-    - [ ] Pick up Triangulation Point One https://tbc.wowhead.com/quest=10269/triangulation-point-one
+    - [ ] Loot the Box of Surveying Equipment [Fetching Title#6ckp](https://tbc.wowhead.com/item=28913/box-of-surveying-equipment)
+- [ ] Return to Gahruj [Gahruj - NPC - TBC Classic](https://tbc.wowhead.com/npc=20066/gahruj) at Eco-Dome Midrealm
+    - [ ] Turn in Rightful Repossession [Rightful Repossession - Quest - TBC Classic](https://tbc.wowhead.com/quest=10267/rightful-repossession)
+    - [ ] Pick up An Audience with the Prince [An Audience with the Prince - Quest - TBC Classic](https://tbc.wowhead.com/quest=10268/an-audience-with-the-prince)
+- [ ] Go to Image of Nexus-Prince Haramad [Image of Nexus-Prince Haramad - NPC - TBC Classic](https://tbc.wowhead.com/npc=20084/image-of-nexus-prince-haramad) at Stormspire
+    - [ ] Turn in An Audience with the Prince [An Audience with the Prince - Quest - TBC Classic](https://tbc.wowhead.com/quest=10268/an-audience-with-the-prince)
+    - [ ] Pick up Triangulation Point One [Triangulation Point One - Quest - TBC Classic](https://tbc.wowhead.com/quest=10269/triangulation-point-one)
 - [ ] Go to Manaforge Ultris
-    - [ ] Use Triangulation Device https://tbc.wowhead.com/item=28962/triangulation-device until complete
-- [ ] Go to Dealer Hazzin https://tbc.wowhead.com/npc=20092/dealer-hazzin nearby
-    - [ ] Turn in Triangulation Point One https://tbc.wowhead.com/quest=10269/triangulation-point-one
-    - [ ] Pick up Triangulation Point Two https://tbc.wowhead.com/quest=10275/triangulation-point-two
+    - [ ] Use Triangulation Device [Fetching Title#zijr](https://tbc.wowhead.com/item=28962/triangulation-device) until complete
+- [ ] Go to Dealer Hazzin [Dealer Hazzin - NPC - TBC Classic](https://tbc.wowhead.com/npc=20092/dealer-hazzin) nearby
+    - [ ] Turn in Triangulation Point One [Triangulation Point One - Quest - TBC Classic](https://tbc.wowhead.com/quest=10269/triangulation-point-one)
+    - [ ] Pick up Triangulation Point Two [Fetching Title#x8gw](https://tbc.wowhead.com/quest=10275/triangulation-point-two)
 - [ ] Go to Manaforge Ara
-    - [ ] Use Triangulation Device https://tbc.wowhead.com/item=29018/triangulation-device until complete
-- [ ] Go to Wind Trader Tuluman https://tbc.wowhead.com/npc=20112/wind-trader-tuluman nearby
-    - [ ] Turn in Triangulation Point Two https://tbc.wowhead.com/quest=10275/triangulation-point-two
-    - [ ] Pick up Full Triangle https://tbc.wowhead.com/quest=10276/full-triangle
+    - [ ] Use Triangulation Device [Triangulation Device - Item - TBC Classic](https://tbc.wowhead.com/item=29018/triangulation-device) until complete
+- [ ] Go to Wind Trader Tuluman [Wind Trader Tuluman - NPC - TBC Classic](https://tbc.wowhead.com/npc=20112/wind-trader-tuluman) nearby
+    - [ ] Turn in Triangulation Point Two [Triangulation Point Two - Quest - TBC Classic](https://tbc.wowhead.com/quest=10275/triangulation-point-two)
+    - [ ] Pick up Full Triangle [Fetching Title#exg0](https://tbc.wowhead.com/quest=10276/full-triangle)
 - [ ] Go northeast to Ruins of Farahlon
-    - [ ] Kill Culuthas https://tbc.wowhead.com/npc=20138/culuthas
-    - [ ] Loot Ata'mal Crystal https://tbc.wowhead.com/item=29026/atamal-crystal
-- [ ] Return to Image of Nexus-Prince Haramad https://tbc.wowhead.com/npc=20084/image-of-nexus-prince-haramad at Stormspire
-    - [ ] Turn in Full Triangle https://tbc.wowhead.com/quest=10276/full-triangle
-    - [ ] Pick up Special Delivery to Shattrath City https://tbc.wowhead.com/quest=10280/special-delivery-to-shattrath-city
-- [ ] Go to A'dal https://tbc.wowhead.com/npc=18481/adal in Shattrath
-    - [ ] Turn in Special Delivery to Shattrath City https://tbc.wowhead.com/quest=10280/special-delivery-to-shattrath-city
-    - [ ] Pick up How to Break Into the Arcatraz https://tbc.wowhead.com/quest=10704/how-to-break-into-the-arcatraz
+    - [ ] Kill Culuthas [Culuthas - NPC - TBC Classic](https://tbc.wowhead.com/npc=20138/culuthas)
+    - [ ] Loot Ata'mal Crystal [Fetching Title#43uf](https://tbc.wowhead.com/item=29026/atamal-crystal)
+- [ ] Return to Image of Nexus-Prince Haramad [Fetching Title#xn9m](https://tbc.wowhead.com/npc=20084/image-of-nexus-prince-haramad) at Stormspire
+    - [ ] Turn in Full Triangle [Fetching Title#x4lq](https://tbc.wowhead.com/quest=10276/full-triangle)
+    - [ ] Pick up Special Delivery to Shattrath City [Fetching Title#lnrk](https://tbc.wowhead.com/quest=10280/special-delivery-to-shattrath-city)
+- [ ] Go to A'dal [A'dal - NPC - TBC Classic](https://tbc.wowhead.com/npc=18481/adal) in Shattrath
+    - [ ] Turn in Special Delivery to Shattrath City [Special Delivery to Shattrath City - Quest - TBC Classic](https://tbc.wowhead.com/quest=10280/special-delivery-to-shattrath-city)
+    - [ ] Pick up How to Break Into the Arcatraz [Fetching Title#ylu4](https://tbc.wowhead.com/quest=10704/how-to-break-into-the-arcatraz)
 - [ ] Run Mechanar
     - [ ] Kill the last boss Pathaleon
     - [ ] Loot the Bottom Shard of the Arcatraz Key https://tbc.wowhead.com/item=31086/bottom-shard-of-the-arcatraz-key
