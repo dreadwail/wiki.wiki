@@ -20,36 +20,22 @@
 - druid
     - tree of life druid
         - in with tanks for increased healing received
-- feral
-
-- leader of the pack in with phys dps for crit
-
-- moonkin
-
-- in with caster dps for spell crit
-
+    - feral
+        - leader of the pack in with phys dps for crit
+    - moonkin
+        - in with caster dps for spell crit
 - priest
-
-- shadow
-
-- in with holy priests and resto shamans for mana battery
-
+    - shadow
+        - in with holy priests and resto shamans for mana battery
 - shaman
-
-- in with dps for heroism
-- elemental
-
-- in with caster dps for spell hit/crit
-
-- enhancement
-
-- in with melee/tanks for attack power
-
-- resto
-
-- in with healers for mana tide totem
-- in with tanks for earth shield
-
+    - in with dps for heroism
+    - elemental
+        - in with caster dps for spell hit/crit
+    - enhancement
+        - in with melee/tanks for attack power
+    - resto
+        - in with healers for mana tide totem
+        - in with tanks for earth shield
 - hunter
 
 - beast
