@@ -9,6 +9,7 @@ As of 5/2022:
 - UI library / design system: [Atlaskit by Atlassian](https://atlaskit.atlassian.com/)
 - Founders / Co-CEOs have enough stake in equity to avoid lots of issues that other companies have with investors.
 - Great WLB
+- Strong compensation
 
 ## Calm
 
@@ -196,3 +197,10 @@ As of 5/2022:
 - Compensation is very strong.
 - TypeScript/React/GraphQL/NodeJS
 
+## New Relic
+
+As of 5/2022:
+
+- Blind suggests:
+    - There were lots of layoffs recently
+    - Culture problems
