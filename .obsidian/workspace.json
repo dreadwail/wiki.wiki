@@ -26,7 +26,33 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Untitled.md",
+                "file": "Travel - Tips - France.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
+            "id": "29a82e6f5551cb35",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Travel - Tips - Scotland.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
+            "id": "d39e835407983280",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Travel - Tips - Scotland.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -164,7 +190,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -230,7 +256,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Untitled.md",
+                "file": "Travel - Tips - Scotland.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -247,7 +273,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Untitled.md",
+                "file": "Travel - Tips - Scotland.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -270,7 +296,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Untitled.md"
+                "file": "Travel - Tips - Scotland.md"
               }
             }
           },
@@ -297,17 +323,17 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "3f85bc7e65a70a12",
+  "active": "d39e835407983280",
   "lastOpenFiles": [
+    "Travel - Tips - France.md",
+    "Travel - Tips - United Kingdom.md",
+    "Travel - Tips - Scotland.md",
     "Datadog.md",
     "Database.md",
     "Data Structures.md",
     "Cypress.md",
     "CVS.md",
     "CURL.md",
-    "CSS.md",
-    "CSH.md",
-    "Continuous Integration.md",
-    "Continuous Delivery.md"
+    "CSS.md"
   ]
 }
