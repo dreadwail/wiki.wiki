@@ -6,8 +6,8 @@ This research was last updated 2022. This research is from a Frontend role persp
 
 As of 5/2022:
 
-- TypeScript/React/GraphQL
-- Backend is mostly Java, some NodeJS
+- [[TypeScript]] / [[React]] / [[GraphQL]]
+- Backend is mostly [[Java]], some [[NodeJS]]
 - UI library / design system: [Atlaskit by Atlassian](https://atlaskit.atlassian.com/)
 - Founders / Co-CEOs have enough stake in equity to avoid lots of issues that other companies have with investors.
 - Great WLB
@@ -19,7 +19,7 @@ As of 5/2022:
 
 As of 5/2/2022:
 
-Uses React/Redux/TypeScript
+Uses [[React]]l React/Redux/TypeScript
 
 ## Code.org
 
