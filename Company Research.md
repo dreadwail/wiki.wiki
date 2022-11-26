@@ -59,6 +59,18 @@ As of 5/2022:
 
 - Full stack roles only and very insistent about it.
 
+## DocuSign
+
+As of 5/2022:
+
+- Blind posts suggest compensation is good.
+- TypeScript/React
+
+## Doist (Todoist)
+
+- [How to Get a Job at Doist. I’ve always been a fan of Doist, a… | by Rodolphe Dutel | Remotive Collection | Medium](https://medium.com/remotive-collection/how-to-get-a-job-at-doist-1df4bc203bcf)
+- 
+
 
 
 
