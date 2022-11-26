@@ -217,6 +217,8 @@ As of 5/2022:
 
 ## Outreach
 
+As of 5/2022:
+
 - Some JavaScript, some TypeScript
 - React, GraphQL
 - Backend is Go
@@ -225,4 +227,10 @@ As of 5/2022:
 
 ## Patreon
 
-- Friend says multiple of their frie
+As of 5/2022:
+
+- Friend says multiple of their friends have said its a shit-show.
+- VP of Engineering role has turned over many times
+- Lots of layoffs
+- Leadership too persuadable so there is a lot of churn
+
