@@ -211,4 +211,11 @@ As of 5/2022:
 
 ## OpenDoor
 
-- F
+As of 5/2022:
+
+- Friend-of-friend worked there and said it was a shit-show / grim.  Didn't specify details on why.
+
+## Outreach
+
+- Some JavaScript, some TypeScript
+- React, GR
