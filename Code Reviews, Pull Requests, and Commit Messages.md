@@ -1,17 +1,17 @@
 #code-review #code-reviews #review #reviews #pull-request #pr #pull-requests #commit-message #commit-messages
 
-- [https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests](https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests)
-- [https://medium.com/@hugooodias/the-anatomy-of-a-perfect-pull-request-567382bb6067](https://medium.com/@hugooodias/the-anatomy-of-a-perfect-pull-request-567382bb6067)
-- [https://hackernoon.com/the-art-of-pull-requests-6f0f099850f9](https://hackernoon.com/the-art-of-pull-requests-6f0f099850f9)
-- [https://revelry.co/pull-requests-code-review/](https://revelry.co/pull-requests-code-review/)
-- [https://mtlynch.io/code-review-love/](https://mtlynch.io/code-review-love/)
-- [https://engineering.gusto.com/how-to-create-a-great-pull-request/?x](https://engineering.gusto.com/how-to-create-a-great-pull-request/?x)
+- [The (written) unwritten guide to pull requests - Work Life by Atlassian](https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests)
+- [The anatomy of a perfect pull request | by Hugo Dias | Medium](https://medium.com/@hugooodias/the-anatomy-of-a-perfect-pull-request-567382bb6067)
+- [The Art of Pull Requests | HackerNoon](https://hackernoon.com/the-art-of-pull-requests-6f0f099850f9)
+- [Common Code Review Pitfalls For Managers And How To Deal With Them | Revelry](https://revelry.co/pull-requests-code-review/)
+- [How to Make Your Code Reviewer Fall in Love with You · mtlynch.io](https://mtlynch.io/code-review-love/)
+- [How to Make Your Pull Requests Reviewer-friendly](https://engineering.gusto.com/how-to-create-a-great-pull-request/?x)
 - [Kent Beck - Software Design is about Human Relationships](https://www.youtube.com/watch?v=BFFY9Zor6zw)
-- [https://medium.com/@sandya.sankarram/unlearning-toxic-behaviors-in-a-code-review-culture-b7c295452a3c](https://medium.com/@sandya.sankarram/unlearning-toxic-behaviors-in-a-code-review-culture-b7c295452a3c)
+- [Unlearning toxic behaviors in a code review culture | by Sandya Sankarram | Medium](https://medium.com/@sandya.sankarram/unlearning-toxic-behaviors-in-a-code-review-culture-b7c295452a3c)
 
 ## Good Commit Messages and PR Descriptions
 
-- [https://udacity.github.io/git-styleguide/](https://udacity.github.io/git-styleguide/)
+- [Udacity Nanodegree Style Guide](https://udacity.github.io/git-styleguide/)
 - [https://thoughtbot.com/blog/5-useful-tips-for-a-better-commit-message](https://thoughtbot.com/blog/5-useful-tips-for-a-better-commit-message)
 - [https://chiamakaikeanyi.dev/how-to-write-good-git-commit-messages/](https://chiamakaikeanyi.dev/how-to-write-good-git-commit-messages/)
 - [https://www.conventionalcommits.org/en/v1.0.0/](https://www.conventionalcommits.org/en/v1.0.0/)

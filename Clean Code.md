@@ -10,14 +10,14 @@
 - [Catalog of Database Refactorings](http://agiledata.org/essays/databaseRefactoringCatalog.html)
 - [Tidying up your code bit by bit](https://engineering.gusto.com/does-this-code-spark-joy/)
 - [Rule of three (computer programming) - Wikipedia](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))
-- [https://www.youtube.com/watch?v=BFFY9Zor6zw](https://www.youtube.com/watch?v=BFFY9Zor6zw)
+- [RailsConf 2020 CE - Tidy First? by Kent Beck - YouTube](https://www.youtube.com/watch?v=BFFY9Zor6zw)
 - [Martin Fowler: Code Smell](https://martinfowler.com/bliki/CodeSmell.html)
 - [Wikipedia: Code smell](https://en.wikipedia.org/wiki/Code_smell)
 - [C2 Wiki: Code Smell](https://wiki.c2.com/?CodeSmell)
-- [https://refactoring.guru/refactoring/smells](https://refactoring.guru/refactoring/smells)
-- [https://www.codegrip.tech/productivity/everything-you-need-to-know-about-code-smells/](https://www.codegrip.tech/productivity/everything-you-need-to-know-about-code-smells/)
-- [https://blog.codinghorror.com/code-smells/](https://blog.codinghorror.com/code-smells/)
-- [https://github.com/lee-dohm/code-smells](https://github.com/lee-dohm/code-smells)
+- [Code Smells](https://refactoring.guru/refactoring/smells)
+- [Everything You Need To Know About Code Smells](https://www.codegrip.tech/productivity/everything-you-need-to-know-about-code-smells/)
+- [Code Smells](https://blog.codinghorror.com/code-smells/)
+- [GitHub - lee-dohm/code-smells: A complete Code Smells reference](https://github.com/lee-dohm/code-smells)
 
 ## Books
 

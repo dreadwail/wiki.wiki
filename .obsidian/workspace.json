@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clean Code.md",
+                "file": "Code Reviews, Pull Requests, and Commit Messages.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Clean Code.md",
+                "file": "Code Reviews, Pull Requests, and Commit Messages.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Clean Code.md",
+                "file": "Code Reviews, Pull Requests, and Commit Messages.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Clean Code.md"
+                "file": "Code Reviews, Pull Requests, and Commit Messages.md"
               }
             }
           },
@@ -155,15 +155,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Code Reviews.md",
+    "CloudFormation.md",
+    "Clean Code.md",
     "CI & CD.md",
     "CI.md",
     "CD.md",
     "Caddy.md",
     "Burnout.md",
     "Bundler.md",
-    "Bounded Context.md",
-    "Bitbucket.md",
-    "Big O.md",
-    "BASH.md"
+    "Bounded Context.md"
   ]
 }
