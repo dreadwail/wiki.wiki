@@ -1,4 +1,4 @@
-(As of 2022)
+This research was last updated 2022. This research is
 
 ## Calm
 
@@ -172,3 +172,8 @@ As of 5/2022:
 - Rush is usually what is used for monorepos
     - [Rush](https://rushjs.io/)
     - [GitHub - microsoft/rushstack: Monorepo for tools developed by the Rush Stack community](https://github.com/microsoft/rushstack)
+- React UI component library / design-system
+    - Used to be called Office Fabric but is now called Fluent
+    - [Fluent UI - Get started - Fluent UI](https://developer.microsoft.com/en-us/fluentui)
+    - [GitHub - microsoft/fluentui: Fluent UI web represents a collection of utilities, React components, and web components for building web applications.](https://github.com/microsoft/fluentui)
+    - [GitHub - microsoft/fluent-ui-react: An ecosystem for building highly customizable enterprise class user interfaces.](https://github.com/microsoft/fluent-ui-react)
