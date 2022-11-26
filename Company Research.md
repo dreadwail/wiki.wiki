@@ -79,18 +79,20 @@ As of 5/2022:
 - Next.js / TypeScript
 - Glassdoor feedback:
     - Pros:
-        - Interesting challenges. We have a system of proposing what we want to work on and embarking on them, and one month per year we can work on projects of our own choice. As long as you can make people see the impact of something that you want to work on, you have relative freedom to choose your own work.  
-      > Caring culture. Our culture is rather Scandinavian, and you can tell that the company really cares about your wellbeing. During the ongoing Convid pandemic, both Amir and department heads made a point to stress on placing life and family above work and job.  
-
-  
-> Salary adjustment + 2 benefit payouts per year. Salary is automatically adjusted every year, so no need to wrestle your way into a raise. Benefit is calculated based on formula as well. In fact, I don't think we do negotiations with offers either. IMO this is best for both sides, as all cards are on the table, take or leave, fair and square.  
-
-  
-> Colleagues which never cease to surprise and always challenge. Despite its relatively small size, the company managed to embrace the diversity and to attract exceptional characters. For example, I’m from Russia, and monolinguals are prevalent there, so I was at first surprised that Amir (the founder of the company) is fluent in four languages. Then I discovered that by no means he’s an outlier, and I know some people are very motivated to learn new languages just because they are in the environment where it’s a norm rather then exception.  
-
-  
-> Yearly retreats. It’s essentially when the company makes a week-long yearly celebration for all the peers. It’s work and leisure, but it’s mostly about talking to your colleagues IRL and getting to know better each other. The company takes care of organizing everything and covers all the expenses.
+        - *"Interesting challenges. We have a system of proposing what we want to work on and embarking on them, and one month per year we can work on projects of our own choice. As long as you can make people see the impact of something that you want to work on, you have relative freedom to choose your own work."*
+        - *"Caring culture. Our culture is rather Scandinavian, and you can tell that the company really cares about your wellbeing. During the ongoing Convid pandemic, both Amir and department heads made a point to stress on placing life and family above work and job."*
+        - *"Salary adjustment + 2 benefit payouts per year. Salary is automatically adjusted every year, so no need to wrestle your way into a raise. Benefit is calculated based on formula as well. In fact, I don't think we do negotiations with offers either. IMO this is best for both sides, as all cards are on the table, take or leave, fair and square."*
+        - *"Colleagues which never cease to surprise and always challenge. Despite its relatively small size, the company managed to embrace the diversity and to attract exceptional characters. For example, I’m from Russia, and monolinguals are prevalent there, so I was at first surprised that Amir (the founder of the company) is fluent in four languages. Then I discovered that by no means he’s an outlier, and I know some people are very motivated to learn new languages just because they are in the environment where it’s a norm rather then exception."*
+        - *"Yearly retreats. It’s essentially when the company makes a week-long yearly celebration for all the peers. It’s work and leisure, but it’s mostly about talking to your colleagues IRL and getting to know better each other. The company takes care of organizing everything and covers all the expenses."*
     - Cons:
+        - Salary. Salary is good, but its calculation takes into account the COL of our location. So, not comparable to silicon valleys'. For a developer this can be a downside as more and more companies over there are offering remote positions, especially in recent years, generating competition.  
+> Company structure. Since we're remote from all around the world, even full-time employees are on "permanent contracts", which means tax can be a pain to do.  
+
+  
+> Technical debt. The company started a while ago, so some parts of the code can be ancient. Though I can see that we're making good steady effort to address them, so not particularly worried on this regard.  
+
+  
+> Socializing. Occasionally I get sad that I don't get to see my incredible colleagues as much as I'd like. They could be such great real life friends.
 
 
 
