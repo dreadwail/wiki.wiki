@@ -109,7 +109,7 @@ As of 5/2022:
 - Head of frontend:
     - [https://www.linkedin.com/in/henningmu/](https://www.linkedin.com/in/henningmu/)
     - [https://twitter.com/henningmus](https://twitter.com/henningmus)
-- Next.js / [[TypeScript]]
+- [[NextJS]] / [[TypeScript]]
 - [Doist founder Amir Salihefendic explains why his remote team doesn’t try to do everything in real time | TechCrunch](https://techcrunch.com/2020/04/17/doist-founder-amir-salihefendic-explains-why-his-remote-team-doesnt-try-to-do-everything-in-real-time/)
 - [Doist - Crunchbase Company Profile & Funding](https://www.crunchbase.com/organization/doist)
 - Glassdoor feedback:
@@ -157,7 +157,7 @@ As of 5/2022:
 As of 5/2022:
 
 - Friends have heard good things, strong compensation
-- No dedicated frontend team. Mostly backend (rails) with full-stack work as needed.
+- No dedicated frontend team. Mostly backend ([[Ruby on Rails]]) with full-stack work as needed.
 - Engineering blog: [Gusto Engineering](https://engineering.gusto.com/)
     - [A Day in the Life of a Gusto Engineer](https://engineering.gusto.com/a-day-in-the-life/)
     - [How my role as CTO has changed as we've grown to 100 engineers](https://engineering.gusto.com/how-my-role-as-cto-has-changed-as-weve-grown-to-100-engineers/)
@@ -169,7 +169,7 @@ As of 5/2022:
 - Dedicated team for tooling/dev-experience
 - 10 deploys per day as of 2018, unclear what it is now
 - Tooling:
-    - Docker
+    - [[Docker]]
     - Slack
     - Confluence
     - Jira

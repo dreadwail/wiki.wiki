@@ -72,8 +72,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -139,7 +138,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "NextJS.md",
+                "file": "Company Research.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -156,7 +155,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "NextJS.md",
+                "file": "Company Research.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -179,7 +178,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "NextJS.md"
+                "file": "Company Research.md"
               }
             }
           },
@@ -206,8 +205,9 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "df5825c82e478589",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
+    "NextJS.md",
     "Company Research.md",
     "Ember.md",
     "Apache Kafka.md",
@@ -216,7 +216,6 @@
     "Comments.md",
     "Code Smell.md",
     "Code Reviews, Pull Requests, and Commit Messages.md",
-    "Code Reviews.md",
-    "CloudFormation.md"
+    "Code Reviews.md"
   ]
 }
