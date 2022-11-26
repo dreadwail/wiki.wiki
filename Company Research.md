@@ -267,6 +267,11 @@ As of 5/2022:
 
 - Friend says engineering and compensation are strong.
 - JavaScript (React), Redux, Ruby, GraphQL/Apollo
+- Blind suggests:
+    - Salary is lower
+    - Equity is higher
+    - They do use Ruby but do not use Rails
+    - 
 - Engineering blog: [Stripe Blog: Engineering](https://stripe.com/blog/engineering)
     - [Stripe’s remote engineering hub, one year in](https://stripe.com/blog/remote-hub-one-year)
     - [Stripe’s fifth engineering hub is Remote](https://stripe.com/blog/remote-hub)
