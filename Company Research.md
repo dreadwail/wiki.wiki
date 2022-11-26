@@ -234,3 +234,15 @@ As of 5/2022:
 - Lots of layoffs
 - Leadership too persuadable so there is a lot of churn
 
+## Pinterest
+
+As of 5/2022:
+
+Friend says they've heard good things about their engineering and the compensation is strong.
+
+## Robinhood
+
+- Lots of ex-Facebook people
+- Leadership has 
+
+## 
