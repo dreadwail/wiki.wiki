@@ -1,10 +1,10 @@
 #service #services #microservice #microservices #infrastructure 
 
-- https://12factor.net/
+- [The Twelve-Factor App](https://12factor.net/)
 
 ## Factors
 
-1.  One codebase tracked in revision control, many deploys.
+1.  One codebase tracked in [[Source Control]], many deploys.
 2.  Explicitly declare and isolate dependencies.
 3.  Store config in the environment
 4.  Treat backing services as an attached resource

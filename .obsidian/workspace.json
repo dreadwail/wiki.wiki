@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_WIP.md",
-                "mode": "preview",
+                "file": "Algorithms.md",
+                "mode": "source",
                 "backlinks": true,
                 "source": true
               }
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_WIP.md",
+                "file": "Algorithms.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_WIP.md",
+                "file": "Algorithms.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_WIP.md"
+                "file": "Algorithms.md"
               }
             }
           },
@@ -155,15 +155,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "ALB.md",
+    "Alan Kay.md",
+    "AJV.md",
+    "12 Factor Service.md",
+    "_WIP.md",
     "Company Research.md",
     "Investing.md",
     "World of Warcraft - The Burning Crusade - Attunements.md",
     "World of Warcraft - The Burning Crusade - Raid Composition.md",
-    "World of Warcraft - The Burning Crusade - Serpentshrine Cavern.md",
-    "World of Warcraft - The Burning Crusade - Magtheridon.md",
-    "World of Warcraft - The Burning Crusade - Karazhan.md",
-    "World of Warcraft - The Burning Crusade.md",
-    "_WIP.md",
-    "Home.md"
+    "World of Warcraft - The Burning Crusade - Serpentshrine Cavern.md"
   ]
 }
