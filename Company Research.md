@@ -160,5 +160,10 @@ As of 5/2022:
 
 As of 5/2022:
 
-- Part o
+- Part of Salesforce now (acquired), but apparently has kept the original Heroku culture pretty well.
 
+## Microsoft
+
+A
+
+- TypeScript/React
