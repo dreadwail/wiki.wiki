@@ -68,6 +68,8 @@ As of 5/2022:
 
 ## Doist (Todoist)
 
+As of 5/2022:
+
 - [How to Get a Job at Doist. I’ve always been a fan of Doist, a… | by Rodolphe Dutel | Remotive Collection | Medium](https://medium.com/remotive-collection/how-to-get-a-job-at-doist-1df4bc203bcf)
 - [About us | Doist](https://doist.com/about-us)
 - [Heroes and housekeeping days](https://blog.doist.com/heroes-housekeeping-days/)
@@ -94,30 +96,15 @@ As of 5/2022:
 
 ## DoorDash
 
+As of 5/2022:
+
 A friend says its kind of a sweatshop run by younger folks with no family responsibility.
 
-## 
+## Figma
 
+As of 5/2022:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- Very good reviews on Blind. People 
 
 
 
