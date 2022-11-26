@@ -354,12 +354,12 @@ As of 5/2022:
 As of 5/2022:
 
 - [[React]]
-- Flow 🙁
+- [[Flow]] 🙁
 - [Topgrading - Wikipedia](https://en.wikipedia.org/wiki/Topgrading)
 
 As of 11/2022:
 
-Elon Musk acquired the company and its been an absolute disaster. Well over half the company layoff, zero WLB, non-remote-friendly, etc etc etc.   Check the news/wikipedia for more details.
+Elon Musk acquired the company and its been an absolute disaster. Well over half the company layoff, zero WLB, non-remote-friendly, etc etc etc.   Check any news/wikipedia for more details.
 
 ## Yelp
 
@@ -376,8 +376,8 @@ As of 5/2022:
 
 As of 5/2022:
 
-- JavaScript / React
-- Very little TypeScript 
+- [[JavaScript]] / [[React]]
+- Very little [[TypeScript]]
 - Decent compensation
 - Moved to [[GitLab]] 2020
 - Deployment is not continuous. Manual validations to deploy.
