@@ -289,7 +289,13 @@ As of 5/2022:
   - They use Datadog
   - Got into the physical card reader space in 2019
   - In 2017 they opened Seattle office: [Stripe co-founder John Collison explains why online payments powerhouse opened an office in Seattle – GeekWire](https://www.geekwire.com/2017/stripe-seattle-office/)
-  - "
+  - *"Stripe employs 900 people"* -- as of 2017
   - GitHub has some JavaScript libraries and some TypeScript:
     - [GitHub - stripe/stripe-js: Loading wrapper for Stripe.js](https://github.com/stripe/stripe-js)
     - [GitHub - stripe/react-stripe-js: React components for Stripe.js and Stripe Elements](https://github.com/stripe/react-stripe-js)
+
+## Twitter
+
+- Flow 🙁
+- [Topgrading - Wikipedia](https://en.wikipedia.org/wiki/Topgrading)
+- 
