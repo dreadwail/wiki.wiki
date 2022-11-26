@@ -21,6 +21,45 @@
             }
           },
           {
+            "id": "33543b0482dff893",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Jira.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
+            "id": "1b6da9ba1debe06d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Confluence.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
+            "id": "9d4a9374987baddc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Slack.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
             "id": "df5825c82e478589",
             "type": "leaf",
             "state": {
@@ -72,7 +111,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -138,7 +178,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Company Research.md",
+                "file": "Jira.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -155,7 +195,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Company Research.md",
+                "file": "Jira.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -178,7 +218,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Company Research.md"
+                "file": "Jira.md"
               }
             }
           },
@@ -205,17 +245,17 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "91061e776215888c",
+  "active": "33543b0482dff893",
   "lastOpenFiles": [
-    "NextJS.md",
     "Company Research.md",
+    "Confluence.md",
+    "Slack.md",
+    "NextJS.md",
     "Ember.md",
     "Apache Kafka.md",
     "NodeJS.md",
     "Commit Messages.md",
     "Comments.md",
-    "Code Smell.md",
-    "Code Reviews, Pull Requests, and Commit Messages.md",
-    "Code Reviews.md"
+    "Code Smell.md"
   ]
 }

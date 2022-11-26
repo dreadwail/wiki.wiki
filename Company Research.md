@@ -170,8 +170,8 @@ As of 5/2022:
 - 10 deploys per day as of 2018, unclear what it is now
 - Tooling:
     - [[Docker]]
-    - Slack
-    - Confluence
+    - [[Slack]]
+    - [[Confluence]]
     - Jira
     - Pivotal Tracker
     - Jenkins
