@@ -119,7 +119,18 @@ As of 5/2022:
 - No dedicated frontend team. Mostly backend (rails) with full-stack work as needed.
 - Engineering blog: [Gusto Engineering](https://engineering.gusto.com/)
     - [A Day in the Life of a Gusto Engineer](https://engineering.gusto.com/a-day-in-the-life/)
-- K
+- [[Kent Beck]] works there!
+- Tooling:
+    - Docker
+    - Slack
+    - Confluence
+    - Jira
+    - Pivotal Tracker
+    - Jenkins
+    - Buildkite
+- Languages:
+    - Ruby backend
+    - JavaScript (React) on the frontend
 
 
 
