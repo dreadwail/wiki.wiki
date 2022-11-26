@@ -211,9 +211,9 @@ As of 5/2022:
 
 As of 5/2022:
 
-- TypeScript/React
-- Some teams use Redux
-- Some teams use MobX
+- [[TypeScript]] / [[React]]
+- Some teams use [[Redux]]
+- Some teams use [[MobX]]
 - Rush is usually what is used for monorepos
     - [Rush](https://rushjs.io/)
     - [GitHub - microsoft/rushstack: Monorepo for tools developed by the Rush Stack community](https://github.com/microsoft/rushstack)
