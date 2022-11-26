@@ -1,4 +1,4 @@
-This research was last updated 2022. This research is
+This research was last updated 2022. This research is from a Frontend role perspective.
 
 ## Calm
 
@@ -177,3 +177,12 @@ As of 5/2022:
     - [Fluent UI - Get started - Fluent UI](https://developer.microsoft.com/en-us/fluentui)
     - [GitHub - microsoft/fluentui: Fluent UI web represents a collection of utilities, React components, and web components for building web applications.](https://github.com/microsoft/fluentui)
     - [GitHub - microsoft/fluent-ui-react: An ecosystem for building highly customizable enterprise class user interfaces.](https://github.com/microsoft/fluent-ui-react)
+
+## Netflix
+
+As of 5/2022:
+
+- Extremely good engineering reputation/culture.
+- Compensation is very strong.
+- TypeScript/React/GraphQL/NodeJS
+
