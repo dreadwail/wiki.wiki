@@ -1,4 +1,4 @@
 #aws #amazon #cloud #infrastructure 
 
-- https://aws.amazon.com/
-- https://en.wikipedia.org/wiki/Amazon_Web_Services
+- [Cloud Computing Services - Amazon Web Services (AWS)](https://aws.amazon.com/)
+- [Amazon Web Services - Wikipedia](https://en.wikipedia.org/wiki/Amazon_Web_Services)

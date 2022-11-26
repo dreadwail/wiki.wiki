@@ -2,7 +2,7 @@
 
 Source control hosting.
 
-- [https://bitbucket.org/](https://bitbucket.org/)
+- [Bitbucket | Git solution for teams using Jira](https://bitbucket.org/)
 
 ## API
 

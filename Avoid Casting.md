@@ -1,6 +1,6 @@
 #type #types #typescript #avoid-casting #casting #cast
 
-- https://programming.protips.wiki/dont-outsmart-typechecker/
+- [Don't try and outsmart the typechecker](https://programming.protips.wiki/dont-outsmart-typechecker/)
 
 When using a typed language ([[TypeScript]], for example) there is often the ability to “cast” something to be a certain type:
 

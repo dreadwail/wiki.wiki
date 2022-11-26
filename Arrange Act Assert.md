@@ -2,6 +2,6 @@
 
 Also known as "Given, When, Then"
 
-- [https://github.com/testdouble/contributing-tests/wiki/Arrange-Act-Assert](https://github.com/testdouble/contributing-tests/wiki/Arrange-Act-Assert)
-- [https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/](https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/)
-- [http://wiki.c2.com/?ArrangeActAssert](http://wiki.c2.com/?ArrangeActAssert)
+- [Arrange Act Assert · testdouble/contributing-tests Wiki · GitHub](https://github.com/testdouble/contributing-tests/wiki/Arrange-Act-Assert)
+- [Arrange-Act-Assert: A Pattern for Writing Good Tests | Automation Panda](https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/)
+- [wiki.c2.com/?ArrangeActAssert](http://wiki.c2.com/?ArrangeActAssert)

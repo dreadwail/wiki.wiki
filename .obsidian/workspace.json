@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Arrange Act Assert.md",
+                "file": "Bundler.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Arrange Act Assert.md",
+                "file": "Bundler.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Arrange Act Assert.md",
+                "file": "Bundler.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Arrange Act Assert.md"
+                "file": "Bundler.md"
               }
             }
           },
@@ -155,15 +155,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
-    "Apollo GraphQL.md",
-    "Amplitude.md",
-    "AMI.md",
-    "Algorithms.md",
-    "ALB.md",
-    "Alan Kay.md",
-    "AJV.md",
-    "12 Factor Service.md",
-    "_WIP.md",
-    "Company Research.md"
+    "Bounded Context.md",
+    "Bitbucket.md",
+    "Big O.md",
+    "BASH.md",
+    "AWS.md",
+    "Avoid IO in Unit Tests.md",
+    "Avoid Casting.md",
+    "Artifactory.md",
+    "Arrange Act Assert.md",
+    "Apollo GraphQL.md"
   ]
 }
