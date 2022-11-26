@@ -103,4 +103,4 @@ Dollar cost averaging?
 
 ## Calls, Puts
 
-- 
+- [Calls and Puts: Explain like I'm 5. : stocks](https://www.reddit.com/r/stocks/comments/qn0mj0/calls_and_puts_explain_like_im_5/)
