@@ -49,10 +49,10 @@ As of 5/2022:
 
 As of 5/2022:
 
-- Stewards of Apacha Kafka
+- Stewards of [[Apache Kafka]]
 - Former co-worker of mine (Colin) works there
 - Uses a "release train" once-per-day deployment model, managed by a floating role of "release manager" which is not unlike on-call. Requires manual validations.
-- TypeScript, React
+- [[TypeScript]], [[React]]
 - No office in Seattle but about 50 engineers there so there might be one soon.
 - Require that you go through a training process, shadowing, reverse shadowing before you are permitted to perform code reviews on PRs.
 - Central UI library team, all engineers contribute back to it.
@@ -67,7 +67,7 @@ As of 5/2022:
 As of 5/2022:
 
 - Blind posts seem to suggest a strong engineering culture and good WLB.
-- React/TypeScript/Redux
+- [[React]] / [[TypeScript]] / [[Redux]]
 
 ## Digital Ocean
 
@@ -75,7 +75,7 @@ As of 5/2022:
 
 As of 5/2022:
 
-- React/TypeScript/GraphQL
+- [[React]] / [[TypeScript]] / [[GraphQL]]
 - Legacy code in Ember
 
 ## Discord
