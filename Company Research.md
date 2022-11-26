@@ -45,7 +45,7 @@ As of 5/2022:
 
 ## Confluent
 
-#confluent
+#confluent #kafka #apache-kafka
 
 As of 5/2022:
 
@@ -62,12 +62,16 @@ As of 5/2022:
 
 ## Datadog
 
+#datadog
+
 As of 5/2022:
 
 - Blind posts seem to suggest a strong engineering culture and good WLB.
 - React/TypeScript/Redux
 
 ## Digital Ocean
+
+#digital-ocean
 
 As of 5/2022:
 
@@ -76,11 +80,15 @@ As of 5/2022:
 
 ## Discord
 
+#discord
+
 As of 5/2022:
 
 - Full stack roles only and very insistent about it.
 
 ## DocuSign
+
+#docusign
 
 As of 5/2022:
 
@@ -88,6 +96,8 @@ As of 5/2022:
 - TypeScript/React
 
 ## Doist (Todoist)
+
+#doist #todoist
 
 As of 5/2022:
 
@@ -117,11 +127,15 @@ As of 5/2022:
 
 ## DoorDash
 
+#doordash #door-dash
+
 As of 5/2022:
 
 A friend says its kind of a sweatshop run by younger folks with no family responsibility.
 
 ## Figma
+
+#figma
 
 As of 5/2022:
 
@@ -129,12 +143,16 @@ As of 5/2022:
 
 ## Google
 
+#google
+
 As of 5/2022:
 
 - Reputation for high code quality and testing
 - Reputation for uniformity of code/tooling
 
 ## Gusto
+
+#gusto
 
 As of 5/2022:
 
@@ -168,6 +186,8 @@ As of 5/2022:
 
 ## HBO
 
+#hbo
+
 As of 5/2022:
 
 - A friend says they know a few folks there that like it.
@@ -178,6 +198,8 @@ As of 5/2022:
 - [HBO Interview - Blind](https://www.teamblind.com/browse/HBO-Interview-73767)
 
 ## Heroku
+
+#heroku
 
 As of 5/2022:
 
