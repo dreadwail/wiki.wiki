@@ -123,6 +123,9 @@ As of 5/2022:
 - [[Kent Beck]] works there!
 - Culture of lots of pair programming
 - Approximately 100 engineers as of 2018, unclear what number is now
+- There is on-call
+- Dedicated team for tooling/dev-experience
+- 10 deploys per day as of 2018, unclear what it is now
 - Tooling:
     - Docker
     - Slack
@@ -133,7 +136,9 @@ As of 5/2022:
     - Buildkite
 - Languages:
     - Ruby backend
+        - [[RSpec]] for tests
     - JavaScript (React) on the frontend
+        - Mocha/chai/sinon/capybara for tests :(
     - Some services use Go
     - Data team uses Python
 
