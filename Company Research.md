@@ -297,11 +297,15 @@ As of 5/2022:
 
 ## Soundcloud
 
+#soundcloud #sound-cloud
+
 As of 5/2022:
 
 - Friend says their manager used to work there and said the engineering is strong.
 
 ## Square
+
+#square
 
 As of 5/2022:
 
@@ -310,6 +314,8 @@ As of 5/2022:
 - Likely similar tech stack as Twitter, but unclear.
 
 ## Stripe
+
+#stripe
 
 As of 5/2022:
 
@@ -344,6 +350,8 @@ As of 5/2022:
 
 ## Twitter
 
+#twitter
+
 As of 5/2022:
 
 - React
@@ -356,12 +364,16 @@ Elon Musk acquired the company and its been an absolute disaster. Well over half
 
 ## Yelp
 
+#yelp
+
 As of 5/2022:
 
 - ?
 - [Is Yelp still a good company to work for? : cscareerquestions](https://www.reddit.com/r/cscareerquestions/comments/kpf6do/is_yelp_still_a_good_company_to_work_for/)
 
 ## Zillow
+
+#zillow
 
 As of 5/2022:
 
