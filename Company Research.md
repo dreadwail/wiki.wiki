@@ -323,4 +323,7 @@ As of 5/2022:
     - [The Day I Broke Zillow: Tackling Fear of Failure - Zillow Tech Hub](https://www.zillow.com/tech/day-i-broke-zillow/)
     - [Zillow Hack Week Summer 2019 - Zillow Tech Hub](https://www.zillow.com/tech/zillow-hack-week-summer-2019/)
 - Benefits: [Benefits - Careers](https://www.zillowgroup.com/careers/totalrewards/)
-- 
+- Decent reviews on Blind
+- Decent reviews on Glassdoor
+- Competition with Compass:
+    - *"The competition heated up shortly after Compass arrived in Seattle. Zillow sued Compass last year for stealing intellectual property and poaching employees, a suit that was later settled."*
