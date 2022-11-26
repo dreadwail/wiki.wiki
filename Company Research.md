@@ -36,6 +36,29 @@ As of 5/2022:
 - Require that you go through a training process, shadowing, reverse shadowing before you are permitted to perform code reviews on PRs.
 - Central UI library team, all engineers contribute back to it.
 - No daily standups, weekly only.
+- Uses [react-query](https://tanstack.com/query/v3/) heavily.
+- On-call is split frontend/backend.
+- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
