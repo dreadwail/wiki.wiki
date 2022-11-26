@@ -14,20 +14,20 @@ Articulate in code whenever possible. Using comments about code runs the risk of
 
 Comments should be reserved for explaining non-intuitive code where a plain-english explanation will benefit the next maintainer of the code. These comments should explain “why” something is the way it is, because the “what” and “how” are already present (that’s the code).
 
-- [Fetching Title#cytv](https://medium.com/@kevlinhenney/comment-only-what-the-code-cannot-say-dfdb7b8595ac)
+- [Comment Only What the Code Cannot Say | by Kevlin Henney | Medium](https://medium.com/@kevlinhenney/comment-only-what-the-code-cannot-say-dfdb7b8595ac)
 
 ## Reference permalink URLs whenever possible
     
 If a commit / PR / stackoverflow / Jira link is needed, try to use a permalink what will live on years into the future. Nothing is worse than finding a comment with a URL that now 404s or points to something that is no longer there.
 
-- [https://programming.protips.wiki/use-permalinks/](https://programming.protips.wiki/use-permalinks/)
+- [Link to code and docs with permalinks where possible](https://programming.protips.wiki/use-permalinks/)
 
 ## Resources
 
-- [https://medium.com/@kevlinhenney/comment-only-what-the-code-cannot-say-dfdb7b8595ac](https://medium.com/@kevlinhenney/comment-only-what-the-code-cannot-say-dfdb7b8595ac)
-- [https://refactoring.guru/smells/comments](https://refactoring.guru/smells/comments)
-- [https://programming.protips.wiki/use-permalinks/](https://programming.protips.wiki/use-permalinks/)
+- [Comment Only What the Code Cannot Say | by Kevlin Henney | Medium](https://medium.com/@kevlinhenney/comment-only-what-the-code-cannot-say-dfdb7b8595ac)
+- [Comments](https://refactoring.guru/smells/comments)
+- [Link to code and docs with permalinks where possible](https://programming.protips.wiki/use-permalinks/)
 
 ## Humor
 
-- [https://www.reddit.com/r/ProgrammerHumor/comments/j0otop/just_me_commenting_my_code/](https://www.reddit.com/r/ProgrammerHumor/comments/j0otop/just_me_commenting_my_code/)
+- [Just me commenting my code : ProgrammerHumor](https://www.reddit.com/r/ProgrammerHumor/comments/j0otop/just_me_commenting_my_code/)
