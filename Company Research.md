@@ -304,4 +304,7 @@ As of 5/2022:
 
 As of 11/2022:
 
-Elon Musk acquired the company and its been an absolute disaster. Well over half the company layoff, 
+Elon Musk acquired the company and its been an absolute disaster. Well over half the company layoff, zero WLB, non-remote-friendly, etc etc etc.   Check the news/wikipedia for more details.
+
+## Yelp
+
