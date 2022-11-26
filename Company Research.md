@@ -172,17 +172,17 @@ As of 5/2022:
     - [[Docker]]
     - [[Slack]]
     - [[Confluence]]
-    - Jira
+    - [[Jira]]
     - Pivotal Tracker
     - Jenkins
     - Buildkite
 - Languages:
-    - Ruby backend
+    - [[Ruby]] backend
         - [[RSpec]] for tests
-    - JavaScript (React) on the frontend
-        - Mocha/chai/sinon/capybara/phantomJS/Karma/Enzyme for tests 🙁
-    - Some services use Go
-    - Data team uses Python
+    - [[JavaScript]] ([[React]]) on the frontend
+        - Mocha / chai / sinon / capybara / phantomJS / Karma / Enzyme for tests 🙁
+    - Some services use [[Go]]
+    - Data team uses [[Python]]
 
 ## HBO
 

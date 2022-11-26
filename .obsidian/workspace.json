@@ -111,8 +111,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -178,7 +177,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Jira.md",
+                "file": "Company Research.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -195,7 +194,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Jira.md",
+                "file": "Company Research.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -218,7 +217,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Jira.md"
+                "file": "Company Research.md"
               }
             }
           },
@@ -245,8 +244,9 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "33543b0482dff893",
+  "active": "ffb79d7a5b0a326b",
   "lastOpenFiles": [
+    "Jira.md",
     "Company Research.md",
     "Confluence.md",
     "Slack.md",
@@ -255,7 +255,6 @@
     "Apache Kafka.md",
     "NodeJS.md",
     "Commit Messages.md",
-    "Comments.md",
-    "Code Smell.md"
+    "Comments.md"
   ]
 }
