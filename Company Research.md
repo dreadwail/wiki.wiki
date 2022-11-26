@@ -204,3 +204,8 @@ As of 5/2022:
 - Blind suggests:
     - There were lots of layoffs recently
     - Culture problems
+    - Low TC
+- At one point [[Ward Cunningham]] worked there, but its unclear if thats still the case
+- Lots of notable Ruby people have worked there either currently or in the past
+
+## 
