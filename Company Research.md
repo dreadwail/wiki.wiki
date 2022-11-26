@@ -152,9 +152,13 @@ As of 5/2022:
 - A friend says they know a few folks there that like it.
 - Very negative reviews on Blind.
     - Working weekends
-    - VP sign-off required to d
+    - VP sign-off required to deploy ?????? 😮 ❗❗❗
+        - Huge, huge red flag
 - [HBO Interview - Blind](https://www.teamblind.com/browse/HBO-Interview-73767)
-- 
 
+## Heroku
 
+As of 5/2022:
+
+- Part o
 
