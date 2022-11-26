@@ -242,7 +242,7 @@ As of 5/2022:
     - Culture problems
     - Low TC
 - At one point [[Ward Cunningham]] worked there, but its unclear if thats still the case
-- Lots of notable Ruby people have worked there either currently or in the past
+- Lots of notable [[Ruby]] people have worked there either currently or in the past
 - Company seems to be in somewhat of a tailspin, charging too much which is leading to companies choosing alternatives to it
 
 ## OpenDoor
@@ -259,9 +259,9 @@ As of 5/2022:
 
 As of 5/2022:
 
-- Some JavaScript, some TypeScript
-- React, GraphQL
-- Backend is Go
+- Some [[JavaScript]], some [[TypeScript]]
+- [[React]] / [[GraphQL]]
+- Backend is [[Go]]
 - Very low compensation
 - Recruiters willing to fudge job titles just to get compensation numbers correct (restricted by band)
 
@@ -319,6 +319,7 @@ As of 5/2022:
 
 - Friend says engineering and compensation are strong.
 - JavaScript (React), Redux, Ruby, GraphQL/Apollo
+- [[JavaScript]] / [[React]] / [[Redux]] / [[Ruby]] / [[Gra
 - Blind suggests:
     - Salary is lower
     - Equity is higher
