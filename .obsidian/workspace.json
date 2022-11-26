@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Bundler.md",
+                "file": "Clean Code.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Bundler.md",
+                "file": "Clean Code.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Bundler.md",
+                "file": "Clean Code.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Bundler.md"
+                "file": "Clean Code.md"
               }
             }
           },
@@ -155,15 +155,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "CI & CD.md",
+    "CI.md",
+    "CD.md",
+    "Caddy.md",
+    "Burnout.md",
+    "Bundler.md",
     "Bounded Context.md",
     "Bitbucket.md",
     "Big O.md",
-    "BASH.md",
-    "AWS.md",
-    "Avoid IO in Unit Tests.md",
-    "Avoid Casting.md",
-    "Artifactory.md",
-    "Arrange Act Assert.md",
-    "Apollo GraphQL.md"
+    "BASH.md"
   ]
 }

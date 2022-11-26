@@ -2,5 +2,5 @@
 
 Bundler provides a consistent environment for [[Ruby]] projects by tracking and installing the exact [[Gem]] and versions that are needed.
 
-- [https://bundler.io/](https://bundler.io/)
-- https://en.wikipedia.org/wiki/RubyGems
+- [Bundler: The best way to manage a Ruby application's gems](https://bundler.io/)
+- [RubyGems - Wikipedia](https://en.wikipedia.org/wiki/RubyGems)

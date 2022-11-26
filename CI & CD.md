@@ -1,4 +1,4 @@
 #ci #cd #continuous-integration #continuous-delivery #pipeline #pipelines #deploy #deploys #integration #delivery #continuous
 
-- https://medium.com/compass-true-north/our-journey-to-continuous-delivery-for-a-300-person-engineering-team-at-compass-3edeb3b49d86
-- https://www.amazon.com/Continuous-Delivery-Deployment-Automation-Addison-Wesley/dp/0321601912
+- [Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation (Addison-Wesley Signature Series (Fowler)): Humble, Jez, Farley, David: 9780321601919: Amazon.com: Books](https://www.amazon.com/Continuous-Delivery-Deployment-Automation-Addison-Wesley/dp/0321601912)
+- [Our Journey to Continuous Delivery for a 300+ Person Engineering Team at Compass | by John Gerhardt | Compass True North | Medium](https://medium.com/compass-true-north/our-journey-to-continuous-delivery-for-a-300-person-engineering-team-at-compass-3edeb3b49d86)

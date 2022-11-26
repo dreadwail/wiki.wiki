@@ -2,13 +2,13 @@
 
 ## Guides / Catalogs / Cheat Sheets
 
-- https://programming.protips.wiki/
+- [Programming Protips Wiki](https://programming.protips.wiki/)
 - [Martin Fowler: Refactoring Catalog](https://refactoring.com/catalog/)
-- [https://refactoring.guru/refactoring/catalog](https://refactoring.guru/refactoring/catalog)
-- [https://refactoring.guru/refactoring/techniques](https://refactoring.guru/refactoring/techniques)
-- [https://www.industriallogic.com/xp/refactoring/catalog.html](https://www.industriallogic.com/xp/refactoring/catalog.html)
-- [http://agiledata.org/essays/databaseRefactoringCatalog.html](http://agiledata.org/essays/databaseRefactoringCatalog.html)
-- [https://engineering.gusto.com/does-this-code-spark-joy/](https://engineering.gusto.com/does-this-code-spark-joy/)
+- [Catalog of Refactoring](https://refactoring.guru/refactoring/catalog)
+- [Refactoring Techniques](https://refactoring.guru/refactoring/techniques)
+- [Refactoring to Patterns Catalog](https://www.industriallogic.com/xp/refactoring/catalog.html)
+- [Catalog of Database Refactorings](http://agiledata.org/essays/databaseRefactoringCatalog.html)
+- [Tidying up your code bit by bit](https://engineering.gusto.com/does-this-code-spark-joy/)
 - [Rule of three (computer programming) - Wikipedia](https://en.wikipedia.org/wiki/Rule_of_three_(computer_programming))
 - [https://www.youtube.com/watch?v=BFFY9Zor6zw](https://www.youtube.com/watch?v=BFFY9Zor6zw)
 - [Martin Fowler: Code Smell](https://martinfowler.com/bliki/CodeSmell.html)
