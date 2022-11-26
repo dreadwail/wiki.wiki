@@ -30,7 +30,7 @@ As of 5/2022:
 
 - Stewards of Apacha Kafka
 - Former co-worker of mine (Colin) works there
-- Uses a "release train" once-per-day deployment model, managed by a floating role of "release manager" which is not unlike on-call.
+- Uses a "release train" once-per-day deployment model, managed by a floating role of "release manager" which is not unlike on-call. Requires manual validations.
 - TypeScript, React
 - No office in Seattle but about 50 engineers there so there might be one soon.
 - Require that you go through a training process, shadowing, reverse shadowing before you are permitted to perform code reviews on PRs.
@@ -38,9 +38,13 @@ As of 5/2022:
 - No daily standups, weekly only.
 - Uses [react-query](https://tanstack.com/query/v3/) heavily.
 - On-call is split frontend/backend.
-- 
 
+## Datadog
 
+As of 5/2022:
+
+- Blind posts seem to suggest a strong engineering culture and good WLB.
+- React/Typesc
 
 
 
