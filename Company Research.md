@@ -266,4 +266,11 @@ As of 5/2022:
 As of 5/2022:
 
 - Friend says engineering and compensation are strong.
-- Engineering blog: 
+- Engineering blog: [Stripe Blog: Engineering](https://stripe.com/blog/engineering)
+    - [Stripe’s remote engineering hub, one year in](https://stripe.com/blog/remote-hub-one-year)
+    - [Stripe’s fifth engineering hub is Remote](https://stripe.com/blog/remote-hub)
+    - [Connect: behind the front-end experience](https://stripe.com/blog/connect-front-end-experience)
+    - [Introducing Veneur: high performance and global aggregation for Datadog](https://stripe.com/blog/introducing-veneur-high-performance-and-global-aggregation-for-datadog)
+  - Onboarding:
+      - *"When you start at Stripe, you go through two weeks of in-depth onboarding. We will pair you with experienced team members to show you the ropes. And then you learn by doing."*
+  - They use Datadog
