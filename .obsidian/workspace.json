@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Code Reviews, Pull Requests, and Commit Messages.md",
+                "file": "Comments.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -86,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Code Reviews, Pull Requests, and Commit Messages.md",
+                "file": "Comments.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Code Reviews, Pull Requests, and Commit Messages.md",
+                "file": "Comments.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -126,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Code Reviews, Pull Requests, and Commit Messages.md"
+                "file": "Comments.md"
               }
             }
           },
@@ -155,6 +155,8 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Code Smell.md",
+    "Code Reviews, Pull Requests, and Commit Messages.md",
     "Code Reviews.md",
     "CloudFormation.md",
     "Clean Code.md",
@@ -162,8 +164,6 @@
     "CI.md",
     "CD.md",
     "Caddy.md",
-    "Burnout.md",
-    "Bundler.md",
-    "Bounded Context.md"
+    "Burnout.md"
   ]
 }

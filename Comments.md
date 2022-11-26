@@ -6,7 +6,7 @@ Comments in code are best when they are:
 
 Articulate in code whenever possible. Using comments about code runs the risk of the comment going out-of-date / out-of-sync with the implementation it corresponds to. When you use code to articulate intend (with well named variables, functions, etc) it cannot go out of sync by virtue of it being the actual executed code.
 
-- [https://refactoring.guru/smells/comments](https://refactoring.guru/smells/comments)  
+- [Comments](https://refactoring.guru/smells/comments)  
 
 ![|300](assets/basmati.png)
 
@@ -14,7 +14,7 @@ Articulate in code whenever possible. Using comments about code runs the risk of
 
 Comments should be reserved for explaining non-intuitive code where a plain-english explanation will benefit the next maintainer of the code. These comments should explain “why” something is the way it is, because the “what” and “how” are already present (that’s the code).
 
-- [https://medium.com/@kevlinhenney/comment-only-what-the-code-cannot-say-dfdb7b8595ac](https://medium.com/@kevlinhenney/comment-only-what-the-code-cannot-say-dfdb7b8595ac)
+- [Fetching Title#cytv](https://medium.com/@kevlinhenney/comment-only-what-the-code-cannot-say-dfdb7b8595ac)
 
 ## Reference permalink URLs whenever possible
     
