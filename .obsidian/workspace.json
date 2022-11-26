@@ -21,6 +21,19 @@
             }
           },
           {
+            "id": "bc7b4e6cb5aa6e0e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Apache Kafka.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
             "id": "9368920f65aeb841",
             "type": "leaf",
             "state": {
@@ -168,15 +181,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
-    "NodeJS.md",
+    "Apache Kafka.md",
     "Company Research.md",
+    "NodeJS.md",
     "Commit Messages.md",
     "Comments.md",
     "Code Smell.md",
     "Code Reviews, Pull Requests, and Commit Messages.md",
     "Code Reviews.md",
     "CloudFormation.md",
-    "Clean Code.md",
-    "CI & CD.md"
+    "Clean Code.md"
   ]
 }

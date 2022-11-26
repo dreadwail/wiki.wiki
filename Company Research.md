@@ -19,7 +19,7 @@ As of 5/2022:
 
 As of 5/2/2022:
 
-Uses [[React]]l React/Redux/TypeScript
+Uses [[React]] / [[Redux]] / [[TypeScript]]
 
 ## Code.org
 
@@ -27,7 +27,7 @@ Uses [[React]]l React/Redux/TypeScript
 
 As of 5/2022:
 
-Backend is Rails
+Backend is [[Ruby on Rails]]
 
 ## Compass
 
@@ -35,7 +35,7 @@ Backend is Rails
 
 As of 5/2022:
 
-- TypeScript
+- [[TypeScript]]
 - They have a Seattle office (and maybe Bellevue?)
 - Engineering blog: [Compass True North](https://medium.com/compass-true-north/)
     - [Go Unit Testing at Compass. At Compass, one of our driving… | by Chloé Powell | Compass True North | Medium](https://medium.com/compass-true-north/go-unit-testing-at-compass-3a7cb85ab54a)
