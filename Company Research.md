@@ -92,7 +92,11 @@ As of 5/2022:
         - *"Technical debt. The company started a while ago, so some parts of the code can be ancient. Though I can see that we're making good steady effort to address them, so not particularly worried on this regard."*
         - *"Socializing. Occasionally I get sad that I don't get to see my incredible colleagues as much as I'd like. They could be such great real life friends."*
 
+## DoorDash
 
+A friend says its kind of a sweatshop run by younger folks with no family responsibility.
+
+## 
 
 
 
