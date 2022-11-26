@@ -52,8 +52,21 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Travel - Tips - Scotland.md",
+                "file": "Travel - Tips - France.md",
                 "mode": "preview",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
+            "id": "70f82285f11e58be",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Star Trek.md",
+                "mode": "source",
                 "backlinks": true,
                 "source": true
               }
@@ -190,7 +203,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -256,7 +269,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Travel - Tips - Scotland.md",
+                "file": "Star Trek.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -273,7 +286,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Travel - Tips - Scotland.md",
+                "file": "Star Trek.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -296,7 +309,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Travel - Tips - Scotland.md"
+                "file": "Star Trek.md"
               }
             }
           },
@@ -323,11 +336,11 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "91061e776215888c",
+  "active": "70f82285f11e58be",
   "lastOpenFiles": [
-    "Travel - Tips - United Kingdom.md",
-    "Travel - Tips - Scotland.md",
     "Travel - Tips - France.md",
+    "Travel - Tips - Scotland.md",
+    "Travel - Tips - United Kingdom.md",
     "Datadog.md",
     "Database.md",
     "Data Structures.md",
