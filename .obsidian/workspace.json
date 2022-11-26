@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Conditionals.md",
+                "file": "CVS.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -216,7 +216,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Conditionals.md",
+                "file": "CVS.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -233,7 +233,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Conditionals.md",
+                "file": "CVS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -256,7 +256,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Conditionals.md"
+                "file": "CVS.md"
               }
             }
           },
@@ -285,15 +285,15 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "CURL.md",
+    "CSS.md",
+    "CSH.md",
+    "Continuous Integration.md",
+    "Continuous Delivery.md",
+    "Confluence.md",
+    "Conditionals.md",
     "Company Research.md",
     "Flow.md",
-    "Rush.md",
-    "MobX.md",
-    "Jira.md",
-    "Confluence.md",
-    "Slack.md",
-    "NextJS.md",
-    "Ember.md",
-    "Apache Kafka.md"
+    "Rush.md"
   ]
 }
