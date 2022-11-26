@@ -33,6 +33,9 @@ As of 5/2022:
 - Uses a "release train" once-per-day deployment model, managed by a floating role of "release manager" which is not unlike on-call.
 - TypeScript, React
 - No office in Seattle but about 50 engineers there so there might be one soon.
+- Require that you go through a training process, shadowing, reverse shadowing before you are permitted to perform code reviews on PRs.
+- Central UI library team, all engineers contribute back to it.
+- No daily standups, weekly only.
 
 
 
