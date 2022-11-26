@@ -242,7 +242,15 @@ Friend says they've heard good things about their engineering and the compensati
 
 ## Robinhood
 
+As of 5/2022:
+
 - Lots of ex-Facebook people
-- Leadership has 
+- Leadership has somewhat sketchy reputation
+
+## Soundcloud
+
+As of 5/2022:
+
+- Friend says their manager used to work there and said the engineering is strong.
 
 ## 
