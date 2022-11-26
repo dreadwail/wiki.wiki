@@ -76,7 +76,7 @@ As of 5/2022:
 As of 5/2022:
 
 - [[React]] / [[TypeScript]] / [[GraphQL]]
-- Legacy code in Ember
+- Legacy code in [[Ember]]
 
 ## Discord
 
@@ -93,7 +93,7 @@ As of 5/2022:
 As of 5/2022:
 
 - Blind posts suggest compensation is good.
-- TypeScript/React
+- [[TypeScript]] / [[React]]
 
 ## Doist (Todoist)
 
@@ -109,7 +109,7 @@ As of 5/2022:
 - Head of frontend:
     - [https://www.linkedin.com/in/henningmu/](https://www.linkedin.com/in/henningmu/)
     - [https://twitter.com/henningmus](https://twitter.com/henningmus)
-- Next.js / TypeScript
+- Next.js / [[TypeScript]]
 - [Doist founder Amir Salihefendic explains why his remote team doesn’t try to do everything in real time | TechCrunch](https://techcrunch.com/2020/04/17/doist-founder-amir-salihefendic-explains-why-his-remote-team-doesnt-try-to-do-everything-in-real-time/)
 - [Doist - Crunchbase Company Profile & Funding](https://www.crunchbase.com/organization/doist)
 - Glassdoor feedback:

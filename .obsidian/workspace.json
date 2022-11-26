@@ -21,12 +21,25 @@
             }
           },
           {
+            "id": "df5825c82e478589",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NextJS.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
             "id": "36fbf4e73de72910",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Untitled.md",
+                "file": "Ember.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -126,7 +139,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Untitled.md",
+                "file": "NextJS.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -143,7 +156,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Untitled.md",
+                "file": "NextJS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -166,7 +179,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Untitled.md"
+                "file": "NextJS.md"
               }
             }
           },
@@ -193,9 +206,10 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "36fbf4e73de72910",
+  "active": "df5825c82e478589",
   "lastOpenFiles": [
     "Company Research.md",
+    "Ember.md",
     "Apache Kafka.md",
     "NodeJS.md",
     "Commit Messages.md",
@@ -203,7 +217,6 @@
     "Code Smell.md",
     "Code Reviews, Pull Requests, and Commit Messages.md",
     "Code Reviews.md",
-    "CloudFormation.md",
-    "Clean Code.md"
+    "CloudFormation.md"
   ]
 }
