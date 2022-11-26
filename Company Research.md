@@ -120,6 +120,7 @@ As of 5/2022:
 - Engineering blog: [Gusto Engineering](https://engineering.gusto.com/)
     - [A Day in the Life of a Gusto Engineer](https://engineering.gusto.com/a-day-in-the-life/)
     - [How my role as CTO has changed as we've grown to 100 engineers](https://engineering.gusto.com/how-my-role-as-cto-has-changed-as-weve-grown-to-100-engineers/)
+    - [Tips for Engineering a Company Rebrand](https://engineering.gusto.com/engineering-a-brand-refresh/)
 - [[Kent Beck]] works there!
 - Culture of lots of pair programming
 - Approximately 100 engineers as of 2018, unclear what number is now
@@ -138,10 +139,12 @@ As of 5/2022:
     - Ruby backend
         - [[RSpec]] for tests
     - JavaScript (React) on the frontend
-        - Mocha/chai/sinon/capybara for tests :(
+        - Mocha/chai/sinon/capybara/phantomJS/Karma/Enzyme for tests 🙁
     - Some services use Go
     - Data team uses Python
 
+## HBO
 
+A friend says they know a few fol
 
 
