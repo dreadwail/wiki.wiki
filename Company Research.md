@@ -207,5 +207,8 @@ As of 5/2022:
     - Low TC
 - At one point [[Ward Cunningham]] worked there, but its unclear if thats still the case
 - Lots of notable Ruby people have worked there either currently or in the past
+- Company seems to be in somewhat of a tailspin, charging too much which is leading to companies choosing alternatives to it
 
-## 
+## OpenDoor
+
+- F
