@@ -53,7 +53,7 @@
               "type": "markdown",
               "state": {
                 "file": "Travel - Tips - Scotland.md",
-                "mode": "source",
+                "mode": "preview",
                 "backlinks": true,
                 "source": true
               }
@@ -323,11 +323,11 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "d39e835407983280",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
-    "Travel - Tips - France.md",
     "Travel - Tips - United Kingdom.md",
     "Travel - Tips - Scotland.md",
+    "Travel - Tips - France.md",
     "Datadog.md",
     "Database.md",
     "Data Structures.md",
