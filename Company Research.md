@@ -4,7 +4,7 @@
 
 As of 5/2/2022:
 
-Uses React/Redux/TypeScript as of 5/2/202
+Uses React/Redux/TypeScript
 
 ## Code.org
 
@@ -14,6 +14,8 @@ Backend is Rails
 
 ## Compass
 
+As of 5/2022:
+
 - TypeScript
 - They have a Seattle office (and maybe Bellevue?)
 - Engineering blog: [Compass True North](https://medium.com/compass-true-north/)
@@ -21,4 +23,22 @@ Backend is Rails
     - [Our Journey to Continuous Delivery for a 300+ Person Engineering Team at Compass | by John Gerhardt | Compass True North | Medium](https://medium.com/compass-true-north/our-journey-to-continuous-delivery-for-a-300-person-engineering-team-at-compass-3edeb3b49d86)
     - [Writing Good Commit Messages. At Compass, as we continually improve… | by Ben Hoyt | Compass True North | Medium](https://medium.com/compass-true-north/writing-good-commit-messages-fc33af9d6321)
     - [What’s Interesting and Challenging in Compass Engineering | by Jean Barmash | Compass True North | Medium](https://medium.com/compass-true-north/whats-interesting-and-challenging-in-compass-engineering-c1660a86c873)
+
+## Confluent
+
+As of 5/2022:
+
+- Stewards of Apacha Kafka
+- Former co-worker of mine (Colin) works there
 - 
+
+
+
+
+
+
+
+
+
+
+
