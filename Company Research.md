@@ -253,4 +253,17 @@ As of 5/2022:
 
 - Friend says their manager used to work there and said the engineering is strong.
 
-## 
+## Square
+
+As of 5/2022:
+
+- Growing rapidly
+- Culture reportedly good
+- Likely similar tech stack as Twitter, but unclear.
+
+## Stripe
+
+As of 5/2022:
+
+- Friend says engineering and compensation are strong.
+- Engineering blog: 
