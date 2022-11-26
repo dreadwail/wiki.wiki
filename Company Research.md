@@ -108,12 +108,14 @@ As of 5/2022:
 
 ## Google
 
+As of 5/2022:
+
 - Reputation for high code quality and testing
 - Reputation for uniformity of code/tooling
 
 ## Gusto
 
-5/2022
+As of 5/2022:
 
 - Friends have heard good things, strong compensation
 - No dedicated frontend team. Mostly backend (rails) with full-stack work as needed.
@@ -145,6 +147,14 @@ As of 5/2022:
 
 ## HBO
 
-A friend says they know a few fol
+As of 5/2022:
+
+- A friend says they know a few folks there that like it.
+- Very negative reviews on Blind.
+    - Working weekends
+    - VP sign-off required to d
+- [HBO Interview - Blind](https://www.teamblind.com/browse/HBO-Interview-73767)
+- 
+
 
 
