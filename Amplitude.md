@@ -2,5 +2,5 @@
 
 Product analytics software.
 
-- [https://amplitude.com/](https://amplitude.com/)
-- [https://www.docs.developers.amplitude.com/](https://www.docs.developers.amplitude.com/)
+- [Amplitude | Product Analytics | Amplitude](https://amplitude.com/)
+- [Amplitude Developer Center - Amplitude Developer Center](https://www.docs.developers.amplitude.com/)
