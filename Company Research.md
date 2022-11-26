@@ -308,3 +308,19 @@ Elon Musk acquired the company and its been an absolute disaster. Well over half
 
 ## Yelp
 
+As of 5/2022:
+
+- ?
+- [Is Yelp still a good company to work for? : cscareerquestions](https://www.reddit.com/r/cscareerquestions/comments/kpf6do/is_yelp_still_a_good_company_to_work_for/)
+
+## Zillow
+
+As of 5/2022:
+
+- Engineering blog:
+    - [Federated GraphQL Server at Scale: Zillow Rental Manager Real-time Chat Application - Zillow Tech Hub](https://www.zillow.com/tech/federated-graphql-server-at-scale/)
+    - [REST assured with web service contracts - Zillow Tech Hub](https://www.zillow.com/tech/rest-assured-with-web-service-contracts/)
+    - [The Day I Broke Zillow: Tackling Fear of Failure - Zillow Tech Hub](https://www.zillow.com/tech/day-i-broke-zillow/)
+    - [Zillow Hack Week Summer 2019 - Zillow Tech Hub](https://www.zillow.com/tech/zillow-hack-week-summer-2019/)
+- Benefits: [Benefits - Careers](https://www.zillowgroup.com/careers/totalrewards/)
+- 
