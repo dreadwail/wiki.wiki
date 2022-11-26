@@ -30,7 +30,7 @@ As of 5/2022:
 
 - Stewards of Apacha Kafka
 - Former co-worker of mine (Colin) works there
-- 
+- Uses a "release train" once-per-day deployment model, managed by a floating role of "release manager" which is not unlike on-call.
 
 
 
