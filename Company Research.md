@@ -104,7 +104,14 @@ A friend says its kind of a sweatshop run by younger folks with no family respon
 
 As of 5/2022:
 
-- Very good reviews on Blind. People 
+- Very good reviews on Blind. People suggest it has a lot of ex-Google ex-Netflix folk. Says tech stack is really good and pays well.
+
+## Google
+
+- Reputation for high code quality and testing
+- Reputation for uniformity of code/tooling
+
+## Gusto
 
 
 
