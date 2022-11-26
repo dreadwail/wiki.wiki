@@ -199,13 +199,15 @@ As of 5/2022:
 
 ## Heroku
 
-#heroku
+#heroku #salesforce
 
 As of 5/2022:
 
 - Part of Salesforce now (acquired), but apparently has kept the original Heroku culture pretty well.
 
 ## Microsoft
+
+#microsoft
 
 As of 5/2022:
 
@@ -223,6 +225,8 @@ As of 5/2022:
 
 ## Netflix
 
+#netflix
+
 As of 5/2022:
 
 - Extremely good engineering reputation/culture.
@@ -230,6 +234,8 @@ As of 5/2022:
 - TypeScript/React/GraphQL/NodeJS
 
 ## New Relic
+
+#new-relic #newrelic
 
 As of 5/2022:
 
@@ -243,11 +249,15 @@ As of 5/2022:
 
 ## OpenDoor
 
+#opendoor #open-door
+
 As of 5/2022:
 
 - Friend-of-friend worked there and said it was a shit-show / grim.  Didn't specify details on why.
 
 ## Outreach
+
+#outreach
 
 As of 5/2022:
 
@@ -259,6 +269,8 @@ As of 5/2022:
 
 ## Patreon
 
+#patreon
+
 As of 5/2022:
 
 - Friend says multiple of their friends have said its a shit-show.
@@ -268,11 +280,15 @@ As of 5/2022:
 
 ## Pinterest
 
+#pinterest
+
 As of 5/2022:
 
 Friend says they've heard good things about their engineering and the compensation is strong.
 
 ## Robinhood
+
+#robinhood #robin-hood
 
 As of 5/2022:
 
