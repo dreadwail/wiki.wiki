@@ -266,6 +266,7 @@ As of 5/2022:
 As of 5/2022:
 
 - Friend says engineering and compensation are strong.
+- JavaScript (React), Redux, Ruby, GraphQL/Apollo
 - Engineering blog: [Stripe Blog: Engineering](https://stripe.com/blog/engineering)
     - [Stripe’s remote engineering hub, one year in](https://stripe.com/blog/remote-hub-one-year)
     - [Stripe’s fifth engineering hub is Remote](https://stripe.com/blog/remote-hub)
@@ -277,7 +278,10 @@ As of 5/2022:
   - *"we think the traditional way that candidates are interviewed in the technology industry is suboptimal. We’ve invested significant effort in fixing it, by introducing work-sample tests, dispensing with whiteboard programming, de-emphasizing credentials, and actively working to combat unconscious bias, among other changes"*
   - *"Stripe has very few titles, and we don’t share promotions publicly"*
   - *"Irish entrepreneur brothers John and Patrick Collison founded Stripe in 2010, initially using the name /dev/payments"*
-  - 
   - Onboarding:
       - *"When you start at Stripe, you go through two weeks of in-depth onboarding. We will pair you with experienced team members to show you the ropes. And then you learn by doing."*
   - They use Datadog
+  - Got into the physical card reader space in 2019
+  - GitHub has some JavaScript libraries and some TypeScript:
+    - [GitHub - stripe/stripe-js: Loading wrapper for Stripe.js](https://github.com/stripe/stripe-js)
+    - [GitHub - stripe/react-stripe-js: React components for Stripe.js and Stripe Elements](https://github.com/stripe/react-stripe-js)
