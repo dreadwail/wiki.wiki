@@ -271,6 +271,13 @@ As of 5/2022:
     - [Stripe’s fifth engineering hub is Remote](https://stripe.com/blog/remote-hub)
     - [Connect: behind the front-end experience](https://stripe.com/blog/connect-front-end-experience)
     - [Introducing Veneur: high performance and global aggregation for Datadog](https://stripe.com/blog/introducing-veneur-high-performance-and-global-aggregation-for-datadog)
+  - *"We have a flat structure without titles"*
+  - *"Our communication norms in places like our company all-hands, Q&As, wikis, emails, and internal messaging are unique in their aim to democratize access to information and avoid siloed thinking."*
+  - *"Many Stripes prosper here while ensuring that they have dinner with their families or friends almost every evening. But working here will mean some late nights, some weekends, and (especially if you end up in a position of significant responsibility) paying attention to email even during off-hours."*
+  - *"we think the traditional way that candidates are interviewed in the technology industry is suboptimal. We’ve invested significant effort in fixing it, by introducing work-sample tests, dispensing with whiteboard programming, de-emphasizing credentials, and actively working to combat unconscious bias, among other changes"*
+  - *"Stripe has very few titles, and we don’t share promotions publicly"*
+  - *"Irish entrepreneur brothers John and Patrick Collison founded Stripe in 2010, initially using the name /dev/payments"*
+  - 
   - Onboarding:
       - *"When you start at Stripe, you go through two weeks of in-depth onboarding. We will pair you with experienced team members to show you the ropes. And then you learn by doing."*
   - They use Datadog
