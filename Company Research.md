@@ -319,12 +319,12 @@ As of 5/2022:
 
 - Friend says engineering and compensation are strong.
 - JavaScript (React), Redux, Ruby, GraphQL/Apollo
-- [[JavaScript]] / [[React]] / [[Redux]] / [[Ruby]] / [[Gra
+- [[JavaScript]] / [[React]] / [[Redux]] / [[Ruby]] / [[GraphQL]] / [[Apollo GraphQL]]
 - Blind suggests:
     - Salary is lower
     - Equity is higher
-    - They do use Ruby but do not use Rails
-    - They have their own in-house type-checking for Ruby: [Sorbet · A static type checker for Ruby](https://sorbet.org/)
+    - They do use [[Ruby]] but do not use [[Ruby on Rails]]
+    - They have their own in-house type-checking for [[Ruby]]: [Sorbet · A static type checker for Ruby](https://sorbet.org/)
     - Fair amount of positive things said about the culture
 - Engineering blog: [Stripe Blog: Engineering](https://stripe.com/blog/engineering)
     - [Stripe’s remote engineering hub, one year in](https://stripe.com/blog/remote-hub-one-year)
@@ -339,11 +339,11 @@ As of 5/2022:
   - *"Irish entrepreneur brothers John and Patrick Collison founded Stripe in 2010, initially using the name /dev/payments"*
   - Onboarding:
       - *"When you start at Stripe, you go through two weeks of in-depth onboarding. We will pair you with experienced team members to show you the ropes. And then you learn by doing."*
-  - They use Datadog
+  - They use [[Datadog]]
   - Got into the physical card reader space in 2019
   - In 2017 they opened Seattle office: [Stripe co-founder John Collison explains why online payments powerhouse opened an office in Seattle – GeekWire](https://www.geekwire.com/2017/stripe-seattle-office/)
   - *"Stripe employs 900 people"* -- as of 2017
-  - GitHub has some JavaScript libraries and some TypeScript:
+  - [[GitHub]] has some [[JavaScript]] libraries and some [[TypeScript]]:
     - [GitHub - stripe/stripe-js: Loading wrapper for Stripe.js](https://github.com/stripe/stripe-js)
     - [GitHub - stripe/react-stripe-js: React components for Stripe.js and Stripe Elements](https://github.com/stripe/react-stripe-js)
 
@@ -353,7 +353,7 @@ As of 5/2022:
 
 As of 5/2022:
 
-- React
+- [[React]]
 - Flow 🙁
 - [Topgrading - Wikipedia](https://en.wikipedia.org/wiki/Topgrading)
 
