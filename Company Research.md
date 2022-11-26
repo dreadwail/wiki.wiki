@@ -2,15 +2,23 @@
 
 ## Calm
 
-Uses React/Redux/TypeScript as of 5/2/2022
+As of 5/2/2022:
+
+Uses React/Redux/TypeScript as of 5/2/202
 
 ## Code.org
 
-Backend is Rails as of 5/2022
+As of 5/2022:
+
+Backend is Rails
 
 ## Compass
 
 - TypeScript
 - They have a Seattle office (and maybe Bellevue?)
 - Engineering blog: [Compass True North](https://medium.com/compass-true-north/)
-    - [Fetching Title#ktyt](https://medium.com/compass-true-north/go-unit-testing-at-compass-3a7cb85ab54a)
+    - [Go Unit Testing at Compass. At Compass, one of our driving… | by Chloé Powell | Compass True North | Medium](https://medium.com/compass-true-north/go-unit-testing-at-compass-3a7cb85ab54a)
+    - [Our Journey to Continuous Delivery for a 300+ Person Engineering Team at Compass | by John Gerhardt | Compass True North | Medium](https://medium.com/compass-true-north/our-journey-to-continuous-delivery-for-a-300-person-engineering-team-at-compass-3edeb3b49d86)
+    - [Writing Good Commit Messages. At Compass, as we continually improve… | by Ben Hoyt | Compass True North | Medium](https://medium.com/compass-true-north/writing-good-commit-messages-fc33af9d6321)
+    - [What’s Interesting and Challenging in Compass Engineering | by Jean Barmash | Compass True North | Medium](https://medium.com/compass-true-north/whats-interesting-and-challenging-in-compass-engineering-c1660a86c873)
+- 
