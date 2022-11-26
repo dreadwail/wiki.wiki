@@ -113,7 +113,13 @@ As of 5/2022:
 
 ## Gusto
 
+5/2022
 
+- Friends have heard good things, strong compensation
+- No dedicated frontend team. Mostly backend (rails) with full-stack work as needed.
+- Engineering blog: [Gusto Engineering](https://engineering.gusto.com/)
+    - [A Day in the Life of a Gusto Engineer](https://engineering.gusto.com/a-day-in-the-life/)
+- K
 
 
 
