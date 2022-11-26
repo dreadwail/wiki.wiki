@@ -69,7 +69,14 @@ As of 5/2022:
 ## Doist (Todoist)
 
 - [How to Get a Job at Doist. I’ve always been a fan of Doist, a… | by Rodolphe Dutel | Remotive Collection | Medium](https://medium.com/remotive-collection/how-to-get-a-job-at-doist-1df4bc203bcf)
-- 
+- [About us | Doist](https://doist.com/about-us)
+- [Heroes and housekeeping days](https://blog.doist.com/heroes-housekeeping-days/)
+- CEO: [https://twitter.com/amix3k](https://twitter.com/amix3k)
+    - Has retweeted Feynmen a bunch :)
+- Head of frontend:
+    - [https://www.linkedin.com/in/henningmu/](https://www.linkedin.com/in/henningmu/)
+    - [https://twitter.com/henningmus](https://twitter.com/henningmus)
+- Next.js / TypeScript
 
 
 
