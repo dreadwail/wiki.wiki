@@ -77,6 +77,8 @@ As of 5/2022:
     - [https://www.linkedin.com/in/henningmu/](https://www.linkedin.com/in/henningmu/)
     - [https://twitter.com/henningmus](https://twitter.com/henningmus)
 - Next.js / TypeScript
+- [Doist founder Amir Salihefendic explains why his remote team doesn’t try to do everything in real time | TechCrunch](https://techcrunch.com/2020/04/17/doist-founder-amir-salihefendic-explains-why-his-remote-team-doesnt-try-to-do-everything-in-real-time/)
+- [Doist - Crunchbase Company Profile & Funding](https://www.crunchbase.com/organization/doist)
 - Glassdoor feedback:
     - Pros:
         - *"Interesting challenges. We have a system of proposing what we want to work on and embarking on them, and one month per year we can work on projects of our own choice. As long as you can make people see the impact of something that you want to work on, you have relative freedom to choose your own work."*
@@ -85,14 +87,10 @@ As of 5/2022:
         - *"Colleagues which never cease to surprise and always challenge. Despite its relatively small size, the company managed to embrace the diversity and to attract exceptional characters. For example, I’m from Russia, and monolinguals are prevalent there, so I was at first surprised that Amir (the founder of the company) is fluent in four languages. Then I discovered that by no means he’s an outlier, and I know some people are very motivated to learn new languages just because they are in the environment where it’s a norm rather then exception."*
         - *"Yearly retreats. It’s essentially when the company makes a week-long yearly celebration for all the peers. It’s work and leisure, but it’s mostly about talking to your colleagues IRL and getting to know better each other. The company takes care of organizing everything and covers all the expenses."*
     - Cons:
-        - Salary. Salary is good, but its calculation takes into account the COL of our location. So, not comparable to silicon valleys'. For a developer this can be a downside as more and more companies over there are offering remote positions, especially in recent years, generating competition.  
-> Company structure. Since we're remote from all around the world, even full-time employees are on "permanent contracts", which means tax can be a pain to do.  
-
-  
-> Technical debt. The company started a while ago, so some parts of the code can be ancient. Though I can see that we're making good steady effort to address them, so not particularly worried on this regard.  
-
-  
-> Socializing. Occasionally I get sad that I don't get to see my incredible colleagues as much as I'd like. They could be such great real life friends.
+        - *"Salary. Salary is good, but its calculation takes into account the COL of our location. So, not comparable to silicon valleys'. For a developer this can be a downside as more and more companies over there are offering remote positions, especially in recent years, generating competition."*
+        - *"Company structure. Since we're remote from all around the world, even full-time employees are on "permanent contracts", which means tax can be a pain to do."*
+        - *"Technical debt. The company started a while ago, so some parts of the code can be ancient. Though I can see that we're making good steady effort to address them, so not particularly worried on this regard."*
+        - *"Socializing. Occasionally I get sad that I don't get to see my incredible colleagues as much as I'd like. They could be such great real life friends."*
 
 
 
