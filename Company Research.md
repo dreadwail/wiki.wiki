@@ -1,5 +1,13 @@
 This research was last updated 2022. This research is from a Frontend role perspective.
 
+## Atlassian
+
+As of 5/2022:
+
+- TypeScript/React/GraphQL
+- Backend is mostly Java, some NodeJS
+- UI library / design system: [Atlaskit by Atlassian](https://atlaskit.atlassian.com/)
+
 ## Calm
 
 As of 5/2/2022:
