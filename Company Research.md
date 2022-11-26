@@ -214,9 +214,7 @@ As of 5/2022:
 - [[TypeScript]] / [[React]]
 - Some teams use [[Redux]]
 - Some teams use [[MobX]]
-- Rush is usually what is used for monorepos
-    - [Rush](https://rushjs.io/)
-    - [GitHub - microsoft/rushstack: Monorepo for tools developed by the Rush Stack community](https://github.com/microsoft/rushstack)
+- [[Rush]] is usually what is used for monorepos
 - React UI component library / design-system
     - Used to be called Office Fabric but is now called Fluent
     - [Fluent UI - Get started - Fluent UI](https://developer.microsoft.com/en-us/fluentui)
@@ -231,7 +229,7 @@ As of 5/2022:
 
 - Extremely good engineering reputation/culture.
 - Compensation is very strong.
-- TypeScript/React/GraphQL/NodeJS
+- [[TypeScript]] / [[React]] / [[GraphQL]] / [[NodeJS]]
 
 ## New Relic
 

@@ -137,8 +137,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -204,7 +203,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Rush.md",
+                "file": "Company Research.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -221,7 +220,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Rush.md",
+                "file": "Company Research.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -244,7 +243,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Rush.md"
+                "file": "Company Research.md"
               }
             }
           },
@@ -271,8 +270,9 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "50c2190d245ad814",
+  "active": "ffb79d7a5b0a326b",
   "lastOpenFiles": [
+    "Rush.md",
     "Company Research.md",
     "MobX.md",
     "Jira.md",
@@ -281,7 +281,6 @@
     "NextJS.md",
     "Ember.md",
     "Apache Kafka.md",
-    "NodeJS.md",
-    "Commit Messages.md"
+    "NodeJS.md"
   ]
 }
