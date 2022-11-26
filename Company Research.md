@@ -319,6 +319,8 @@ As of 5/2022:
 
 - JavaScript / React
 - Very little TypeScript 
+- Decent compensation
+- Moved to [[GitLab]] 2020
 - Engineering blog:
     - [Federated GraphQL Server at Scale: Zillow Rental Manager Real-time Chat Application - Zillow Tech Hub](https://www.zillow.com/tech/federated-graphql-server-at-scale/)
     - [REST assured with web service contracts - Zillow Tech Hub](https://www.zillow.com/tech/rest-assured-with-web-service-contracts/)
