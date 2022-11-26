@@ -2,6 +2,8 @@ This research was last updated 2022. This research is from a Frontend role persp
 
 ## Atlassian
 
+#atlassian
+
 As of 5/2022:
 
 - TypeScript/React/GraphQL
@@ -13,17 +15,23 @@ As of 5/2022:
 
 ## Calm
 
+#calm
+
 As of 5/2/2022:
 
 Uses React/Redux/TypeScript
 
 ## Code.org
 
+#code-org #code-dot-org
+
 As of 5/2022:
 
 Backend is Rails
 
 ## Compass
+
+#compass
 
 As of 5/2022:
 
@@ -36,6 +44,8 @@ As of 5/2022:
     - [What’s Interesting and Challenging in Compass Engineering | by Jean Barmash | Compass True North | Medium](https://medium.com/compass-true-north/whats-interesting-and-challenging-in-compass-engineering-c1660a86c873)
 
 ## Confluent
+
+#confluent
 
 As of 5/2022:
 
