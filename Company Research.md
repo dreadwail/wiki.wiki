@@ -317,6 +317,8 @@ As of 5/2022:
 
 As of 5/2022:
 
+- JavaScript / React
+- Very little TypeScript 
 - Engineering blog:
     - [Federated GraphQL Server at Scale: Zillow Rental Manager Real-time Chat Application - Zillow Tech Hub](https://www.zillow.com/tech/federated-graphql-server-at-scale/)
     - [REST assured with web service contracts - Zillow Tech Hub](https://www.zillow.com/tech/rest-assured-with-web-service-contracts/)
@@ -327,3 +329,4 @@ As of 5/2022:
 - Decent reviews on Glassdoor
 - Competition with Compass:
     - *"The competition heated up shortly after Compass arrived in Seattle. Zillow sued Compass last year for stealing intellectual property and poaching employees, a suit that was later settled."*
+- Acquired Trulia in 2014
