@@ -218,4 +218,11 @@ As of 5/2022:
 ## Outreach
 
 - Some JavaScript, some TypeScript
-- React, GR
+- React, GraphQL
+- Backend is Go
+- Very low compensation
+- Recruiters willing to fudge job titles just to get compensation numbers correct (restricted by band)
+
+## Patreon
+
+- Friend says multiple of their frie
