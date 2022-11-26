@@ -101,3 +101,6 @@ Dollar cost averaging?
 - debt
 - efficiency
 
+## Calls, Puts
+
+- 

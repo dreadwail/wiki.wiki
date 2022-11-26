@@ -65,7 +65,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Star Trek.md",
+                "file": "Investing.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -253,7 +253,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 436.5
+    "width": 374.5
   },
   "right": {
     "id": "8d7c0b2cebf7d324",
@@ -269,7 +269,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Star Trek.md",
+                "file": "Investing.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -286,7 +286,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Star Trek.md",
+                "file": "Investing.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -309,7 +309,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Star Trek.md"
+                "file": "Investing.md"
               }
             }
           },
@@ -334,10 +334,12 @@
       }
     ],
     "direction": "horizontal",
-    "width": 272.5
+    "width": 272.5,
+    "collapsed": true
   },
-  "active": "70f82285f11e58be",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Star Trek.md",
     "Travel - Tips - France.md",
     "Travel - Tips - Scotland.md",
     "Travel - Tips - United Kingdom.md",
@@ -346,7 +348,6 @@
     "Data Structures.md",
     "Cypress.md",
     "CVS.md",
-    "CURL.md",
-    "CSS.md"
+    "CURL.md"
   ]
 }
