@@ -296,6 +296,12 @@ As of 5/2022:
 
 ## Twitter
 
+As of 5/2022:
+
+- React
 - Flow 🙁
 - [Topgrading - Wikipedia](https://en.wikipedia.org/wiki/Topgrading)
-- 
+
+As of 11/2022:
+
+Elon Musk acquired the company and its been an absolute disaster. Well over half the company layoff, 
