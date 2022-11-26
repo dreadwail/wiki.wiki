@@ -44,7 +44,20 @@ As of 5/2022:
 As of 5/2022:
 
 - Blind posts seem to suggest a strong engineering culture and good WLB.
-- React/Typesc
+- React/TypeScript/Redux
+
+## Digital Ocean
+
+As of 5/2022:
+
+- React/TypeScript/GraphQL
+- Legacy code in Ember
+
+## Discord
+
+As of 5/2022:
+
+- Full stack roles only and very insistent about it.
 
 
 
