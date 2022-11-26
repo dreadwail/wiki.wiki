@@ -7,6 +7,8 @@ As of 5/2022:
 - TypeScript/React/GraphQL
 - Backend is mostly Java, some NodeJS
 - UI library / design system: [Atlaskit by Atlassian](https://atlaskit.atlassian.com/)
+- Founders / Co-CEOs have enough stake in equity to avoid lots of issues that other companies have with investors.
+- Great WLB
 
 ## Calm
 
