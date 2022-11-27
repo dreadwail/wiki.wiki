@@ -11,8 +11,13 @@
             "id": "6a23390efd90ed16",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "Comments.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
             }
           }
         ]
@@ -73,6 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Comments.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -89,6 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Comments.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -110,7 +117,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {}
+              "state": {
+                "file": "Comments.md"
+              }
             }
           },
           {
@@ -136,8 +145,10 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "6a23390efd90ed16",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
+    "CSS.md",
+    "Comments.md",
     "Docker Architecture.md",
     "Docker Compose.md",
     "Docker.md",
@@ -145,8 +156,6 @@
     "Star Trek.md",
     "Travel - Tips - France.md",
     "Travel - Tips - Scotland.md",
-    "Travel - Tips - United Kingdom.md",
-    "Datadog.md",
-    "Database.md"
+    "Travel - Tips - United Kingdom.md"
   ]
 }
