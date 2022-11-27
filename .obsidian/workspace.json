@@ -11,13 +11,8 @@
             "id": "6a23390efd90ed16",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Docker Architecture.md",
-                "mode": "preview",
-                "backlinks": true,
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -78,7 +73,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Docker Architecture.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +89,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Docker Architecture.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -117,9 +110,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "Docker Architecture.md"
-              }
+              "state": {}
             }
           },
           {
@@ -145,11 +136,11 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "91061e776215888c",
+  "active": "6a23390efd90ed16",
   "lastOpenFiles": [
+    "Docker Architecture.md",
     "Docker Compose.md",
     "Docker.md",
-    "Docker Architecture.md",
     "Investing.md",
     "Star Trek.md",
     "Travel - Tips - France.md",
