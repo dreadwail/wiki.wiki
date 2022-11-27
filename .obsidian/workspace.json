@@ -52,14 +52,6 @@
                 "sortOrder": "alphabetical"
               }
             }
-          },
-          {
-            "id": "e2872923302aaa31",
-            "type": "leaf",
-            "state": {
-              "type": "starred",
-              "state": {}
-            }
           }
         ]
       }
@@ -142,10 +134,9 @@
       }
     ],
     "direction": "horizontal",
-    "width": 272.5,
-    "collapsed": true
+    "width": 272.5
   },
-  "active": "6a23390efd90ed16",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
     "Investing.md",
     "Star Trek.md",
