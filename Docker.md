@@ -1,4 +1,4 @@
-#docker #docker-compose #docker-architecture #docker-hub #docker-registry #infrastructure #dockerfile
+#docker #docker-compose #docker-architecture #docker-hub #docker-registry #infrastructure #dockerfile #docker-hub
 
 Docker provides the ability to package and run an application in a loosely isolated environment called a container. The isolation and security allows you to run many containers simultaneously on a given host. Containers are lightweight and contain everything needed to run the application, so you do not need to rely on what is currently installed on the host. You can easily share containers while you work, and be sure that everyone you share with gets the same container that works in the same way.
 
@@ -104,3 +104,9 @@ A Docker registry stores Docker images.
 [Docker Hub](https://hub.docker.com/) is a public registry that anyone can use.
 
 Docker is configured to look for images on Docker Hub by default.
+
+## Architecture
+
+Docker uses a client-server architecture. The Docker client talks to the Docker daemon, which does the heavy lifting of building, running, and distributing your Docker containers. The Docker client and daemon can run on the same system, or you can connect a Docker client to a remote Docker daemon. The Docker client and daemon communicate using a REST API, over UNIX sockets or a network interface. Another Docker client is Docker Compose, that lets you work with applications consisting of a set of containers.
+
+![[assets/dockerarch.jpg]]
