@@ -11,8 +11,13 @@
             "id": "6a23390efd90ed16",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "Docker.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
             }
           }
         ]
@@ -73,6 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Docker.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -89,6 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Docker.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -110,7 +117,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {}
+              "state": {
+                "file": "Docker.md"
+              }
             }
           },
           {
@@ -138,6 +147,7 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Docker Architecture.md",
     "Investing.md",
     "Star Trek.md",
     "Travel - Tips - France.md",
@@ -146,7 +156,6 @@
     "Datadog.md",
     "Database.md",
     "Data Structures.md",
-    "Cypress.md",
-    "CVS.md"
+    "Cypress.md"
   ]
 }
