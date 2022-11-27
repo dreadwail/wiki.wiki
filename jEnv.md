@@ -8,16 +8,26 @@ A way to manage multiple [[Java]] version installs on your machine.
 ## Commands
 
 This command can confirm if your jEnv setup was done correctly:
-`jenv doctor`
+```
+jenv doctor
+```
 
 Check installed JDKs:
-`jenv versions`
+```
+jenv versions
+```
 
 This sets your Java version in your current running terminal
-`jenv shell 1.8`
+```
+jenv shell 1.8
+```
 
 Set global default Java version
-`jenv global 11`
+```
+jenv global 11
+```
 
 Check `JAVA_HOME` paths
-`jenv javahome`
+```
+jenv javahome
+```
