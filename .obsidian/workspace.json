@@ -4,37 +4,18 @@
     "type": "split",
     "children": [
       {
-        "id": "fa2337393c9edb53",
+        "id": "59046c1272f2250e",
         "type": "tabs",
         "children": [
           {
-            "id": "6a23390efd90ed16",
+            "id": "17e1ba45ec5417af",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "jEnv.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
-            }
-          },
-          {
-            "id": "cc57690da231ebdc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TDD.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -92,7 +73,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TDD.md",
+                "file": "jEnv.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -109,7 +90,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "TDD.md",
+                "file": "jEnv.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -132,7 +113,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "TDD.md"
+                "file": "jEnv.md"
               }
             }
           },
@@ -159,8 +140,9 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "cc57690da231ebdc",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
+    "TDD.md",
     "jEnv.md",
     "Comments.md",
     "CSS.md",
@@ -169,7 +151,6 @@
     "Docker.md",
     "Investing.md",
     "Star Trek.md",
-    "Travel - Tips - France.md",
-    "Travel - Tips - Scotland.md"
+    "Travel - Tips - France.md"
   ]
 }
