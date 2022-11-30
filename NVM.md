@@ -8,7 +8,9 @@ Node Version Manager is a set of bash scripts to manage multiple active node.js 
 
 ## Automatically Switch Versions
 
-  
+Add this shell script and alias to your environment:
+
+```sh
 cdnvm() {  
     command cd "$@";  
     nvm_path=$(nvm_find_up .nvmrc | tr -d '\n')  
@@ -52,3 +54,5 @@ cdnvm() {
     fi  
 }  
 alias cd='cdnvm'
+```
+
