@@ -11,8 +11,13 @@
             "id": "17e1ba45ec5417af",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "NVM.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
             }
           }
         ]
@@ -73,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "jEnv.md",
+                "file": "NVM.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -90,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "jEnv.md",
+                "file": "NVM.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -113,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "jEnv.md"
+                "file": "NVM.md"
               }
             }
           },
@@ -140,7 +145,7 @@
     "direction": "horizontal",
     "width": 272.5
   },
-  "active": "91061e776215888c",
+  "active": "17e1ba45ec5417af",
   "lastOpenFiles": [
     "TDD.md",
     "jEnv.md",
