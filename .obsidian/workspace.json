@@ -4,50 +4,18 @@
     "type": "split",
     "children": [
       {
-        "id": "b0c8af98786eaa7a",
+        "id": "5d4f60f7b5cf6dd4",
         "type": "tabs",
         "children": [
           {
-            "id": "0d91dba39f96b6f0",
+            "id": "3c080f78acb72928",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Nat Pryce.md",
-                "mode": "preview",
-                "backlinks": true,
-                "source": true
-              }
-            }
-          },
-          {
-            "id": "37b37dc63908d85c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Dan Luu.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
-            }
-          },
-          {
-            "id": "771e819af603c030",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Boring.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -105,7 +73,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Boring.md",
+                "file": "Dan Luu.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -122,7 +90,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Boring.md",
+                "file": "Dan Luu.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -145,7 +113,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Boring.md"
+                "file": "Dan Luu.md"
               }
             }
           },
@@ -182,8 +150,9 @@
       "markdown-importer:Open format converter": false
     }
   },
-  "active": "771e819af603c030",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Boring.md",
     "Dan Luu.md",
     "Nat Pryce.md",
     "CI & CD.md",
@@ -192,7 +161,6 @@
     "Data Structures.md",
     "Druid.md",
     "NVM.md",
-    "TDD.md",
-    "jEnv.md"
+    "TDD.md"
   ]
 }
