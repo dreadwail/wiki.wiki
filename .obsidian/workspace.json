@@ -19,8 +19,35 @@
                 "source": true
               }
             }
+          },
+          {
+            "id": "37b37dc63908d85c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dan Luu.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
+          },
+          {
+            "id": "771e819af603c030",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -78,7 +105,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Nat Pryce.md",
+                "file": "Untitled.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +122,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Nat Pryce.md",
+                "file": "Untitled.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +145,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Nat Pryce.md"
+                "file": "Untitled.md"
               }
             }
           },
@@ -157,6 +184,8 @@
   },
   "active": "91061e776215888c",
   "lastOpenFiles": [
+    "Dan Luu.md",
+    "Nat Pryce.md",
     "CI & CD.md",
     "Continuous Delivery.md",
     "CURL.md",
@@ -164,8 +193,6 @@
     "Druid.md",
     "NVM.md",
     "TDD.md",
-    "jEnv.md",
-    "Comments.md",
-    "CSS.md"
+    "jEnv.md"
   ]
 }
