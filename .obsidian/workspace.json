@@ -39,7 +39,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Untitled.md",
+                "file": "Boring.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
@@ -105,7 +105,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Untitled.md",
+                "file": "Boring.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -122,7 +122,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Untitled.md",
+                "file": "Boring.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -145,7 +145,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Untitled.md"
+                "file": "Boring.md"
               }
             }
           },
@@ -182,7 +182,7 @@
       "markdown-importer:Open format converter": false
     }
   },
-  "active": "91061e776215888c",
+  "active": "771e819af603c030",
   "lastOpenFiles": [
     "Dan Luu.md",
     "Nat Pryce.md",
