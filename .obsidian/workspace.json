@@ -11,8 +11,13 @@
             "id": "3c080f78acb72928",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "React.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
             }
           }
         ]
@@ -73,7 +78,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Dan Luu.md",
+                "file": "React.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -90,7 +95,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Dan Luu.md",
+                "file": "React.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -113,7 +118,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Dan Luu.md"
+                "file": "React.md"
               }
             }
           },
@@ -150,7 +155,7 @@
       "markdown-importer:Open format converter": false
     }
   },
-  "active": "91061e776215888c",
+  "active": "3c080f78acb72928",
   "lastOpenFiles": [
     "Boring.md",
     "Dan Luu.md",

@@ -10,9 +10,13 @@ A declarative, efficient, and flexible component-based JavaScript library for bu
 - [https://create-react-app.dev/](https://create-react-app.dev/)
 - [https://reactnative.dev/docs/getting-started](https://reactnative.dev/docs/getting-started)
 - [https://dmitripavlutin.com/7-architectural-attributes-of-a-reliable-react-component/](https://dmitripavlutin.com/7-architectural-attributes-of-a-reliable-react-component/)
-- [https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/](https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/)
 - [[React Testing Library]]
 - [[React Hooks Testing Library]]
+
+## Renders and Re-renders
+
+- [Why React Re-Renders](https://www.joshwcomeau.com/react/why-react-re-renders/)
+- [https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/](https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/)
 
 ## TypeScript
 
