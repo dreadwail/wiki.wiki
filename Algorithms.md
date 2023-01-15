@@ -10,4 +10,4 @@
 - [Monte Carlo algorithm - Wikipedia](https://en.wikipedia.org/wiki/Monte_Carlo_algorithm)
 - [What is an algorithm and why should you care? (video) | Khan Academy](https://www.khanacademy.org/computing/computer-science/algorithms/intro-to-algorithms/v/what-are-algorithms)
 - [Algorithms - GeeksforGeeks](https://www.geeksforgeeks.org/fundamentals-of-algorithms/)
-- 
+- [Data Structures and Algorithms | Coursera](https://www.coursera.org/specializations/data-structures-algorithms)
