@@ -1,4 +1,4 @@
-#algorithms #todo #divide-and-conquer #backtracking #memoization #memoize #monte-carlo 
+#algorithms #todo #divide-and-conquer #backtracking #memoization #memoize #monte-carlo
 
 - [Algorithm - Wikipedia](https://en.wikipedia.org/wiki/Algorithm)
 - [Programming Concepts in the Real World - Algorithms](http://seppo0010.github.io/pcitrw/#01-00-algorithms)
