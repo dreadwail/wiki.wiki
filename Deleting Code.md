@@ -8,3 +8,5 @@ Every line of code comes with a maintenance cost. Therefor if you are able to de
 However, at the same time one should be cautious and remember Chesterton's Fence:
 
 - [Chesterton’s Fence: A Lesson in Second Order Thinking - Farnam Street](https://fs.blog/chestertons-fence/)
+- [G. K. Chesterton - Wikipedia](https://en.wikipedia.org/wiki/G._K._Chesterton#Chesterton's_fence)
+- [Chesterton's fence - Wiktionary](https://en.wiktionary.org/wiki/Chesterton%27s_fence)
