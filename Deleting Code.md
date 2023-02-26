@@ -4,3 +4,7 @@ Every line of code comes with a maintenance cost. Therefor if you are able to de
 
 - [https://programmingisterrible.com/post/139222674273/how-to-write-disposable-code-in-large-systems](https://programmingisterrible.com/post/139222674273/how-to-write-disposable-code-in-large-systems)
 - [https://www.joelonsoftware.com/2012/07/09/software-inventory/](https://www.joelonsoftware.com/2012/07/09/software-inventory/)
+
+However, at the same time one should be cautious and remember Chesterton's Fence:
+
+- [Chesterton’s Fence: A Lesson in Second Order Thinking - Farnam Street](https://fs.blog/chestertons-fence/)
