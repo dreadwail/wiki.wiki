@@ -49,7 +49,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#delete-code",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -58,8 +58,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -156,7 +155,7 @@
       "obsidian-dangling-links:Show dangling links panel": false
     }
   },
-  "active": "3c080f78acb72928",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
     "Algorithms.md",
     "Interviewing.md",
