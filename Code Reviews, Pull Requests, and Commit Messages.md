@@ -7,7 +7,8 @@
 - [How to Make Your Code Reviewer Fall in Love with You · mtlynch.io](https://mtlynch.io/code-review-love/)
 - [How to Make Your Pull Requests Reviewer-friendly](https://engineering.gusto.com/how-to-create-a-great-pull-request/?x)
 - [Kent Beck - Software Design is about Human Relationships](https://www.youtube.com/watch?v=BFFY9Zor6zw)
-- [Unlearning toxic behaviors in a code review culture | by Sandya Sankarram | Medium](https://medium.com/@sandya.sankarram/unlearning-toxic-behaviors-in-a-code-review-culture-b7c295452a3c)
+- [Medium](https://medium.com/@sandya.sankarram/unlearning-toxic-behaviors-in-a-code-review-culture-b7c295452a3cm)
+- [For Delightful Code Reviews, Say Nice Things - Beth Andres-Beck](https://blog.bethcodes.com/for-delightful-code-reviews-say-nice-things)
 
 ## Good Commit Messages and PR Descriptions
 
