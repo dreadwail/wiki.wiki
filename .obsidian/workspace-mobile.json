@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_WIP.md",
+                "file": "Code Reviews, Pull Requests, and Commit Messages.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": false
@@ -86,7 +86,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "_WIP.md",
+            "file": "Code Reviews, Pull Requests, and Commit Messages.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -103,7 +103,7 @@
         "state": {
           "type": "outgoing-link",
           "state": {
-            "file": "_WIP.md",
+            "file": "Code Reviews, Pull Requests, and Commit Messages.md",
             "linksCollapsed": false,
             "unlinkedCollapsed": true
           }
@@ -115,7 +115,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "_WIP.md"
+            "file": "Code Reviews, Pull Requests, and Commit Messages.md"
           }
         }
       },
@@ -130,14 +130,25 @@
     ],
     "currentTab": 0
   },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-dangling-links:Show dangling links panel": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "command-palette:Open command palette": false,
+      "markdown-importer:Open format converter": false
+    }
+  },
   "active": "20ed1c7c3b67f490",
   "lastOpenFiles": [
+    "Code Reviews.md",
+    "_WIP.md",
     "DOM.md",
     "MySQL.md",
     "Database.md",
     "Comments.md",
     "AMI.md",
-    "_WIP.md",
     "Home.md",
     "12 Factor Service.md",
     "Alan Kay.md"
