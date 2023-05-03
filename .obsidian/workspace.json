@@ -4,20 +4,15 @@
     "type": "split",
     "children": [
       {
-        "id": "5d4f60f7b5cf6dd4",
+        "id": "60a36e94e359cebc",
         "type": "tabs",
         "children": [
           {
-            "id": "3c080f78acb72928",
+            "id": "40848339e5a0c54b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Web Comics.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -78,7 +73,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Web Comics.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +89,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Web Comics.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -117,9 +110,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "Web Comics.md"
-              }
+              "state": {}
             }
           },
           {
@@ -155,10 +146,10 @@
       "obsidian-dangling-links:Show dangling links panel": false
     }
   },
-  "active": "91061e776215888c",
+  "active": "40848339e5a0c54b",
   "lastOpenFiles": [
-    "Deleting Code.md",
     "Web Comics.md",
+    "Deleting Code.md",
     "Algorithms.md",
     "Interviewing.md",
     "Big O.md",
