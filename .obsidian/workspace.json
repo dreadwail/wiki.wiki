@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "60a36e94e359cebc",
+        "id": "af79d28bb0d30444",
         "type": "tabs",
         "children": [
           {
-            "id": "40848339e5a0c54b",
+            "id": "692dcc58f36f98cc",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -51,6 +51,14 @@
                 "extraContext": false,
                 "sortOrder": "alphabetical"
               }
+            }
+          },
+          {
+            "id": "009b74f09b5fd3e0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
             }
           }
         ]
@@ -146,7 +154,7 @@
       "obsidian-dangling-links:Show dangling links panel": false
     }
   },
-  "active": "40848339e5a0c54b",
+  "active": "692dcc58f36f98cc",
   "lastOpenFiles": [
     "Web Comics.md",
     "Deleting Code.md",
