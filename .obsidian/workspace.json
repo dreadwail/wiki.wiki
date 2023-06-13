@@ -19,8 +19,22 @@
                 "source": true
               }
             }
+          },
+          {
+            "id": "253e429970ac8fd2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Programming Languages.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -49,7 +63,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "languag",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -66,8 +80,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -87,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Alan Kay.md",
+                "file": "Programming Languages.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +117,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Alan Kay.md",
+                "file": "Programming Languages.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -127,7 +140,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Alan Kay.md"
+                "file": "Programming Languages.md"
               }
             }
           },
@@ -164,8 +177,10 @@
       "obsidian-dangling-links:Show dangling links panel": false
     }
   },
-  "active": "692dcc58f36f98cc",
+  "active": "253e429970ac8fd2",
   "lastOpenFiles": [
+    "Alan Kay.md",
+    "Programming Languages.md",
     "Web Comics.md",
     "Deleting Code.md",
     "Algorithms.md",
