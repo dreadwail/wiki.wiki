@@ -4,37 +4,18 @@
     "type": "split",
     "children": [
       {
-        "id": "af79d28bb0d30444",
+        "id": "1106d15c0aa4d3b6",
         "type": "tabs",
         "children": [
           {
-            "id": "692dcc58f36f98cc",
+            "id": "51619bb2462658e7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Alan Kay.md",
-                "mode": "preview",
-                "backlinks": true,
-                "source": true
-              }
-            }
-          },
-          {
-            "id": "253e429970ac8fd2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Programming Languages.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -100,7 +81,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Programming Languages.md",
+                "file": "Alan Kay.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -117,7 +98,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Programming Languages.md",
+                "file": "Alan Kay.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -140,7 +121,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Programming Languages.md"
+                "file": "Alan Kay.md"
               }
             }
           },
@@ -177,10 +158,10 @@
       "obsidian-dangling-links:Show dangling links panel": false
     }
   },
-  "active": "253e429970ac8fd2",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
-    "Alan Kay.md",
     "Programming Languages.md",
+    "Alan Kay.md",
     "Web Comics.md",
     "Deleting Code.md",
     "Algorithms.md",
