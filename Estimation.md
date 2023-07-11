@@ -10,6 +10,10 @@
 - [https://medium.com/computers-are-hard/computers-are-hard-building-software-with-david-heinemeier-hansson-c9025cdf225e](https://medium.com/computers-are-hard/computers-are-hard-building-software-with-david-heinemeier-hansson-c9025cdf225e)
 - [https://www.atlassian.com/team-playbook/plays/trade-offs](https://www.atlassian.com/team-playbook/plays/trade-offs)
 
+## Per-story estimates
+
+- [Per-story estimates | Improving Flow](https://improvingflow.com/2023/07/08/per-story-estimates.html)
+
 ## Confidence intervals and couches estimates
 
 - [https://camhashemi.com/posts/accurate-estimations/](https://camhashemi.com/posts/accurate-estimations/)
