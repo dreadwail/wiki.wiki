@@ -159,10 +159,11 @@
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "command-palette:Open command palette": false,
-      "markdown-importer:Open format converter": false
+      "markdown-importer:Open format converter": false,
+      "obsidian-dangling-links:Show dangling links panel": false
     }
   },
-  "active": "51619bb2462658e7",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
     "Programming Languages.md",
     "Alan Kay.md",
