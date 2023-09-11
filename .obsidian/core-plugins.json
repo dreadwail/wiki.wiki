@@ -4,13 +4,11 @@
   "switcher",
   "graph",
   "backlink",
-  "canvas",
   "outgoing-link",
   "tag-pane",
   "note-composer",
   "command-palette",
   "editor-status",
-  "bookmarks",
   "markdown-importer",
   "outline"
 ]
