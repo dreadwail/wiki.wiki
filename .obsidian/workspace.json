@@ -153,6 +153,16 @@
     "direction": "horizontal",
     "width": 272.5
   },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-dangling-links:Show dangling links panel": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "command-palette:Open command palette": false,
+      "markdown-importer:Open format converter": false
+    }
+  },
   "active": "91061e776215888c",
   "lastOpenFiles": [
     "Programming Languages.md",
