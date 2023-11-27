@@ -4,20 +4,15 @@
     "type": "split",
     "children": [
       {
-        "id": "1106d15c0aa4d3b6",
+        "id": "0a3903751e6782bb",
         "type": "tabs",
         "children": [
           {
-            "id": "51619bb2462658e7",
+            "id": "a2337ce08f2f8d72",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Estimation.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -86,7 +81,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Estimation.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +97,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Estimation.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,9 +118,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "Estimation.md"
-              }
+              "state": {}
             }
           },
           {
@@ -163,8 +154,11 @@
       "markdown-importer:Open format converter": false
     }
   },
-  "active": "91061e776215888c",
+  "active": "a2337ce08f2f8d72",
   "lastOpenFiles": [
+    "Testing.md",
+    "Testing Pyramid.md",
+    "Estimation.md",
     "Programming Languages.md",
     "Alan Kay.md",
     "Web Comics.md",

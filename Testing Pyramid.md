@@ -6,3 +6,4 @@
 - [https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests](https://kentcdodds.com/blog/static-vs-unit-vs-integration-vs-e2e-tests)
 - [http://toddlittleweb.com/wordpress/2014/06/23/the-testing-diamond-and-the-pyramid-2/](http://toddlittleweb.com/wordpress/2014/06/23/the-testing-diamond-and-the-pyramid-2/)
 - [https://www.mountaingoatsoftware.com/blog/the-forgotten-layer-of-the-test-automation-pyramid](https://www.mountaingoatsoftware.com/blog/the-forgotten-layer-of-the-test-automation-pyramid)
+- [Unit tests are tests of modularity](https://blogs.itemis.com/en/unit-tests-are-tests-of-modularity)
