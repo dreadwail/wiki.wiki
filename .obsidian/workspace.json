@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "DNS.md",
-                "mode": "preview",
+                "mode": "source",
                 "backlinks": true,
                 "source": true
               }
@@ -163,7 +163,7 @@
       "markdown-importer:Open format converter": false
     }
   },
-  "active": "91061e776215888c",
+  "active": "e54fd0ac70437772",
   "lastOpenFiles": [
     "Testing.md",
     "Testing Pyramid.md",

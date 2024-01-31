@@ -164,3 +164,7 @@ S84BKCIBC38P58340AKVNFN5KR9O59QC.com. 86400 IN RRSIG NSEC3 8 2 86400 20221128061
 google.com. 300 IN A 142.251.33.110
 ;; Received 55 bytes from 216.239.38.10#53(ns4.google.com) in 58 ms
 ```
+
+## Clear MacOS DNS caches
+
+[How to Flush DNS on Mac – MacOS Clear DNS Cache](https://www.freecodecamp.org/news/how-to-flush-dns-on-mac-macos-clear-dns-cache/)
