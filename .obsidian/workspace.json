@@ -14,8 +14,19 @@
               "type": "empty",
               "state": {}
             }
+          },
+          {
+            "id": "37890974b774b01f",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.4.11"
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -154,7 +165,7 @@
       "markdown-importer:Open format converter": false
     }
   },
-  "active": "e54fd0ac70437772",
+  "active": "37890974b774b01f",
   "lastOpenFiles": [
     "Testing.md",
     "Testing Pyramid.md",
