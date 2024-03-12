@@ -81,7 +81,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "NVM.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -98,7 +97,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "NVM.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -120,9 +118,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "NVM.md"
-              }
+              "state": {}
             }
           },
           {
@@ -158,8 +154,9 @@
       "markdown-importer:Open format converter": false
     }
   },
-  "active": "91061e776215888c",
+  "active": "95741eba616c7a4e",
   "lastOpenFiles": [
+    "Company Research.md",
     "OAuth.md",
     "NVM.md",
     "DNS.md",
