@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "ab956a114bfe099c",
+        "id": "f608ce8332c2e227",
         "type": "tabs",
         "children": [
           {
-            "id": "95741eba616c7a4e",
+            "id": "a42fb3d18790d8f6",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -154,7 +154,7 @@
       "markdown-importer:Open format converter": false
     }
   },
-  "active": "95741eba616c7a4e",
+  "active": "a42fb3d18790d8f6",
   "lastOpenFiles": [
     "Company Research.md",
     "OAuth.md",
