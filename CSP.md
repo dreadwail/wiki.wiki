@@ -1,0 +1,3 @@
+- [Content Security Policy (CSP) - HTTP | MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP)
+- [Content Security Policy - Wikipedia](https://en.wikipedia.org/wiki/Content_Security_Policy)
+- 
