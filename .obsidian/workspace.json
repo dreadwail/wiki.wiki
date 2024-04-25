@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "f608ce8332c2e227",
+        "id": "aed1e382e091be33",
         "type": "tabs",
         "children": [
           {
-            "id": "a42fb3d18790d8f6",
+            "id": "02c96bdbc58657b9",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -151,10 +151,11 @@
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "command-palette:Open command palette": false,
-      "markdown-importer:Open format converter": false
+      "markdown-importer:Open format converter": false,
+      "media-extended:Open media": false
     }
   },
-  "active": "a42fb3d18790d8f6",
+  "active": "02c96bdbc58657b9",
   "lastOpenFiles": [
     "Company Research.md",
     "OAuth.md",
