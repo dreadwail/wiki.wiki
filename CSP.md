@@ -1,3 +1,5 @@
 - [Content Security Policy (CSP) - HTTP | MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP)
 - [Content Security Policy - Wikipedia](https://en.wikipedia.org/wiki/Content_Security_Policy)
-- 
+- [Content-Security-Policy (CSP) Header Quick Reference](https://content-security-policy.com/)
+- [Content Security Policy - OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html)
+- [Defending against XSS with CSP](https://auth0.com/blog/defending-against-xss-with-csp/)

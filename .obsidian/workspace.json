@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "aed1e382e091be33",
+        "id": "ef3fb48677e686a2",
         "type": "tabs",
         "children": [
           {
-            "id": "02c96bdbc58657b9",
+            "id": "026c8ea2a6c30611",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "CSP.md",
-                "mode": "source",
+                "mode": "preview",
                 "backlinks": true,
                 "source": true
               }
@@ -164,7 +164,7 @@
       "media-extended:Open media": false
     }
   },
-  "active": "02c96bdbc58657b9",
+  "active": "026c8ea2a6c30611",
   "lastOpenFiles": [
     "CSP.md",
     "Company Research.md",
