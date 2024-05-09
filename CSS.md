@@ -19,3 +19,11 @@
 6.  universal `*`
 7.  attr
 8.  pseudo
+
+## Units
+
+- [Don't Use Fixed CSS height or width on Buttons, Links, or Any Other Text Containers | Ashlee M Boyer](https://ashleemboyer.com/blog/don-t-use-fixed-css-height-or-width-on-text-containers)
+- [Why CSS Units Matter to Your Responsive Website Designs](https://code.pieces.app/blog/css-units-responsive-website-designs)
+- [There Is No Such Thing As A CSS Absolute Unit — Smashing Magazine](https://www.smashingmagazine.com/2021/07/css-absolute-units/)
+- [Responsive web design basics  |  Articles  |  web.dev](https://web.dev/articles/responsive-web-design-basics#layout)
+- [Pixels vs. Relative Units in CSS: why it’s still a big deal - 24 Accessibility](https://www.24a11y.com/2019/pixels-vs-relative-units-in-css-why-its-still-a-big-deal/)
