@@ -11,8 +11,13 @@
             "id": "c438d8c5150dd0f1",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "Webpack.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              }
             }
           }
         ]
@@ -65,7 +70,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 337.5
+    "width": 271.5
   },
   "right": {
     "id": "8d7c0b2cebf7d324",
@@ -81,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "CSS.md",
+                "file": "Webpack.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -98,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "CSS.md",
+                "file": "Webpack.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -121,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CSS.md"
+                "file": "Webpack.md"
               }
             }
           },
@@ -159,8 +164,9 @@
       "media-extended:Open media": false
     }
   },
-  "active": "91061e776215888c",
+  "active": "c438d8c5150dd0f1",
   "lastOpenFiles": [
+    "Webpack.md",
     "Parcel.md",
     "Technical Debt.md",
     "TDD.md",
@@ -185,7 +191,6 @@
     "React.md",
     "Boring.md",
     "Dan Luu.md",
-    "Nat Pryce.md",
-    "CI & CD.md"
+    "Nat Pryce.md"
   ]
 }
