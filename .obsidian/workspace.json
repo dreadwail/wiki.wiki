@@ -4,20 +4,15 @@
     "type": "split",
     "children": [
       {
-        "id": "ec946331fd2cda4a",
+        "id": "13241e176c033e45",
         "type": "tabs",
         "children": [
           {
-            "id": "6db1dff302a45e4f",
+            "id": "ab7dce279b7e0eef",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Boring.md",
-                "mode": "preview",
-                "backlinks": true,
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -164,7 +159,7 @@
       "media-extended:Open media": false
     }
   },
-  "active": "6db1dff302a45e4f",
+  "active": "91061e776215888c",
   "lastOpenFiles": [
     "Webpack.md",
     "Parcel.md",
