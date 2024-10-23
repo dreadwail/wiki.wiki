@@ -11,8 +11,15 @@
             "id": "ab7dce279b7e0eef",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "React Testing Library.md",
+                "mode": "source",
+                "backlinks": true,
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "React Testing Library"
             }
           }
         ]
@@ -35,7 +42,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical"
-              }
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
             }
           },
           {
@@ -50,7 +59,9 @@
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical"
-              }
+              },
+              "icon": "lucide-search",
+              "title": "Search"
             }
           },
           {
@@ -58,7 +69,9 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {}
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
             }
           }
         ]
@@ -81,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Boring.md",
+                "file": "React Testing Library.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -89,7 +102,9 @@
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
-              }
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for React Testing Library"
             }
           },
           {
@@ -98,10 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Boring.md",
+                "file": "React Testing Library.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
-              }
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from React Testing Library"
             }
           },
           {
@@ -112,7 +129,9 @@
               "state": {
                 "sortOrder": "alphabetical",
                 "useHierarchy": true
-              }
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
             }
           },
           {
@@ -121,8 +140,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Boring.md"
-              }
+                "file": "React Testing Library.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of React Testing Library"
             }
           },
           {
@@ -130,7 +151,9 @@
             "type": "leaf",
             "state": {
               "type": "online.larslockefeer.obsidian-plugin-todo",
-              "state": {}
+              "state": {},
+              "icon": "checkmark",
+              "title": "Todo"
             }
           },
           {
@@ -138,7 +161,9 @@
             "type": "leaf",
             "state": {
               "type": "dangling-links",
-              "state": {}
+              "state": {},
+              "icon": "broken-link",
+              "title": "Dangling links"
             }
           }
         ],
@@ -160,7 +185,7 @@
       "media-extended:Open media": false
     }
   },
-  "active": "91061e776215888c",
+  "active": "ab7dce279b7e0eef",
   "lastOpenFiles": [
     "Webpack.md",
     "Parcel.md",
