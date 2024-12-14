@@ -1,4 +1,0 @@
-- [x] Move public-OK content from Quip
-- [x] Clean up full URL links into well named links
-- [ ] Cross-link pages to eachother
-- [ ] Add todos for pages that are lacking content
