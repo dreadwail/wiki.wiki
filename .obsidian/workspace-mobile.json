@@ -28,13 +28,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_WIP.md",
+                "file": "Clean Code.md",
                 "mode": "source",
                 "backlinks": true,
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "_WIP"
+              "title": "Clean Code"
             }
           }
         ],
@@ -186,8 +186,8 @@
   },
   "active": "1e902863af2c0e85",
   "lastOpenFiles": [
-    "AJV.md",
     "_WIP.md",
+    "AJV.md",
     "Measuring Software Developers.md",
     "Ternaries.md",
     "Alan Kay.md",

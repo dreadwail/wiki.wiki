@@ -18,6 +18,11 @@
 - [Everything You Need To Know About Code Smells](https://www.codegrip.tech/productivity/everything-you-need-to-know-about-code-smells/)
 - [Code Smells](https://blog.codinghorror.com/code-smells/)
 - [GitHub - lee-dohm/code-smells: A complete Code Smells reference](https://github.com/lee-dohm/code-smells)
+- https://mastodon.social/@Koenfucius/113890193779782407
+
+## Quotes
+
+- https://bsky.app/profile/jasongorman.bsky.social/post/3lgpiwpy6ec2q
 
 ## Books
 
