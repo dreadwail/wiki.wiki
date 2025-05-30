@@ -90,9 +90,33 @@
               "icon": "lucide-file",
               "title": "Duplication"
             }
+          },
+          {
+            "id": "3e4febf74ee63582",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Venture Capital.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Venture Capital"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -266,10 +290,11 @@
       "media-extended:Open media": false
     }
   },
-  "active": "bce9cfe600ec3049",
+  "active": "3e4febf74ee63582",
   "lastOpenFiles": [
-    "World of Warcraft - Vanilla - Paladin - Retribution.md",
     "Duplication.md",
+    "Venture Capital.md",
+    "World of Warcraft - Vanilla - Paladin - Retribution.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png",
     "World of Warcraft - Vanilla - Paladin.md",
     "World of Warcraft - Vanilla.md",
@@ -293,7 +318,6 @@
     "Estimation.md",
     "Programming Languages.md",
     "Alan Kay.md",
-    "Web Comics.md",
-    "Deleting Code.md"
+    "Web Comics.md"
   ]
 }

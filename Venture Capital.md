@@ -1,0 +1,1 @@
+[Venture Capital - The dirty little secret that could bring down Big Tech](https://www.businessinsider.com/venture-capital-big-tech-antitrust-predatory-pricing-uber-wework-bird-2023-7)
