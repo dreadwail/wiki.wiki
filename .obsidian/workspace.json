@@ -133,7 +133,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "T Shaped.md",
+                "file": "Estimation.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -148,7 +148,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "T Shaped"
+              "title": "Estimation"
             }
           }
         ],
@@ -329,8 +329,9 @@
   },
   "active": "79a8f635f33e6d20",
   "lastOpenFiles": [
-    "Carl Sagan.md",
+    "assets/dilbert-estimate.jpeg",
     "T Shaped.md",
+    "Carl Sagan.md",
     "Deleting Code.md",
     "Feedback Loops.md",
     "Fail fast, fail early.md",
@@ -354,7 +355,6 @@
     "World of Warcraft.md",
     "Duplication.md",
     "Venture Capital.md",
-    "assets/Screenshot 2024-12-13 at 1.21.30 PM.png",
-    "World of Warcraft - Vanilla.md"
+    "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }

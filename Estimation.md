@@ -1,5 +1,9 @@
 #estimation #software-estimation #deadline #scope #confidence-interval #tradeoff #trade-off #tradeoffs #trade-offs #budget #planning-poker
 
+![[assets/dilbert-estimate.jpeg]]
+
+- [Rules of Thumb for Software Development Estimations](https://vadimkravcenko.com/shorts/project-estimates/)
+
 ## Arbitrary dates / deadlines
 
 - [https://iism.org/article/driving-engineers-to-an-arbitrary-date-is-a-value-destroying-mistake-49](https://iism.org/article/driving-engineers-to-an-arbitrary-date-is-a-value-destroying-mistake-49)
