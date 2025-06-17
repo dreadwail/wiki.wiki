@@ -4,9 +4,19 @@ TDD is absoloutely not about automated regression testing. A nice side effect of
 
 TDD is also about reminding future-you that you don’t need to write that other bit of code just “because I might need it”. TDD does not permit you to write code unless it was the minimal amount required to pass the test and therefor you, by definition, can’t add extraneous gold plating.
 
-TDD pushes for your design to be pleasant and easy for consumers because you wrote the consumption of it before you wrote the implementation. Opponents of TDD often trot out the argument of **“sometimes I just know what I need and don’t need a test”**. This way of thinking ignores 2 critical pieces of information.
+TDD pushes for your design to be pleasant and easy for consumers because you wrote the consumption of it before you wrote the implementation. Opponents of TDD often trot out the argument of **“sometimes I just know what I need and don’t need a test”**. This way of thinking ignores 2 critical pieces of information: feedback and the scientific method.
 
-When you develop code under the **“sometimes I just know what it should look like”** mentality you are actively proclaiming that your knowledge and yours alone is the One True Way and that it will be completely clear and magical to everyone else who encounters it. I hate to break it to you, but it won’t be. You by definition will not see your blindspots, and for you to ignore it and dive into an implementation without taking a hard look at the consumption (a test) is irresponsible and arrogant.
+On feedback: When you develop code under the **“sometimes I just know what it should look like”** mentality you are actively proclaiming that your knowledge and yours alone is the One True Way and that it will be completely clear and magical to everyone else who encounters it. I hate to break it to you, but it won’t be. You by definition will not see your blindspots, and for you to ignore it and dive into an implementation without taking a hard look at the consumption (a test) is irresponsible and arrogant.
+
+On the scientific method: I like to relate TDD to the [scientific method](https://web.archive.org/web/20141012021645/http://en.wikipedia.org/wiki/Scientific_method). The scientific method is one of the greatest inventions the human race has ever created:
+
+1. Formulate a question.
+2. Make a hypothesis.
+3. Determine the consequences of the hypothesis outcomes.
+4. Create a test for the hypotheses.
+5. Execute the test and analyze the results.
+
+What a sorry state we would be in if we didn’t leverage the impartiality of having a test to prove or disprove a hypothesis. Perhaps we’d build buildings and bridges out of inadequete materials based on what ‘we think might be good’ or ‘I just know what will work’. It is completely irresponsible to operate this way. Unless you have a test that goes from red-to-green you have no idea if your solution will address the needs of the system.
 
 - [https://en.wikipedia.org/wiki/Test-driven_development](https://en.wikipedia.org/wiki/Test-driven_development)
 - [https://github.com/testdouble/contributing-tests/wiki/Test-Driven-Development](https://github.com/testdouble/contributing-tests/wiki/Test-Driven-Development)
