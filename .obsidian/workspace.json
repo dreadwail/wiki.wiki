@@ -11,10 +11,24 @@
             "id": "70fb6378ca522577",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Memoization.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Memoization"
             }
           }
         ]
@@ -192,8 +206,10 @@
       "media-extended:Open media": false
     }
   },
-  "active": "91061e776215888c",
+  "active": "70fb6378ca522577",
   "lastOpenFiles": [
+    "WoW.md",
+    "Memoization.md",
     "World of Warcraft - Vanilla - Paladin - Retribution.md",
     "World of Warcraft - Vanilla - Paladin.md",
     "World of Warcraft - The Burning Crusade - Serpentshrine Cavern.md",
@@ -218,8 +234,6 @@
     "Webpack.md",
     "Parcel.md",
     "Technical Debt.md",
-    "TDD.md",
-    "Subversion.md",
-    "CSP.md"
+    "TDD.md"
   ]
 }
