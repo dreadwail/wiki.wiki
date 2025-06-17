@@ -5,6 +5,8 @@
 - [Rules of Thumb for Software Development Estimations](https://vadimkravcenko.com/shorts/project-estimates/)
 - [A Short Guide to Estimating Software Projects — PJ Srivastava](https://www.pjsrivastava.com/a-short-guide-to-estimating-software-projects)
 - [Just a moment...](https://softwareengineering.stackexchange.com/questions/648/how-to-respond-when-you-are-asked-for-an-estimate)
+- [The Mythical Man-Month - Wikipedia](https://en.wikipedia.org/wiki/The_Mythical_Man-Month)
+- [Software Estimation: Demystifying the Black Art (Developer Best Practices): McConnell, Steve: 9780735605350: Amazon.com: Books](https://www.amazon.com/dp/0735605351)
 
 ## Arbitrary dates / deadlines
 
