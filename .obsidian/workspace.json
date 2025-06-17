@@ -150,9 +150,33 @@
               "icon": "lucide-file",
               "title": "Naming"
             }
+          },
+          {
+            "id": "bfdf2475438a641f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Estimation.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Estimation"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -327,8 +351,10 @@
       "media-extended:Open media": false
     }
   },
-  "active": "79a8f635f33e6d20",
+  "active": "bfdf2475438a641f",
   "lastOpenFiles": [
+    "Mentorship.md",
+    "Naming.md",
     "Comments.md",
     "Estimation.md",
     "assets/toxic_dilbert.gif",
@@ -355,8 +381,6 @@
     "World of Warcraft - The Burning Crusade - Classic - Addons.md",
     "World of Warcraft - The Burning Crusade - Classic - Mage.md",
     "World of Warcraft - The Burning Crusade.md",
-    "World of Warcraft.md",
-    "Duplication.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
