@@ -246,9 +246,33 @@
               "icon": "lucide-file",
               "title": "Coupling and Cohesion"
             }
+          },
+          {
+            "id": "ca7cf6f6e213c234",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Complexity.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Complexity"
+            }
           }
         ],
-        "currentTab": 9
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -423,11 +447,12 @@
       "media-extended:Open media": false
     }
   },
-  "active": "5bf6a5ff3e2efa20",
+  "active": "ca7cf6f6e213c234",
   "lastOpenFiles": [
+    "Coupling and Cohesion.md",
+    "Complexity.md",
     "Cohesion.md",
     "Coupling.md",
-    "Coupling and Cohesion.md",
     "Test Driven Development.md",
     "TDD.md",
     "Estimation.md",
@@ -452,7 +477,6 @@
     "World of Warcraft - The Burning Crusade - Magtheridon.md",
     "World of Warcraft - The Burning Crusade - Karazhan.md",
     "World of Warcraft - The Burning Crusade - Gruul's Lair.md",
-    "World of Warcraft - The Burning Crusade - Classic - Tailoring.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
