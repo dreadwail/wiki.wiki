@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Standards.md",
+                "file": "Fail fast, fail early.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -76,11 +76,35 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Standards"
+              "title": "Fail fast, fail early"
+            }
+          },
+          {
+            "id": "d1da555fec141ca3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Feedback Loops.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Feedback Loops"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -255,10 +279,12 @@
       "media-extended:Open media": false
     }
   },
-  "active": "d2fe097ba5887d6e",
+  "active": "d1da555fec141ca3",
   "lastOpenFiles": [
-    "Law of Demeter.md",
+    "Fail fast, fail early.md",
+    "Feedback Loops.md",
     "Standards.md",
+    "Law of Demeter.md",
     "Memoization.md",
     "WoW.md",
     "World of Warcraft - Vanilla - Paladin - Retribution.md",
@@ -281,8 +307,6 @@
     "World of Warcraft - Vanilla.md",
     "Ruby on Rails.md",
     "Rack.md",
-    "React Testing Library.md",
-    "Webpack.md",
-    "Parcel.md"
+    "React Testing Library.md"
   ]
 }
