@@ -4,6 +4,8 @@
 
 ![[assets/toxic_dilbert.gif]]
 
+"Estimates are like lettuce; good for a couple of days, rather wilty after a week, and unrecognizable after a couple of months." ([source](https://info.thoughtworks.com/rs/thoughtworks2/images/twebook-perspectives-estimation_1.pdf))
+
 - [Michael Wolfe's answer to Why are software development task estimations regularly off by a factor of 2-3? - Quora](https://www.quora.com/Why-are-software-development-task-estimations-regularly-off-by-a-factor-of-2-3/answer/Michael-Wolfe?srid=3Gx)
 - [Rules of Thumb for Software Development Estimations](https://vadimkravcenko.com/shorts/project-estimates/)
 - [A Short Guide to Estimating Software Projects — PJ Srivastava](https://www.pjsrivastava.com/a-short-guide-to-estimating-software-projects)
