@@ -4,6 +4,7 @@
 
 - [Rules of Thumb for Software Development Estimations](https://vadimkravcenko.com/shorts/project-estimates/)
 - [A Short Guide to Estimating Software Projects — PJ Srivastava](https://www.pjsrivastava.com/a-short-guide-to-estimating-software-projects)
+- [Just a moment...](https://softwareengineering.stackexchange.com/questions/648/how-to-respond-when-you-are-asked-for-an-estimate)
 
 ## Arbitrary dates / deadlines
 
