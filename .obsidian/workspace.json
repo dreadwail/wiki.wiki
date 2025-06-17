@@ -133,7 +133,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Comments.md",
+                "file": "Naming.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -148,7 +148,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Comments"
+              "title": "Naming"
             }
           }
         ],
@@ -329,6 +329,7 @@
   },
   "active": "79a8f635f33e6d20",
   "lastOpenFiles": [
+    "Comments.md",
     "Estimation.md",
     "assets/toxic_dilbert.gif",
     "assets/dilbert-estimate.jpeg",
@@ -356,7 +357,6 @@
     "World of Warcraft - The Burning Crusade.md",
     "World of Warcraft.md",
     "Duplication.md",
-    "Venture Capital.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
