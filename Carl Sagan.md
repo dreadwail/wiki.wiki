@@ -1,6 +1,8 @@
 [Carl Sagan](https://web.archive.org/web/20160304020800/http://en.wikipedia.org/wiki/CarlSagan) was a scientist, astronomer, cosmologist, and physicist. He helped popularize science and created [Cosmos](https://web.archive.org/web/20160304020800/http://en.wikipedia.org/wiki/Cosmos:APersonalVoyage). 
 
-Cosmos was a television series in which he eloquently and simply explained science, the universe, whether we are alone, and whether we as a species will survive. He emphasized the importance of the scientific method
+Cosmos was a television series in which he eloquently and simply explained science, the universe, whether we are alone, and whether we as a species will survive. He emphasized the importance of the scientific method:
+
+> *"Science is more than a body of knowledge. It is a way of thinking; a way of skeptically interrogating the universe with a fine understanding of human fallibility. If we are not able to ask skeptical questions, to interrogate those who tell us that something is true, to be skeptical of those in authority, then, we are up for grabs for the next charlatan (political or religious) who comes rambling along."*
 
 He worked with NASA for many years, helping launch spacecrafts such as [Mariner](https://web.archive.org/web/20160304020800/http://en.wikipedia.org/wiki/Marinerprogram), [Pioneer 10](https://web.archive.org/web/20160304020800/http://en.wikipedia.org/wiki/Pioneerplaque) and [Voyager](https://web.archive.org/web/20160304020800/http://en.wikipedia.org/wiki/VoyagerGoldenRecord). He warned us of the dangers of nuclear winter, global warming, and highlighted the importance of searching for life on other planets. He helped start [SETI](https://web.archive.org/web/20160304020800/http://en.wikipedia.org/wiki/SETI) and was a member of the board for 12 years.
 
