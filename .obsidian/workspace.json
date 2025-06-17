@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Feedback Loops.md",
+                "file": "Deleting Code.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -100,7 +100,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Feedback Loops"
+              "title": "Deleting Code"
             }
           }
         ],
@@ -281,8 +281,8 @@
   },
   "active": "d1da555fec141ca3",
   "lastOpenFiles": [
-    "Fail fast, fail early.md",
     "Feedback Loops.md",
+    "Fail fast, fail early.md",
     "Standards.md",
     "Law of Demeter.md",
     "Memoization.md",
