@@ -30,8 +30,57 @@
               "icon": "lucide-file",
               "title": "Memoization"
             }
+          },
+          {
+            "id": "8e1525e66aaa88ee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Law of Demeter.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Law of Demeter"
+            }
+          },
+          {
+            "id": "d2fe097ba5887d6e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Standards.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Standards"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -206,10 +255,12 @@
       "media-extended:Open media": false
     }
   },
-  "active": "70fb6378ca522577",
+  "active": "d2fe097ba5887d6e",
   "lastOpenFiles": [
-    "WoW.md",
+    "Law of Demeter.md",
+    "Standards.md",
     "Memoization.md",
+    "WoW.md",
     "World of Warcraft - Vanilla - Paladin - Retribution.md",
     "World of Warcraft - Vanilla - Paladin.md",
     "World of Warcraft - The Burning Crusade - Serpentshrine Cavern.md",
@@ -232,8 +283,6 @@
     "Rack.md",
     "React Testing Library.md",
     "Webpack.md",
-    "Parcel.md",
-    "Technical Debt.md",
-    "TDD.md"
+    "Parcel.md"
   ]
 }

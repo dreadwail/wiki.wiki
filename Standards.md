@@ -1,0 +1,1 @@
+[xkcd: Standards](https://xkcd.com/927/)
