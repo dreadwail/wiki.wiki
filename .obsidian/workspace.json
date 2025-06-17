@@ -174,9 +174,81 @@
               "icon": "lucide-file",
               "title": "Test Driven Development"
             }
+          },
+          {
+            "id": "1e80c443b885d1a0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Coupling and Cohesion.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Coupling and Cohesion"
+            }
+          },
+          {
+            "id": "2cfc33380ad6889c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Coupling.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Coupling"
+            }
+          },
+          {
+            "id": "5bf6a5ff3e2efa20",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Coupling and Cohesion.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Coupling and Cohesion"
+            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -351,8 +423,12 @@
       "media-extended:Open media": false
     }
   },
-  "active": "bfdf2475438a641f",
+  "active": "5bf6a5ff3e2efa20",
   "lastOpenFiles": [
+    "Cohesion.md",
+    "Coupling.md",
+    "Coupling and Cohesion.md",
+    "Test Driven Development.md",
     "TDD.md",
     "Estimation.md",
     "Mentorship.md",
@@ -377,10 +453,6 @@
     "World of Warcraft - The Burning Crusade - Karazhan.md",
     "World of Warcraft - The Burning Crusade - Gruul's Lair.md",
     "World of Warcraft - The Burning Crusade - Classic - Tailoring.md",
-    "World of Warcraft - The Burning Crusade - Classic - Phases.md",
-    "World of Warcraft - The Burning Crusade - Attunements.md",
-    "World of Warcraft - The Burning Crusade - Classic - Addons.md",
-    "World of Warcraft - The Burning Crusade - Classic - Mage.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
