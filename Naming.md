@@ -3,7 +3,7 @@
 - [Naming Cheatsheet](https://github.com/kettanaito/naming-cheatsheet)
 - [http://www.carlopescio.com/2011/04/your-coding-conventions-are-hurting-you.html](http://www.carlopescio.com/2011/04/your-coding-conventions-are-hurting-you.html)
 
-The point of choosing good names in software development is that it provides abstraction for others. Good names don’t exist for compilers because the compiler isn’t going to care about names at all. Naming is not just some process invented by language designers to make you box up your code arbitrarily. A good name exists so that when you look at code that I wrote (or I later look at code I wrote) I can understand at a glance what responsibilities it has and what it might be doing. I covered this in a previous post: [Readable is not Elementary](https://web.archive.org/web/20160505112743/http://benlakey.com/2014/04/06/readable-is-not-elementary/).
+The point of choosing good names in software development is that it provides abstraction for others. Good names don’t exist for compilers because the compiler isn’t going to care about names at all. Naming is not just some process invented by language designers to make you box up your code arbitrarily. A good name exists so that when you look at code that I wrote (or I later look at code I wrote) I can understand at a glance what responsibilities it has and what it might be doing.
 
 Let’s say someone on your team submits a code review to you and you open it up and find this method call:
 
