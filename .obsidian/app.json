@@ -11,7 +11,7 @@
   "useMarkdownLinks": false,
   "showUnsupportedFiles": true,
   "attachmentFolderPath": "assets",
-  "promptDelete": true,
+  "promptDelete": false,
   "livePreview": false,
   "defaultViewMode": "preview",
   "autoPairMarkdown": false
