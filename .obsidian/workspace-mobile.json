@@ -28,13 +28,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clean Code.md",
+                "file": "12 Factor Service.md",
                 "mode": "source",
+                "source": true,
                 "backlinks": true,
-                "source": true
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "Clean Code"
+              "title": "12 Factor Service"
             }
           }
         ],
@@ -53,7 +62,8 @@
         "state": {
           "type": "file-explorer",
           "state": {
-            "sortOrder": "alphabetical"
+            "sortOrder": "alphabetical",
+            "autoReveal": false
           },
           "icon": "lucide-folder-closed",
           "title": "Files"
@@ -186,6 +196,7 @@
   },
   "active": "1e902863af2c0e85",
   "lastOpenFiles": [
+    "Clean Code.md",
     "_WIP.md",
     "AJV.md",
     "Measuring Software Developers.md",
