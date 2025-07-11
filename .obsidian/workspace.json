@@ -11,10 +11,24 @@
             "id": "3243dc0a6a82cc24",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Professionalism.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Professionalism"
             }
           }
         ]
@@ -194,6 +208,7 @@
   },
   "active": "3243dc0a6a82cc24",
   "lastOpenFiles": [
+    "Professionalism.md",
     "Complexity.md",
     "Coupling and Cohesion.md",
     "Cohesion.md",
@@ -221,7 +236,6 @@
     "World of Warcraft - The Burning Crusade - Raid Composition.md",
     "World of Warcraft - The Burning Crusade - Magtheridon.md",
     "World of Warcraft - The Burning Crusade - Karazhan.md",
-    "World of Warcraft - The Burning Crusade - Gruul's Lair.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
