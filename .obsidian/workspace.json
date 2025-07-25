@@ -11,13 +11,52 @@
             "id": "46330c03dd212e69",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "LLM.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "LLM"
+            }
+          },
+          {
+            "id": "5cdd1792660a6cc7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AI.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "AI"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,8 +231,10 @@
       "media-extended:Open media": false
     }
   },
-  "active": "46330c03dd212e69",
+  "active": "5cdd1792660a6cc7",
   "lastOpenFiles": [
+    "LLM.md",
+    "AI.md",
     "Estimation.md",
     "Professionalism.md",
     "Complexity.md",
@@ -220,8 +261,6 @@
     "World of Warcraft - Vanilla - Paladin.md",
     "World of Warcraft - The Burning Crusade - Serpentshrine Cavern.md",
     "World of Warcraft - The Burning Crusade - Raid Composition.md",
-    "World of Warcraft - The Burning Crusade - Magtheridon.md",
-    "World of Warcraft - The Burning Crusade - Karazhan.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
