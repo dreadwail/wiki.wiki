@@ -1,5 +1,7 @@
 #estimation #software-estimation #deadline #scope #confidence-interval #tradeoff #trade-off #tradeoffs #trade-offs #budget #planning-poker
 
+See also: [[Professionalism]]
+
 ![[assets/dilbert-estimate.jpeg]]
 
 ![[assets/toxic_dilbert.gif]]

@@ -4,31 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "59d1881056ee9f9a",
+        "id": "3401abe70b5a9e9d",
         "type": "tabs",
         "children": [
           {
-            "id": "3243dc0a6a82cc24",
+            "id": "46330c03dd212e69",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Professionalism.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Professionalism"
+              "title": "New tab"
             }
           }
         ]
@@ -206,8 +192,9 @@
       "media-extended:Open media": false
     }
   },
-  "active": "3243dc0a6a82cc24",
+  "active": "46330c03dd212e69",
   "lastOpenFiles": [
+    "Estimation.md",
     "Professionalism.md",
     "Complexity.md",
     "Coupling and Cohesion.md",
@@ -215,7 +202,6 @@
     "Coupling.md",
     "Test Driven Development.md",
     "TDD.md",
-    "Estimation.md",
     "Mentorship.md",
     "Naming.md",
     "Comments.md",
