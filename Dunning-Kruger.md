@@ -1,0 +1,1 @@
+- [Dunning–Kruger effect - Wikipedia](https://en.m.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect)
