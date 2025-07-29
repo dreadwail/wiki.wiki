@@ -30,8 +30,33 @@
               "icon": "lucide-file",
               "title": "BBS"
             }
+          },
+          {
+            "id": "4d104155357593da",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "IRC.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "IRC"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -206,9 +231,10 @@
       "media-extended:Open media": false
     }
   },
-  "active": "ad9b99d274441ea5",
+  "active": "4d104155357593da",
   "lastOpenFiles": [
     "BBS.md",
+    "IRC.md",
     "LLM.md",
     "AI.md",
     "Estimation.md",
@@ -235,7 +261,6 @@
     "WoW.md",
     "World of Warcraft - Vanilla - Paladin - Retribution.md",
     "World of Warcraft - Vanilla - Paladin.md",
-    "World of Warcraft - The Burning Crusade - Serpentshrine Cavern.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
