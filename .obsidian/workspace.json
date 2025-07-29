@@ -78,9 +78,33 @@
               "icon": "lucide-file",
               "title": "Cumulative Layout Shift"
             }
+          },
+          {
+            "id": "e535e54312e87f36",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CSS.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "CSS"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -255,10 +279,11 @@
       "media-extended:Open media": false
     }
   },
-  "active": "922026b384256a11",
+  "active": "e535e54312e87f36",
   "lastOpenFiles": [
-    "IRC.md",
     "Cumulative Layout Shift.md",
+    "CLS.md",
+    "IRC.md",
     "BBS.md",
     "LLM.md",
     "AI.md",
@@ -284,7 +309,6 @@
     "Law of Demeter.md",
     "Memoization.md",
     "WoW.md",
-    "World of Warcraft - Vanilla - Paladin - Retribution.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
