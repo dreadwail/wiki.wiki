@@ -54,9 +54,33 @@
               "icon": "lucide-file",
               "title": "IRC"
             }
+          },
+          {
+            "id": "922026b384256a11",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cumulative Layout Shift.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Cumulative Layout Shift"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -231,10 +255,11 @@
       "media-extended:Open media": false
     }
   },
-  "active": "4d104155357593da",
+  "active": "922026b384256a11",
   "lastOpenFiles": [
-    "BBS.md",
     "IRC.md",
+    "Cumulative Layout Shift.md",
+    "BBS.md",
     "LLM.md",
     "AI.md",
     "Estimation.md",
@@ -260,7 +285,6 @@
     "Memoization.md",
     "WoW.md",
     "World of Warcraft - Vanilla - Paladin - Retribution.md",
-    "World of Warcraft - Vanilla - Paladin.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
