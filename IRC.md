@@ -1,3 +1,8 @@
 - [IRC - Wikipedia](https://en.wikipedia.org/wiki/IRC)
 - [mIRC - Wikipedia](https://en.wikipedia.org/wiki/MIRC)
 - [mIRC](https://www.mirc.com/)
+- [EFnet - Wikipedia](https://en.wikipedia.org/wiki/EFnet)
+- [DALnet - Wikipedia](https://en.wikipedia.org/wiki/DALnet)
+- [Undernet - Wikipedia](https://en.wikipedia.org/wiki/Undernet)
+- [IRCnet - Wikipedia](https://en.wikipedia.org/wiki/IRCnet)
+- [Freenode - Wikipedia](https://en.wikipedia.org/wiki/Freenode)
