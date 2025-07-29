@@ -1,0 +1,3 @@
+- [IRC - Wikipedia](https://en.wikipedia.org/wiki/IRC)
+- [mIRC - Wikipedia](https://en.wikipedia.org/wiki/MIRC)
+- [mIRC](https://www.mirc.com/)
