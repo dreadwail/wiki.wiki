@@ -157,7 +157,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Hype.md",
+                "file": "React.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -172,7 +172,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Hype"
+              "title": "React"
             }
           }
         ],
@@ -353,8 +353,8 @@
   },
   "active": "77707f25147e0d21",
   "lastOpenFiles": [
-    "Dot Com Bubble.md",
     "Hype.md",
+    "Dot Com Bubble.md",
     "Dunning-Kruger.md",
     "CSS.md",
     "Cumulative Layout Shift.md",

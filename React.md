@@ -100,3 +100,12 @@ Here's a page talking about this approach and why it's important:
 - [https://medium.com/jspoint/a-beginners-guide-to-react-server-side-rendering-ssr-bf3853841d55](https://medium.com/jspoint/a-beginners-guide-to-react-server-side-rendering-ssr-bf3853841d55)
 - [https://blog.saeloun.com/2021/12/16/hydration.html](https://blog.saeloun.com/2021/12/16/hydration.html)
 - [https://nextjs.org/](https://nextjs.org/)
+
+## Refs
+
+```tsx
+import { useRef } from 'react';
+
+const MyComponent = () => {
+    const ref = useRef(0);
+```
