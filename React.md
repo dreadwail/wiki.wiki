@@ -122,3 +122,9 @@ const MyComponent = () => {
 
 You shouldn't write to refs during rendering because React doesn't track those writes (like it does with state), which means that your application can have unpredictable behavior.
 
+A common use-case for refs is to track DOM elements:
+- Focus an element
+- Scroll to an element
+- Etc.
+
+To have React 
