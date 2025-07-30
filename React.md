@@ -103,7 +103,7 @@ Here's a page talking about this approach and why it's important:
 
 ## Refs
 
-
+Refs can be used to track values that you don't want to trigger re-renders for (as state via `useState` would do).
 
 ```tsx
 import { useRef } from 'react';
@@ -112,8 +112,9 @@ const MyComponent = () => {
   const renderCountRef = useRef(0); // returns an object { current: 0 }
 
   useEffect(() => {
-  }
+    renderCountRef.current += 1;
+  });
   
-  
+  return <span>hello</span>;
 };
 ```
