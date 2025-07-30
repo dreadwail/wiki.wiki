@@ -109,8 +109,11 @@ Here's a page talking about this approach and why it's important:
 import { useRef } from 'react';
 
 const MyComponent = () => {
-  const ref = useRef(0);
+  const renderCountRef = useRef(0); // returns an object { current: 0 }
 
+  useEffect(() => {
+  }
+  
   
 };
 ```
