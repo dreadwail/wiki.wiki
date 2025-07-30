@@ -127,4 +127,14 @@ A common use-case for refs is to track DOM elements:
 - Scroll to an element
 - Etc.
 
-To have React 
+To have React store a ref to an element it generates via your JSX you can pass it to its `ref` prop:
+
+```tsx
+import { useRef } from 'react';
+
+const MyComponent = () => {
+  const elementRef = useRef(null);
+
+  return <span ref={elem>hello</span>;
+};
+```
