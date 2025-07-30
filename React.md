@@ -135,6 +135,7 @@ import { useRef } from 'react';
 const MyComponent = () => {
   const elementRef = useRef(null);
 
-  return <span ref={elem>hello</span>;
+  // Sets elementRef.current to be the DOM element.
+  return <span ref={elementRef}>hello</span>; 
 };
 ```
