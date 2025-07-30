@@ -105,6 +105,7 @@ Here's a page talking about this approach and why it's important:
 
 Refs can be used to track values that you don't want to trigger re-renders for (as state via `useState` would do).
 
+Example:
 ```tsx
 import { useRef } from 'react';
 
