@@ -28,7 +28,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_WIP.md",
+                "file": "12 Factor Service.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -43,7 +43,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "_WIP"
+              "title": "12 Factor Service"
             }
           }
         ],
@@ -132,7 +132,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Alan Kay.md",
+            "file": "12 Factor Service.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -196,9 +196,9 @@
   },
   "active": "1e902863af2c0e85",
   "lastOpenFiles": [
+    "_WIP.md",
     "12 Factor Service.md",
     "Clean Code.md",
-    "_WIP.md",
     "AJV.md",
     "Measuring Software Developers.md",
     "Ternaries.md",
