@@ -143,3 +143,4 @@ const MyComponent = () => {
 For more information about refs:
 - [Referencing Values with Refs – React](https://react.dev/learn/referencing-values-with-refs)
 - [Manipulating the DOM with Refs – React](https://react.dev/learn/manipulating-the-dom-with-refs)
+- [useRef – React](https://react.dev/reference/react/useRef)
