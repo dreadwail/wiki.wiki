@@ -119,3 +119,6 @@ const MyComponent = () => {
   return <span>hello</span>;
 };
 ```
+
+You shouldn't write to refs during rendering because React doesn't track those writes (like it does with state), which means that your application can have unpredictable behavior.
+
