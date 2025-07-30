@@ -126,9 +126,57 @@
               "icon": "lucide-file",
               "title": "Dunning-Kruger"
             }
+          },
+          {
+            "id": "1458b0f7ad99dd3c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Hype.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Hype"
+            }
+          },
+          {
+            "id": "77707f25147e0d21",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Hype.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Hype"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -303,10 +351,12 @@
       "media-extended:Open media": false
     }
   },
-  "active": "8d051c9b30ccd0ca",
+  "active": "77707f25147e0d21",
   "lastOpenFiles": [
-    "CSS.md",
+    "Dot Com Bubble.md",
+    "Hype.md",
     "Dunning-Kruger.md",
+    "CSS.md",
     "Cumulative Layout Shift.md",
     "CLS.md",
     "IRC.md",
@@ -331,8 +381,6 @@
     "Deleting Code.md",
     "Feedback Loops.md",
     "Fail fast, fail early.md",
-    "Standards.md",
-    "Law of Demeter.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }

@@ -1,2 +1,0 @@
-See:
-- [[Cumulative Layout Shift]]

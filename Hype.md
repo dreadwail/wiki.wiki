@@ -1,0 +1,3 @@
+- [Gartner hype cycle - Wikipedia](https://en.wikipedia.org/wiki/Gartner_hype_cycle)
+- [Why we at $FAMOUS\_COMPANY Switched to $HYPED\_TECHNOLOGY](https://saagarjha.com/blog/2020/05/10/why-we-at-famous-company-switched-to-hyped-technology/)
+- [[Dot Com Bubble]]

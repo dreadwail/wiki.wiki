@@ -28,7 +28,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "12 Factor Service.md",
+                "file": "_WIP.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -43,7 +43,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "12 Factor Service"
+              "title": "_WIP"
             }
           }
         ],
@@ -196,6 +196,7 @@
   },
   "active": "1e902863af2c0e85",
   "lastOpenFiles": [
+    "12 Factor Service.md",
     "Clean Code.md",
     "_WIP.md",
     "AJV.md",
@@ -211,7 +212,6 @@
     "Database.md",
     "Comments.md",
     "AMI.md",
-    "Home.md",
-    "12 Factor Service.md"
+    "Home.md"
   ]
 }

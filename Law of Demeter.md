@@ -1,1 +1,0 @@
-[Law of Demeter - Wikipedia](https://en.wikipedia.org/wiki/Law_of_Demeter)

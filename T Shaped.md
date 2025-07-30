@@ -1,1 +1,0 @@
-[T-shaped skills - Wikipedia](https://en.wikipedia.org/wiki/T-shaped_skills)
