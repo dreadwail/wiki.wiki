@@ -103,9 +103,14 @@ Here's a page talking about this approach and why it's important:
 
 ## Refs
 
+
+
 ```tsx
 import { useRef } from 'react';
 
 const MyComponent = () => {
-    const ref = useRef(0);
+  const ref = useRef(0);
+
+  
+};
 ```
