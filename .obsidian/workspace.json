@@ -4,179 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "534e75aa02490f92",
+        "id": "5d58b8a2113876b3",
         "type": "tabs",
         "children": [
           {
-            "id": "ad9b99d274441ea5",
+            "id": "d233855d0f597921",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "BBS.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "BBS"
-            }
-          },
-          {
-            "id": "4d104155357593da",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "IRC.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "IRC"
-            }
-          },
-          {
-            "id": "922026b384256a11",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Cumulative Layout Shift.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Cumulative Layout Shift"
-            }
-          },
-          {
-            "id": "e535e54312e87f36",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CSS.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "CSS"
-            }
-          },
-          {
-            "id": "8d051c9b30ccd0ca",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Dunning-Kruger.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Dunning-Kruger"
-            }
-          },
-          {
-            "id": "1458b0f7ad99dd3c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Hype.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Hype"
-            }
-          },
-          {
-            "id": "77707f25147e0d21",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "React.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "React"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -351,16 +192,17 @@
       "media-extended:Open media": false
     }
   },
-  "active": "77707f25147e0d21",
+  "active": "d233855d0f597921",
   "lastOpenFiles": [
-    "Hype.md",
-    "Dot Com Bubble.md",
-    "Dunning-Kruger.md",
-    "CSS.md",
-    "Cumulative Layout Shift.md",
-    "CLS.md",
-    "IRC.md",
     "BBS.md",
+    "IRC.md",
+    "Cumulative Layout Shift.md",
+    "CSS.md",
+    "Dunning-Kruger.md",
+    "Hype.md",
+    "React.md",
+    "Dot Com Bubble.md",
+    "CLS.md",
     "LLM.md",
     "AI.md",
     "Estimation.md",
@@ -380,7 +222,6 @@
     "Carl Sagan.md",
     "Deleting Code.md",
     "Feedback Loops.md",
-    "Fail fast, fail early.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
