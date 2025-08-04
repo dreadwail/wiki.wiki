@@ -1,0 +1,1 @@
+A program manager is responsible for the "how" and "when" with building software. They orchestrate the execution and delivery 
