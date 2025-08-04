@@ -30,8 +30,33 @@
               "icon": "lucide-file",
               "title": "Product Manager"
             }
+          },
+          {
+            "id": "6cb780de62365acf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Program Manager.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Program Manager"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -206,9 +231,10 @@
       "media-extended:Open media": false
     }
   },
-  "active": "d233855d0f597921",
+  "active": "6cb780de62365acf",
   "lastOpenFiles": [
     "Product Manager.md",
+    "Program Manager.md",
     "BBS.md",
     "IRC.md",
     "Cumulative Layout Shift.md",
@@ -235,7 +261,6 @@
     "assets/dilbert-estimate.jpeg",
     "T Shaped.md",
     "Carl Sagan.md",
-    "Deleting Code.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
