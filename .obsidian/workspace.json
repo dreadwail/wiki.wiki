@@ -11,10 +11,24 @@
             "id": "d233855d0f597921",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Product Manager.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Product Manager"
             }
           }
         ]
@@ -194,6 +208,7 @@
   },
   "active": "d233855d0f597921",
   "lastOpenFiles": [
+    "Product Manager.md",
     "BBS.md",
     "IRC.md",
     "Cumulative Layout Shift.md",
@@ -221,7 +236,6 @@
     "T Shaped.md",
     "Carl Sagan.md",
     "Deleting Code.md",
-    "Feedback Loops.md",
     "assets/Screenshot 2024-12-13 at 1.21.30 PM.png"
   ]
 }
