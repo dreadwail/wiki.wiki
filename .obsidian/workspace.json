@@ -55,8 +55,7 @@
               "title": "Program Manager"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -231,10 +230,10 @@
       "media-extended:Open media": false
     }
   },
-  "active": "6cb780de62365acf",
+  "active": "d233855d0f597921",
   "lastOpenFiles": [
-    "Product Manager.md",
     "Program Manager.md",
+    "Product Manager.md",
     "BBS.md",
     "IRC.md",
     "Cumulative Layout Shift.md",
