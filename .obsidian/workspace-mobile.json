@@ -28,7 +28,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "12 Factor Service.md",
+                "file": "LLM.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -43,7 +43,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "12 Factor Service"
+              "title": "LLM"
             }
           }
         ],
@@ -105,8 +105,8 @@
         "state": {
           "type": "starred",
           "state": {},
-          "icon": "lucide-file",
-          "title": "Plugin no longer active"
+          "icon": "lucide-ghost",
+          "title": "starred"
         }
       },
       {
@@ -186,6 +186,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "obsidian-dangling-links:Show dangling links panel": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
@@ -196,8 +197,11 @@
   },
   "active": "1e902863af2c0e85",
   "lastOpenFiles": [
-    "_WIP.md",
+    "AI.md",
+    "Code Reviews, Pull Requests, and Commit Messages.md",
+    "Code Reviews.md",
     "12 Factor Service.md",
+    "_WIP.md",
     "Clean Code.md",
     "AJV.md",
     "Measuring Software Developers.md",
@@ -205,8 +209,6 @@
     "Alan Kay.md",
     "Web Comics.md",
     "React.md",
-    "Code Reviews, Pull Requests, and Commit Messages.md",
-    "Code Reviews.md",
     "DOM.md",
     "MySQL.md",
     "Database.md",
