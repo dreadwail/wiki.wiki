@@ -190,7 +190,6 @@
       "canvas:Create new canvas": false,
       "command-palette:Open command palette": false,
       "markdown-importer:Open format converter": false,
-      "media-extended:Open media": false,
       "media-extended:Open external media": false
     }
   },
