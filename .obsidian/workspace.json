@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "91ae98a3fd2e18ab",
+        "id": "d3f9c83bed54985e",
         "type": "tabs",
         "children": [
           {
-            "id": "8d1605e601692c4b",
+            "id": "2ee770c0aafc8375",
             "type": "leaf",
             "state": {
-              "type": "mx-release-note",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-newspaper",
-              "title": "v4.2.0 - Media Extended Changelog"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -190,12 +190,11 @@
       "canvas:Create new canvas": false,
       "command-palette:Open command palette": false,
       "markdown-importer:Open format converter": false,
-      "media-extended:Open external media": false,
       "media-extended:Open media library": false,
       "media-extended:Open media quick switcher": false
     }
   },
-  "active": "8d1605e601692c4b",
+  "active": "2ee770c0aafc8375",
   "lastOpenFiles": [
     "Comments.md",
     "Program Manager.md",
