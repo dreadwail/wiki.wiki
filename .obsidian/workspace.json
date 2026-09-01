@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "d3f9c83bed54985e",
+        "id": "c8850ae5782bb53d",
         "type": "tabs",
         "children": [
           {
-            "id": "2ee770c0aafc8375",
+            "id": "43cc7662e9ee99fb",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -37,7 +37,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -194,7 +196,7 @@
       "media-extended:Open media quick switcher": false
     }
   },
-  "active": "2ee770c0aafc8375",
+  "active": "43cc7662e9ee99fb",
   "lastOpenFiles": [
     "Comments.md",
     "Program Manager.md",
